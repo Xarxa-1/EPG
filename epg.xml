@@ -1,89 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261128154147 +0000" channel="tv3" stop="20261128175946 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">Till</sub-title>
-    <desc lang="ca">TILL 'Till'Direcció: Chinonye ChukwuGuió: Keith Beauchamp, Chinonye Chukwu, Michael ReillyProducció: Metro-Goldwyn-Mayer (MGM), Frederick Zollo Productions, Whoop/One Ho Productions/Lil' Whoop Productions, Orion Pictures, United Artists ReleasingAny: 2022Durada: 131País: Estats UnitsMúsica: Abel KorzeniowskiFotografia: Bobby BukowskiIntèrprets: Danielle Deadwyler, Jalyn Hall, Frankie Faison, Haley Bennett, Whoopi Goldberg, John Douglas Thompson, Sean Patrick Thomas, Jamie Renell, Kevin Carroll, Roger Guenveur Smith, Tosin Cole, Jayme Lawson, David Caprita, Njema Williams, Gail Everett-Smith, Josh Ventura, Marc Collins, Diallo Thompson, Tyrik Johnson, Enoch KingAquesta pel·lícula, dramàtica i emotiva, es basa en la història real de Mamie Till-Mobley i el seu fill de 14 anys, Emmett Till, víctima d'un assassinat racista al Mississipi dels anys 1950 pel simple fet d'haver fet broma amb un dona blanca d'un poble petit. Ens explica el desenvolupament del judici als assassins -de desenllaç injust- i com la lluita de Mamie va ser un dels detonants del moviment pels drets civils dels negres a Amèrica, una lluita que té dos moments clau: la decisió de mostrar al funeral el cos del seu fill destrossat pels assassins i publicar-ne les fotos a la premsa, i el cru i valent testimoni que aporta al judici davant l'ambient hostil dels blancs de l'època.</desc>
-    <length units="minutes">02:17:59</length>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <programme start="20261128220544 +0000" channel="tv3" stop="20261129001415 +0000">
+    <title lang="ca">Col·lapse</title>
+    <sub-title lang="ca">163</sub-title>
+    <desc lang="ca">El multipremiat actor català David Verdaguer visita el plató de 'Col·lapse' per parlar, entre altres coses, de la nova pel·lícula que protagonitza, 'El director', on es posa a la pell de qui va ser el director del diari El Mundo durant 14 mesos i 366 portades, David Jiménez. També repassarem la seva trajectòria televisiva, que en pocs anys acumula una llista d'èxits.La Pepita Bernat, una de les catalanes més longeves, ha mantingut una conversa amb Jordi Gonzalez des d'una de les sales de festa que més freqüentava de joventut; la Paloma. Allà han parlat de vellesa i bellesa, del sentit de la vida i de la mort, de feminisme, del paper de la dona en la societat actual i del pas del temps. Un testimoni que destaca per la seva experiència vital i la seva tendresa. La periodista Mayka Navarro ens actualitzarà el cas Andic i altres successos que han passat a Catalunya l'última setmana. L'Àngel Llàcer torna al programa a capitanejar la seva secció com a defensor de l'espectador de 'Col·lapse'. Ens traslladarà neguits de l'audiència, que mirarem de resoldre i respondre amb esportivitat.L'Anna Callís s'enfronta al repte de ballar l'anomenada 'sardana satànica'. El professor Frederic Vincent ens explica qui i com han resolt 'la hipòtesi de Riemann', el problema matemàtic irresoluble de fa més de 160 anys que es premiava amb 1 milió de dòlars.I afegirem un punt d'emoció a tota aquesta traca tan variada de convidats amb una actuació de luxe. L'actriu i cantant Mariona Escoda ens interpretarà 'La rosa' del musical 'El Petit Príncep'.Tot això a 'Col·lapse', dissabte a les 22.10, amb Jordi González.</desc>
+    <length units="minutes">02:08:31</length>
   </programme>
-  <programme start="20261128175946 +0000" channel="tv3" stop="20261128200632 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- Remant com un sol home</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">02:06:46</length>
+  <programme start="20261129001415 +0000" channel="tv3" stop="20261129003402 +0000">
+    <title lang="ca">Marcians</title>
+    <sub-title lang="ca">Tocats per Kiefer</sub-title>
+    <desc lang="ca">Anselm Kiefer és reconegut com un dels artistes contemporanis vius més influents i rellevants. El seu art, que està carregat de simbolisme i barreja moltes tècniques, es caracteritza sovint per la monumentalitat. Les seves obres aclaparen i commouen, com reconeix Manuel Forcano, hebraista, poeta, traductor i estudiós de l'obra de Kiefer. Amb ell visitem Planta, el projecte museístic que la Fundació Sorigué gestiona al complex industrial La Plana del Corb, a la Noguera. Un espai on Forcano va descobrir l'obra d'Anselm Kiefer dedicada a la creació del món segons una teoria molt antiga vinculada al judaisme. Kiefer, que va néixer el 1945, deixa molta constància de la destrucció de la guerra i l'holocaust en tota la seva obra. Per a Txell Miras, com a ésser humà et pots sentir molt petit al costat d'aquest art immens, però no exclòs dels temes que planteja, relacionats amb la història, la memòria i la reconstrucció. La dissenyadora de moda segueix el rastre de Kiefer des que estudiava Belles Arts als anys 90 i en les seves col·leccions reivindica, com ell, la natura com a eix central de la vida. L'artista Jordi Diaz Alamà reconeix la seva influència sobretot en l'obra a partir de la 'Divina comèdia', de Dante Alighieri, on fa servir tècniques pictòriques pròpies de l'artista alemany. La Fundació La Pedrera de Barcelona ha dedicat la primera exposició monogràfica a Catalunya d'Anselm Kiefer: 'La vida secreta de les plantes', que es pot veure fins al 24 de gener.</desc>
+    <length units="minutes">00:19:47</length>
   </programme>
-  <programme start="20261128151653 +0000" channel="tv3" stop="20261128161556 +0000">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Berlín</sub-title>
-    <desc lang="ca">En Rick no ha estat mai a Berlín. El sorprèn moltíssim el seu ambient de novel·la negra i el dinamisme dels berlinesos. La gastronomia de la ciutat es caracteritza per la presència simultània de restaurants que ofereixen menjar tradicional i locals moderns amb cuiners que fan versions noves de plats clàssics. A més, hi ha cuiners innovadors i agosarats que trenquen motlles organitzant esdeveniments únics en entorns d'allò més inusuals.</desc>
-    <length units="minutes">00:59:03</length>
+  <programme start="20261128233255 +0000" channel="tv3" stop="20261129002655 +0000">
+    <title lang="ca">60 minuts</title>
+    <sub-title lang="ca">Ucraïna: la infància robada</sub-title>
+    <desc lang="ca">Al bell mig d'Europa té lloc un conflicte alhora hipertecnològic i bàrbar. La guerra a Ucraïna ens mostra imatges de míssils hipersònics i de trinxeres entollades. Anuncis de milers de milions d'euros en armes lliurades en secret i descobertes de fosses comunes. En aquesta guerra que s'allarga des de fa tres anys, hi ha una víctima silenciosa i gairebé invisible... la infància. Uns infants traumatitzats, amputats, deportats de qui no es parla pràcticament. I, tanmateix, és el futur del país. El futur del meu país. Em dic Tetiana Pryimachuk i vaig néixer a Ucraïna. Vaig deixar Kíiv per anar a França el 2005, però tota la meva família s'hi va quedar. El meu pare és cirurgià, la meva mare pediatra, i el meu germà petit també és cirurgià, en un hospital de campanya al front. Ucraïna té 7,5 milions de menors. Més de 4 milions han estat desplaçats des de la invasió russa. Un infant de cada cinc presenta signes d'estrès posttraumàtic. Aquesta guerra ha destruït les seves famílies. Ha capgirat les seves vides. Ha marcat per sempre la seva carn o la seva ànima. Aquests menors necessiten ser atesos. Però aquest país, el meu país, pot cuidar bé els seus infants quan la prioritat és salvar vides i fer retrocedir l'enemic? He anat a trobar aquests menors traumatitzats i els adults que els ajuden a reconstruir-se. Vull explicar-vos la seva història amb la meva mirada: la d'una periodista, però també la d'una ucraïnesa i d'una mare.</desc>
+    <length units="minutes">00:54:00</length>
   </programme>
-  <programme start="20261128161556 +0000" channel="tv3" stop="20261128171459 +0000">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Lisboa</sub-title>
-    <desc lang="ca">En Rick Stein visita Lisboa, a la riba del Tajo, una ciutat ideal per tastar un marisc extraordinari o el famós 'pastéis de Belém', qui sap si el millor pastisset de crema del món. S'endinsarà en el llegat històric lisboeta, les seves festes populars o el modern Mercado da Ribeira, i vibrarà amb la malenconia del 'fado'. Finalment, ens farà un plat de mar i muntanya -porc i cloïsses 'à alentejana'-; també un pastís deliciós d'ametlla amb caramel de sucre i mantega, i bunyols de bacallà amb coriandre.</desc>
-    <length units="minutes">00:59:03</length>
+  <programme start="20261129002655 +0000" channel="tv3" stop="20261129005234 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Les illes Canàries. Els prodigis de l'enginy</sub-title>
+    <desc lang="ca">A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.</desc>
+    <length units="minutes">00:25:39</length>
   </programme>
-  <programme start="20261128153632 +0000" channel="tvi" stop="20261128170535 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Com papallones sota la llum</sub-title>
-    <desc lang="ca">COM PAPALLONES SOTA LA LLUMProducció: Televisió de Catalunya, Benecé Produccions i José A. Ciancaglini Direcció i guió: Diego YakerDirecció de fotografia: Lucas SchiaffiMúsica: Xavier TorrasIntèrprets: Lucas Ferraro (Diego), Cristina Brondo (Laia), Pepe Novoa (Enrique), Josefina Viton (Vanesa), Lidia Catalano (Teresa), Atilio Pozzobon ( Felipe), Lui Ziembrowski ( Manotas), Lluís Soler (capataç), Manuel Vignau (Mato), Maximiliano Lernher (Mugre) i Eliana Pereira (Mili)Convençut que al seu país ja no té futur, en Diego, un jove argentí d'orígen català, viu obsessionat amb rebre la partida de naixement del seu avi per aconseguir el passaport que li obrirà les portes d'Europa. Malgrat les dificultats econòmiques de la seva família, aconsegueix reunir els diners i finalment viatja a Barcelona on descobrirà l'amor però també la vida de l'emigrant amb totes les dificultats que implica. Tot i això, lluitarà per forjar-se un futur tal i com va fer el seu avi temps endarrera.</desc>
-    <length units="minutes">01:29:03</length>
+  <programme start="20261128220544 +0000" channel="tvi" stop="20261129001354 +0000">
+    <title lang="ca">Col·lapse</title>
+    <sub-title lang="ca">163</sub-title>
+    <desc lang="ca">El multipremiat actor català David Verdaguer visita el plató de 'Col·lapse' per parlar, entre altres coses, de la nova pel·lícula que protagonitza, 'El director', on es posa a la pell de qui va ser el director del diari El Mundo durant 14 mesos i 366 portades, David Jiménez. També repassarem la seva trajectòria televisiva, que en pocs anys acumula una llista d'èxits.La Pepita Bernat, una de les catalanes més longeves, ha mantingut una conversa amb Jordi Gonzalez des d'una de les sales de festa que més freqüentava de joventut; la Paloma. Allà han parlat de vellesa i bellesa, del sentit de la vida i de la mort, de feminisme, del paper de la dona en la societat actual i del pas del temps. Un testimoni que destaca per la seva experiència vital i la seva tendresa. La periodista Mayka Navarro ens actualitzarà el cas Andic i altres successos que han passat a Catalunya l'última setmana. L'Àngel Llàcer torna al programa a capitanejar la seva secció com a defensor de l'espectador de 'Col·lapse'. Ens traslladarà neguits de l'audiència, que mirarem de resoldre i respondre amb esportivitat.L'Anna Callís s'enfronta al repte de ballar l'anomenada 'sardana satànica'. El professor Frederic Vincent ens explica qui i com han resolt 'la hipòtesi de Riemann', el problema matemàtic irresoluble de fa més de 160 anys que es premiava amb 1 milió de dòlars.I afegirem un punt d'emoció a tota aquesta traca tan variada de convidats amb una actuació de luxe. L'actriu i cantant Mariona Escoda ens interpretarà 'La rosa' del musical 'El Petit Príncep'.Tot això a 'Col·lapse', dissabte a les 22.10, amb Jordi González.</desc>
+    <length units="minutes">02:08:10</length>
   </programme>
-  <programme start="20261128170535 +0000" channel="tvi" stop="20261128180446 +0000">
-    <title lang="ca">Infidels</title>
-    <sub-title lang="ca">18</sub-title>
-    <desc lang="ca">Amb la Dani i l'Arlet de lluna de mel, les amigues preparen el primer aniversari de la filla de la Cruz. El Jesús, amb motiu d'una data tant assenyalada, voldrà acostar-se a la seva filla, però la Cruz ho intentarà evitar amb totes les seves forces. La Paula trenca la relació amb el seu soci al bar, adquirint un deute que no pot pagar. Recorre a la Cruz perquè l'ajudi, però les friccions entre les dues amigues són constants... Finalment, recorre al Marc, el seu ex-marit. La Joana, desesperada, va a veure la Lídia i es troba amb el seu nou soci, el Salva, que després d'una peculiar teràpia li ofereix feina al despatx. A la universitat, la Joana coneix el Pep, un noi de 20 anys. La Lídia continua esperant amb il·lusió poder acollir un nen, mentre al Toni se li multipliquen els mals de cap amb els seus negoci il·legals. Tot plegat amenaça de contaminar la vida de la parella.</desc>
-    <length units="minutes">00:59:11</length>
+  <programme start="20261129001354 +0000" channel="tvi" stop="20261129003342 +0000">
+    <title lang="ca">Marcians</title>
+    <sub-title lang="ca">Tocats per Kiefer</sub-title>
+    <desc lang="ca">Anselm Kiefer és reconegut com un dels artistes contemporanis vius més influents i rellevants. El seu art, que està carregat de simbolisme i barreja moltes tècniques, es caracteritza sovint per la monumentalitat. Les seves obres aclaparen i commouen, com reconeix Manuel Forcano, hebraista, poeta, traductor i estudiós de l'obra de Kiefer. Amb ell visitem Planta, el projecte museístic que la Fundació Sorigué gestiona al complex industrial La Plana del Corb, a la Noguera. Un espai on Forcano va descobrir l'obra d'Anselm Kiefer dedicada a la creació del món segons una teoria molt antiga vinculada al judaisme. Kiefer, que va néixer el 1945, deixa molta constància de la destrucció de la guerra i l'holocaust en tota la seva obra. Per a Txell Miras, com a ésser humà et pots sentir molt petit al costat d'aquest art immens, però no exclòs dels temes que planteja, relacionats amb la història, la memòria i la reconstrucció. La dissenyadora de moda segueix el rastre de Kiefer des que estudiava Belles Arts als anys 90 i en les seves col·leccions reivindica, com ell, la natura com a eix central de la vida. L'artista Jordi Diaz Alamà reconeix la seva influència sobretot en l'obra a partir de la 'Divina comèdia', de Dante Alighieri, on fa servir tècniques pictòriques pròpies de l'artista alemany. La Fundació La Pedrera de Barcelona ha dedicat la primera exposició monogràfica a Catalunya d'Anselm Kiefer: 'La vida secreta de les plantes', que es pot veure fins al 24 de gener.</desc>
+    <length units="minutes">00:19:48</length>
   </programme>
-  <programme start="20261128143000 +0000" channel="324" stop="20261128163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7403</sub-title>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261128163000 +0000" channel="324" stop="20261128183000 +0000">
+  <programme start="20261128230000 +0000" channel="324" stop="20261129003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11824</sub-title>
+    <sub-title lang="ca">11827</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261128151323 +0000" channel="esport3" stop="20261128170857 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Catalunya-Corea del Sud / Partit internacional amistós</sub-title>
-    <desc lang="ca">La selecció catalana femenina de futbol té una bona oportunitat per demostrar el seu nivell competitiu. Les sud-coreanes ocupen la 17a posició al rànquing i s'han classificat per al Mundial de l'any que ve.</desc>
-    <length units="minutes">01:55:34</length>
+  <programme start="20261129003000 +0000" channel="324" stop="20261129010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11828</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261128170857 +0000" channel="esport3" stop="20261128172500 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Hansi Flick / Prèvia Depor-Barça / J14</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:16:03</length>
+  <programme start="20261128225500 +0000" channel="esport3" stop="20261129003113 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Anàlisi de la jornada / J14 / Dissabte</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">01:36:13</length>
   </programme>
-  <programme start="20261128153116 +0000" channel="sx3" stop="20261128154238 +0000">
-    <title lang="ca">Les Sisters</title>
-    <sub-title lang="ca">La meva estimada consola</sub-title>
-    <desc lang="ca">La Wendy està deprimida: el Maxence no li fa cas perquè s'ha comprat una consola nova i no deixa de jugar-hi ni un instant. Per aixecar la moral a la seva germana, la Marine dona un ultimàtum al Maxence: 'O la consola o la nòvia, tu tries!'. Naturalment el Maxence tria la Wendy... però al cine, quan passegen o quan són junts a casa, no es pot estar de treure la consola discretament...</desc>
-    <length units="minutes">00:11:22</length>
+  <programme start="20261129003113 +0000" channel="esport3" stop="20261129004732 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5581</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:16:19</length>
   </programme>
-  <programme start="20261128154238 +0000" channel="sx3" stop="20261128155400 +0000">
-    <title lang="ca">Les Sisters</title>
-    <sub-title lang="ca">Les germanes ventafocs</sub-title>
-    <desc lang="ca">La Wendy i la Marine descobreixen que els seus pares van a un concert del Joy D. sense elles. S'adonen llavors que no ajuden gens ni mica en les feines de casa. Amb l'esperança de rebre una recompensa, decideixen fer dissabte. Però a força de netejar i endreçar, s'acaben tornant maniàtiques de la neteja i es converteixen en les germanes Ventafocs!</desc>
-    <length units="minutes">00:11:22</length>
+  <programme start="20261128235233 +0000" channel="sx3" stop="20261129000252 +0000">
+    <title lang="ca">La gateta Arc iris papallona unicorn</title>
+    <sub-title lang="ca">L'aprenent d'Anubis</sub-title>
+    <desc lang="ca">El Miguel aconsegueix entrar a l'inframon dels egipcis, on haurà de passar unes proves molt exigents per convertir-se en governant Anubis. La Felicity vol ajudar sigui com sigui el seu amic a fer realitat aquest somni, però acaba fent més nosa que servei.</desc>
+    <length units="minutes">00:10:19</length>
+  </programme>
+  <programme start="20261129000252 +0000" channel="sx3" stop="20261129001311 +0000">
+    <title lang="ca">La gateta Arc iris papallona unicorn</title>
+    <sub-title lang="ca">Gatlantic City</sub-title>
+    <desc lang="ca">La Felicity veu per la tele un anunci de Gatlantic City, un paradís pels gats, i convenç el Miguel perquè l'hi acompanyi disfressat de gat. Els dos amics descobreixen que l'origen de l'odi als gossos que tenen a Gatlantic City és un conflicte amb el regne de Nova Gossilàndia.</desc>
+    <length units="minutes">00:10:19</length>
   </programme>
 </tv>
