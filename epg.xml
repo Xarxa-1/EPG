@@ -1,89 +1,88 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <programme start="20261129050000 +0000" channel="tv3" stop="20261129054544 +0000">
-    <title lang="ca">Fusió i swing a l'estudi</title>
-    <sub-title lang="ca">Valentí Moya Trio</sub-title>
-    <desc lang="ca">Valentí Moya Trio: un grup format el 2010 i que aplega músics de llarga trajectòria en l'escena del gipsy jazz a Catalunya. Moya, sempre respectuós amb el llenguatge del 'manouche', aporta la seva visió personal, amb la complicitat dels seus companys. Graci Pedro a la guitarra rítmica; Oriol González, al contrabaix, i Valentí Moya, a la guitarra solista.</desc>
-    <length units="minutes">00:45:44</length>
+  <programme start="20261129143000 +0000" channel="tv3" stop="20261129154925 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7404</sub-title>
+    <length units="minutes">01:19:25</length>
   </programme>
-  <programme start="20261129054544 +0000" channel="tv3" stop="20261129054934 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Marc Timón - Perfums de nit</sub-title>
-    <length units="minutes">00:03:50</length>
+  <programme start="20261129154925 +0000" channel="tv3" stop="20261129174000 +0000">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">Assassinats a Millau</sub-title>
+    <desc lang="ca">ASSASSINATS A MILLAU 'Meurtres à Millau'Direcció: Jean-Marc BrondoloGuió: Matthieu SavignacProducció: BE-FILMS, Pernel MediaAny: 2025Durada: 90País: FrançaMúsica: Olivier MilitonFotografia: Boris AbazaIntèrprets: Jean-Pierre Darroussin, Élodie Frégé, Pablo De Angelis, Aurélien Wiik, Marie Bernard, Gary Mihaileanu, Shemss Audat, Stéphane Blancafort, Nicolas Briançon, Patrick Seminor, Arthur Guivarch, Charles-Eric Petit, Victoria Mackay, Fréderic Ambrosini Prop del viaducte de Millau, es descobreix el cos de Paul Gasteuil amb una màscara de diable. Aquesta estranya escena sembla vinculada a la llegenda de Sainte-Enimie i intriga Alice Nerval, la capitana de la gendarmeria de Millau encarregada de la investigació.</desc>
+    <length units="minutes">01:50:35</length>
   </programme>
-  <programme start="20261129051026 +0000" channel="tv3" stop="20261129052746 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Maria Coma</sub-title>
-    <desc lang="ca">Cantant, compositora, pianista i investigadora de les arts escèniques, Maria Coma es va traslladar l'any 2016 a Berlín i va donar una orientació cabdal a la seva manera d'acostar-se al concepte de cançó. A la capital alemanya, l'artista catalana va fer estudis sobre la veu i diferents disciplines de moviment somàtic, dansa i performances. Més de deu anys després del seu disc 'Celesta', Maria Coma ha reaparegut amb 'Vocal Roots', una gravació en què la veu, les respiracions, els batecs i les ressonàncies són els únics instruments.  Maria Coma - veu Maider Lasa Santamaría - veu Lara Magrinyà - veu Anna Sala - veu i pad  'Vocal Roots' 'Midline' 'Fireflame' 'Tonada de Luna Llena'  Localització: Santa Maria d'Avià, Berguedà Dia: dijous 16 de maig del 2024</desc>
-    <length units="minutes">00:17:20</length>
+  <programme start="20261129152723 +0000" channel="tv3" stop="20261129155324 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Martinica. A l'ombra del mont Pelée</sub-title>
+    <desc lang="ca">Al cor del Carib, a Martinica, els homes conviuen amb un dels nombrosos volcans actius de les Petites Antilles. El 1902, una erupció del mont Pelée va provocar el desastre volcànic més mortífer del segle XX. En pocs minuts, l'erupció va causar prop de 30.000 morts. Els habitants dels pobles que hi ha al peu del volcà tenen molt present el que va passar i són conscients dels perills que els amenacen, per això fan tot el possible perquè les noves generacions no hagin de viure el trauma que va marcar el passat recent de l'illa.Página 1 de 1</desc>
+    <length units="minutes">00:26:01</length>
   </programme>
-  <programme start="20261129052746 +0000" channel="tv3" stop="20261129053954 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Maria Hein</sub-title>
-    <desc lang="ca">Concert de la cantant i compositora Maria Hein, enregistrat en directe al Casino del Masnou, el 22 de gener del 2024. Una actuació marcada pel folk intimista arrelat a la tradició sense deixar de banda la seducció pels arranjaments electrònics. L'artista mallorquina interpreta cançons dels discos 'Continent i contingut' i 'Tot allò que no sap ningú', treballs que destaquen per una curada producció on hi han intervingut noms com Sr. Chen o Ferran Palau.  Maria Hein: piano i veu Nicole Torrealba: programació i MPC Cançons 'Fiu fiuuu' 'La dama de Mallorca' 'Sa pell me torna blanca' 'Mercuri i Mart'  Localització: Casino del Masnou. Carrer de Tomàs Vives, 8. El Masnou, Barcelona. Data: 22 de gener del 2024</desc>
-    <length units="minutes">00:12:08</length>
+  <programme start="20261129155324 +0000" channel="tv3" stop="20261129161918 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">L'illa de Montserrat. Una ciutat fantasma al Carib</sub-title>
+    <desc lang="ca">A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.</desc>
+    <length units="minutes">00:25:54</length>
   </programme>
-  <programme start="20261129050000 +0000" channel="tvi" stop="20261129054544 +0000">
-    <title lang="ca">Fusió i swing a l'estudi</title>
-    <sub-title lang="ca">- VALENTÍ MOYA TRIO</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:45:44</length>
+  <programme start="20261129143000 +0000" channel="tvi" stop="20261129154925 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7404</sub-title>
+    <length units="minutes">01:19:25</length>
   </programme>
-  <programme start="20261129054544 +0000" channel="tvi" stop="20261129054934 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Marc Timón - Perfums de nit</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:03:50</length>
+  <programme start="20261129154431 +0000" channel="tvi" stop="20261129164237 +0000">
+    <title lang="ca">Temps de silenci</title>
+    <sub-title lang="ca">Noblesa</sub-title>
+    <desc lang="ca">En Franco és mort. Comença una nova etapa històrica. Però no serà fàcil. Els presos polítics continuen a la presó i el règim s'esforça a sobreviure. A can Dalmau ha mort la Victòria. La casa és ara propietat d'en Ramon. La Marta se sent incapaç d'acceptar la seva nova situació i de renunciar als seus privilegis. L'Antonio continua a la presó i la Núria prepara el seu divorci, però se sent sola...</desc>
+    <length units="minutes">00:58:06</length>
   </programme>
-  <programme start="20261129010000 +0000" channel="324" stop="20261129060000 +0000">
+  <programme start="20261129153000 +0000" channel="324" stop="20261129163000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11828</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261129060000 +0000" channel="324" stop="20261129070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11828</sub-title>
+    <sub-title lang="ca">11830</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261129041303 +0000" channel="esport3" stop="20261129052728 +0000">
-    <title lang="ca">Handbol</title>
-    <sub-title lang="ca">Barça-Nava / Lliga Asobal / J11</sub-title>
-    <desc lang="ca">El líder contra el cuer. Els blaugranes han guanyat els 10 partits disputats, i el conjunt segovià només ha sumat 1 i victòria i 1 empat.</desc>
-    <length units="minutes">01:14:25</length>
+  <programme start="20261129163000 +0000" channel="324" stop="20261129174000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11831</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:10:00</length>
   </programme>
-  <programme start="20261129052728 +0000" channel="esport3" stop="20261129060814 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Hansi Flick / Prèvia Depor-Barça / J14</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:40:46</length>
+  <programme start="20261129153012 +0000" channel="esport3" stop="20261129161109 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Prèvia Depor-Barça / J14</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">00:40:57</length>
   </programme>
-  <programme start="20261129051459 +0000" channel="sx3" stop="20261129052058 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">El tour de la granja</sub-title>
-    <desc lang="ca">El granger està en molt mala forma física, i el Shaun decideix animar-lo a recuperar-la fent servir una improvisada bicicleta estàtica que ha muntat amb una que era a la pila de deixalles. La bicicleta salta de la fixació i de seguida la tenim amb el seu ciclista improvisat corrent amunt i avall per la granja amb el Shaun, el Bitzer i la resta perseguint-lo.</desc>
-    <length units="minutes">00:05:59</length>
+  <programme start="20261129161109 +0000" channel="esport3" stop="20261129181022 +0000">
+    <title lang="ca">Un dia de partit</title>
+    <sub-title lang="ca">Depor-Barça</sub-title>
+    <desc lang="ca">A 'Un dia de partit' arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a 'Un dia de partit' via WhatsApp.</desc>
+    <length units="minutes">01:59:13</length>
   </programme>
-  <programme start="20261129052058 +0000" channel="sx3" stop="20261129052658 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">El visitant</sub-title>
-    <desc lang="ca">Avui a la granja ha passat una cosa d'aquelles que si no la veus, no te la creus. S'hi ha estavellat un plat volador... amb un extraterrestre a dins! És un alienígena menudet de color verd. A en Shaun i companyia els ha caigut bé de seguida i l'ajudaran a tornar a casa. Però primer han de reparar la nau... I això no és gaire fàcil. Sort que en Shaun té solucions per tot!</desc>
-    <length units="minutes">00:06:00</length>
+  <programme start="20261129153425 +0000" channel="sx3" stop="20261129154547 +0000">
+    <title lang="ca">Les Sisters</title>
+    <sub-title lang="ca">Una selfie amb el Joi-D</sub-title>
+    <desc lang="ca">El Joy D. és a Pom-les-Bains d'incògnit i disfressat per promocionar el seu últim disc. El primer que el reconegui i es faci una selfie amb ell guanyarà un viatge a les Bahames. La Wendy i el Maxence i els pares no volen deixar escapar aquesta oportunitat. I perquè la Marine no se'ls enganxi com una paparra, no l'hi expliquen. Però com que la Wendy i els pares actuen de manera molt estranya, la Marine decideix espiar-los...</desc>
+    <length units="minutes">00:11:22</length>
+  </programme>
+  <programme start="20261129154547 +0000" channel="sx3" stop="20261129155717 +0000">
+    <title lang="ca">Les Sisters</title>
+    <sub-title lang="ca">Les Sitonautes</sub-title>
+    <desc lang="ca">Les Sisters senten que s'ha organitzat un concurs per participar en un viatge espacial. Decideixen entrenar-se com autèntiques astronautes per guanyar-lo. Però quan la Wendy descobreix que només hi ha una plaça disponible, no l'hi diu a la seva germana i fa tot el que pot per guanyar-la. Però la Marine ja ho sap i decideix fer tot el possible per desanimar la seva germana. Qui es rendirà abans?</desc>
+    <length units="minutes">00:11:30</length>
   </programme>
 </tv>
