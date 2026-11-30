@@ -1,86 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261130055012 +0000" channel="tv3" stop="20261130055252 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Oriol Cors - L'unicorn</sub-title>
-    <length units="minutes">00:02:40</length>
+  <programme start="20261130173335 +0000" channel="tv3" stop="20261130190924 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">461</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:35:49</length>
   </programme>
-  <programme start="20261130055252 +0000" channel="tv3" stop="20261130055610 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Halldor Mar feat. Xavi de la Iglesia - Si em vols aquí</sub-title>
-    <length units="minutes">00:03:18</length>
+  <programme start="20261130190924 +0000" channel="tv3" stop="20261130201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1008</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:05:36</length>
   </programme>
-  <programme start="20261130054739 +0000" channel="tv3" stop="20261130055315 +0000">
-    <title lang="ca">Xarxa Natura</title>
-    <sub-title lang="ca">Mas de Melons-Alfés</sub-title>
-    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
-    <length units="minutes">00:05:36</length>
+  <programme start="20261130182347 +0000" channel="tv3" stop="20261130191523 +0000">
+    <title lang="ca">Viure amb els volcans</title>
+    <sub-title lang="ca">Volcans sagrats</sub-title>
+    <desc lang="ca">En aquest primer episodi, dedicat als volcans sagrats, coneixerem les divinitats que des de fa mil·lennis s'han associat als fenòmens volcànics, en un intent de la humanitat de comprendre l'activitat d'aquests gegants de foc i d'evitar-ne les pitjors conseqüències, sempre des del respecte i el sentiment de pertinença a una mateixa realitat natural. La ciència i la fe col·laboren per entendre i apreciar els volcans des d'una perspectiva més completa.</desc>
+    <length units="minutes">00:51:36</length>
   </programme>
-  <programme start="20261130055315 +0000" channel="tv3" stop="20261130055700 +0000">
-    <title lang="ca">VIDEOCLIPS CATALANS</title>
-    <sub-title lang="ca">- ÀLEX PÉREZ - PLUJA</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:03:45</length>
+  <programme start="20261130191523 +0000" channel="tv3" stop="20261130200754 +0000">
+    <title lang="ca">Viure amb els volcans</title>
+    <sub-title lang="ca">Volcans beneficiosos</sub-title>
+    <desc lang="ca">Els volcans tenen la imatge de muntanyes de foc que amenacen l'entorn i que periòdicament causen una enorme destrucció. Tot i així, atreuen moltes persones que s'instal·len al seu voltant perquè els donen molt més del que els prenen. Emeten minerals molt importants per a l'agricultura, atreuen les pluges i també són una font d'energia que cada cop s'aprofita més arreu del món. En aquest episodi s'exploren els diversos factors beneficiosos dels volcans.</desc>
+    <length units="minutes">00:52:31</length>
   </programme>
-  <programme start="20261130055012 +0000" channel="tvi" stop="20261130055252 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Oriol Cors - L'unicorn</sub-title>
-    <length units="minutes">00:02:40</length>
+  <programme start="20261130173335 +0000" channel="tvi" stop="20261130190924 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">461</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:35:49</length>
   </programme>
-  <programme start="20261130055252 +0000" channel="tvi" stop="20261130055610 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Halldor Mar feat. Xavi de la Iglesia - Si em vols aquí</sub-title>
-    <length units="minutes">00:03:18</length>
+  <programme start="20261130190924 +0000" channel="tvi" stop="20261130201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1008</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:05:36</length>
   </programme>
-  <programme start="20261130010000 +0000" channel="324" stop="20261130060000 +0000">
+  <programme start="20261130183000 +0000" channel="324" stop="20261130200000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11832</sub-title>
+    <sub-title lang="ca">11838</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261130060000 +0000" channel="324" stop="20261130080000 +0000">
+  <programme start="20261130200000 +0000" channel="324" stop="20261130210000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11833</sub-title>
+    <sub-title lang="ca">11839</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261130055628 +0000" channel="esport3" stop="20261130061807 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Getafe / J14</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:21:39</length>
+  <programme start="20261130182737 +0000" channel="esport3" stop="20261130190000 +0000">
+    <title lang="ca">La frontal</title>
+    <sub-title lang="ca">La UE Balconada, l'orgull d'un club de barri</sub-title>
+    <desc lang="ca">Fundat el 1981, el club manresà s'ha convertit en una de les entitats destacades al Bages tot i la seva joventut. Pertany a un barri de la ciutat de Manresa, un segell del qual senten un orgull immens perquè això és el que fa que 'més que un club, la UE Balconada sigui una família'. Sovint, però, l'etiqueta de club de barri ha estat un perjudici i, per això, tots els que formen part de l'entitat treballen dia a dia per a construir una imatge a la seva altura. Durant el programa, Carles Fité entrevista el president de la UE Balconada, Ivan Vázquez; el coordinador i 'alma mater' del club, José Manuel Martín, 'Carnevali'; i l'expresident, Alberto Garcia. I a més a més, els resums dels partits del cap de setmana.</desc>
+    <length units="minutes">00:32:23</length>
   </programme>
-  <programme start="20261130061807 +0000" channel="esport3" stop="20261130063541 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5582</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:17:34</length>
+  <programme start="20261130190000 +0000" channel="esport3" stop="20261130200037 +0000">
+    <title lang="ca">Tot Costa</title>
+    <sub-title lang="ca">De Jong, KO</sub-title>
+    <desc lang="ca">Nova lesió quan tot anava bé. En donarem més detalls amb Laia Tudel i analitzarem el bon moment del Barça a la classificació amb Dani Senabre, Mireia Vera i Miguel Rico. També ens plantejarem, al 'Torquelab', amb Ricard Torquemada, si Olmo i Fermín poden jugar junts. Al 'VARòmetre', amb Joan Fàbregas, valorarem el partit del Madrid.</desc>
+    <length units="minutes">01:00:37</length>
   </programme>
-  <programme start="20261130054553 +0000" channel="sx3" stop="20261130055153 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">El zoo infantil</sub-title>
-    <desc lang="ca">Com que s'adona que els animals de la granja susciten més interès que no pas els productes que vol vendre, el granger decideix obrir un zoo infantil. Però quan perd el control de la situació per culpa dels eufòrics visitants, el Shaun ha d'entrar en acció per tornar a posar les coses al seu lloc.</desc>
-    <length units="minutes">00:06:00</length>
+  <programme start="20261130183243 +0000" channel="sx3" stop="20261130184316 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva l’alcaldessa somnàmbula</sub-title>
+    <desc lang="ca">Al ranxo dels Wingnut, celebren el Dia dels Vaquers i l'alcaldessa s'ha d'enfrontar amb els perills que hi ha al ranxo adormida.</desc>
+    <length units="minutes">00:10:33</length>
   </programme>
-  <programme start="20261130055153 +0000" channel="sx3" stop="20261130055813 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Carbasses en perill</sub-title>
-    <desc lang="ca">Som a la vigília de Halloween i el Bitzer té la missió de vigilar les tres carbasses premiades del granger. A pesar que ell, el Shaun i el ramat fan tot el que poden, les carbasses desapareixen una rere l'altra i només deixen un rastre llefiscós i misteriós. És que potser hi ha un monstre de les carbasses que campa lliurement enmig de la tenebrosa nit?</desc>
-    <length units="minutes">00:06:20</length>
+  <programme start="20261130184316 +0000" channel="sx3" stop="20261130185503 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">Rescats extrems: La Patrulla salva el monstre del pantà</sub-title>
+    <desc lang="ca">En una excursió pel pantà, l'alcaldessa i els seus nebots tenen un ensurt i la Patrulla Peluda haurà de fer un rescat extrem.</desc>
+    <length units="minutes">00:11:47</length>
   </programme>
 </tv>
