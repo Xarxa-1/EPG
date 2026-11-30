@@ -1,5 +1,8 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
@@ -9,51 +12,40 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261130000000 +0000" channel="tv3" stop="20261130005959 +0000">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">- E29N: L'anàlisi</sub-title>
+  <programme start="20261130055012 +0000" channel="tv3" stop="20261130055252 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Oriol Cors - L'unicorn</sub-title>
+    <length units="minutes">00:02:40</length>
+  </programme>
+  <programme start="20261130055252 +0000" channel="tv3" stop="20261130055610 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Halldor Mar feat. Xavi de la Iglesia - Si em vols aquí</sub-title>
+    <length units="minutes">00:03:18</length>
+  </programme>
+  <programme start="20261130054739 +0000" channel="tv3" stop="20261130055315 +0000">
+    <title lang="ca">Xarxa Natura</title>
+    <sub-title lang="ca">Mas de Melons-Alfés</sub-title>
+    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
+    <length units="minutes">00:05:36</length>
+  </programme>
+  <programme start="20261130055315 +0000" channel="tv3" stop="20261130055700 +0000">
+    <title lang="ca">VIDEOCLIPS CATALANS</title>
+    <sub-title lang="ca">- ÀLEX PÉREZ - PLUJA</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:59:59</length>
+    <length units="minutes">00:03:45</length>
   </programme>
-  <programme start="20261130005959 +0000" channel="tv3" stop="20261130040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11832</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:01</length>
+  <programme start="20261130055012 +0000" channel="tvi" stop="20261130055252 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Oriol Cors - L'unicorn</sub-title>
+    <length units="minutes">00:02:40</length>
   </programme>
-  <programme start="20261129235920 +0000" channel="tv3" stop="20261130004936 +0000">
-    <title lang="ca">El gran camí</title>
-    <sub-title lang="ca">El Camí Inca - Perú</sub-title>
-    <desc lang="ca">Aquest episodi ens duu fins al Perú, a Sud-amèrica, per atènyer a peu una de les set meravelles del món: el Machu Picchu. Els camins de l'Inca és una ruta que els inques van mantenir en secret durant segles, i que ara s'ha rescatat per visitar el Machu Picchu caminant a través dels boscos subtropicals andins en un viatge inoblidable.</desc>
-    <length units="minutes">00:50:16</length>
-  </programme>
-  <programme start="20261130004936 +0000" channel="tv3" stop="20261130011203 +0000">
-    <title lang="ca">Nens de la ruta de la seda</title>
-    <sub-title lang="ca">La nena del karma</sub-title>
-    <desc lang="ca">La Hnin és una nena d'onze anys que viu en un poblet de Birmània. Un dia, unes monges budistes van a la seva escola a explicar a les alumnes què significa ser monja i el pes que té el karma en la vida de la gent. La Hnin i una amiga seva decideixen que se'n faran i, tot i que el seu pare li diu que s'ho rumiï bé perquè s'haurà de separar de la família, ella ho vol provar.</desc>
-    <length units="minutes">00:22:27</length>
-  </programme>
-  <programme start="20261130000758 +0000" channel="tvi" stop="20261130005959 +0000">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: L'anàlisi</sub-title>
-    <length units="minutes">00:52:01</length>
-  </programme>
-  <programme start="20261130005959 +0000" channel="tvi" stop="20261130040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11832</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:01</length>
-  </programme>
-  <programme start="20261129223000 +0000" channel="324" stop="20261130010000 +0000">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Les reaccions</sub-title>
-    <length units="minutes">02:30:00</length>
+  <programme start="20261130055252 +0000" channel="tvi" stop="20261130055610 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Halldor Mar feat. Xavi de la Iglesia - Si em vols aquí</sub-title>
+    <length units="minutes">00:03:18</length>
   </programme>
   <programme start="20261130010000 +0000" channel="324" stop="20261130060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
@@ -61,28 +53,34 @@
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261129230009 +0000" channel="esport3" stop="20261130003205 +0000">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J14 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="minutes">01:31:56</length>
+  <programme start="20261130060000 +0000" channel="324" stop="20261130080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11833</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261130003205 +0000" channel="esport3" stop="20261130004901 +0000">
+  <programme start="20261130055628 +0000" channel="esport3" stop="20261130061807 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Getafe / J14</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="minutes">00:21:39</length>
+  </programme>
+  <programme start="20261130061807 +0000" channel="esport3" stop="20261130063541 +0000">
     <title lang="ca">3CatInfo Esports</title>
     <sub-title lang="ca">5582</sub-title>
     <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:16:56</length>
+    <length units="minutes">00:17:34</length>
   </programme>
-  <programme start="20261130002025 +0000" channel="sx3" stop="20261130003044 +0000">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">Allò que la vareta s'endugué</sub-title>
-    <desc lang="ca">El Magnífic Max es deixa la vareta màgica a la gelateria, i la Felicity i els seus amics l'hi van a portar al castell. Pel camí, però, no poden resistir la temptació d'anar demanant desitjos a la vareta fins al punt de deixar-la sense poder.</desc>
-    <length units="minutes">00:10:19</length>
+  <programme start="20261130054553 +0000" channel="sx3" stop="20261130055153 +0000">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">El zoo infantil</sub-title>
+    <desc lang="ca">Com que s'adona que els animals de la granja susciten més interès que no pas els productes que vol vendre, el granger decideix obrir un zoo infantil. Però quan perd el control de la situació per culpa dels eufòrics visitants, el Shaun ha d'entrar en acció per tornar a posar les coses al seu lloc.</desc>
+    <length units="minutes">00:06:00</length>
   </programme>
-  <programme start="20261130003044 +0000" channel="sx3" stop="20261130004131 +0000">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">La font de l'excés de joventud</sub-title>
-    <desc lang="ca">El Miguel vol tornar a ser petit per continuar menjant el seu gelat favorit, que ara només surt al menú infantil de la gelateria. Per aconseguir-ho, va amb la Felicity a la Font de la Joventut de Mitelàndia. Però el resultat de banyar-s'hi no és el que esperava cap dels dos.</desc>
-    <length units="minutes">00:10:47</length>
+  <programme start="20261130055153 +0000" channel="sx3" stop="20261130055813 +0000">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Carbasses en perill</sub-title>
+    <desc lang="ca">Som a la vigília de Halloween i el Bitzer té la missió de vigilar les tres carbasses premiades del granger. A pesar que ell, el Shaun i el ramat fan tot el que poden, les carbasses desapareixen una rere l'altra i només deixen un rastre llefiscós i misteriós. És que potser hi ha un monstre de les carbasses que campa lliurement enmig de la tenebrosa nit?</desc>
+    <length units="minutes">00:06:20</length>
   </programme>
 </tv>
