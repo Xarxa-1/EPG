@@ -1,90 +1,93 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261201080014 +0000" channel="tv3" stop="20261201103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4724</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:46</length>
-  </programme>
-  <programme start="20261201103000 +0000" channel="tv3" stop="20261201135500 +0000">
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261202103019 +0000" channel="tv3" stop="20261202135500 +0000">
     <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1861</sub-title>
+    <sub-title lang="ca">1862</sub-title>
     <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+    <length units="minutes">03:24:41</length>
   </programme>
-  <programme start="20261201082015 +0000" channel="tv3" stop="20261201091410 +0000">
-    <title lang="ca">Katalonski</title>
-    <sub-title lang="ca">Buenos Aires</sub-title>
-    <desc lang="ca">A Buenos Aires vivim la Diada de Catalunya al carismàtic i elegant casal català. A més, Leandro Bustamante ens explica com va superar l'agorafòbia: després d'un any tancat a casa va sortir per primera vegada per anar a aprendre català; l'arquitecte Sebastian de Andrea ens ensenya unes quantes claus de 'pa kua', que és un art marcial; la Romina Escorihuela ens fa classes de locució; ballem flamenc feminista amb la Lucia Gallo, que es diu així per la cançó del Serrat, i Adrián Liway imita tots els personatges del 'Polònia'..., i no ha estat mai a Catalunya!</desc>
-    <length units="minutes">00:53:55</length>
+  <programme start="20261202135500 +0000" channel="tv3" stop="20261202143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7088</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261201091410 +0000" channel="tv3" stop="20261201094029 +0000">
-    <title lang="ca">Viure als Pirineus</title>
-    <sub-title lang="ca">Un hoteler dels Pirineus (Tardor - Hivern))</sub-title>
-    <desc lang="ca">Cinto Gabriel és hoteler, però quan arriba la tardor i els clients són menys nombrosos, ho aprofita per fer excursions i sortir de l'hotel. En aquest cas, ho fa amb la Coloma, la petita de la casa, que sembla voler seguir la seva petja, i evoquen la història familiar durant la Guerra Civil. Un altre dia ho fa també amb la Lluïsa, la seva dona, i evoquen els seus primers records com a parella.Quan s'acosta Tots Sants, en Cinto també cultiva l'art de les flors per honorar els seus avantpassats. I més tard, als volts de Nadal, temps de vacances per a la majoria, per ell és el moment de tornar al bosc a buscar molsa i altres materials, ja que ha arribat el moment de fer el pessebre. Una col·lecció més que cultiva des de petit. Per Nadal, en Cinto tanca l'hotel, per fi pot dedicar el seu temps a altres aficions. I, com que també li agrada el teatre, actua en una companyia d'Esterri d'Àneu. Ara assagen una versió d''Els pastorets' que reflecteix prou bé el que passa a les seves muntanyes. Els protagonistes són contrabandistes, emigrants clandestins i gent del país enmig d'un paisatge nevat. I amb la primera neu esquia tot evocant la seva infància, però les vacances s'acaben i demà tornarà a fer d'hoteler, el centre de la seva vida.</desc>
-    <length units="minutes">00:26:19</length>
+  <programme start="20261202101019 +0000" channel="tv3" stop="20261202105822 +0000">
+    <title lang="ca">This Is Art</title>
+    <sub-title lang="ca">Inspiració</sub-title>
+    <desc lang="ca">Hi ha qui s'inspira mirant a través d'una finestra, hi ha qui s'inspira en un paisatge o en un color; d'altres en la llum, com els impressionistes. N'hi ha, però, que s'inspiren en el rostre de la persona estimada.La inspiració sempre et pot arribar en el moment més inesperat i de la manera més insospitada. Sempre ha estat una font de problemes per als artistes, però també la més gran de les satisfaccions. I, per descomptat, la base de tota creació artística. Per parlar de tot això, viatjarem des d'Atenes fins a París. Pujarem al Mont Parnàs, la pàtria simbòlica dels artistes, on rebrem la visita de les nou muses de la inspiració, i on, a més, xerrarem amb en Teodorus Terzopoulus, prestigiós director teatral, sobre l'essència del teatre com a mirall de la condició humana.A París, visitarem un estudi d'artistes, recorrerem els carrers practicant l''art-crossing' i ens emocionarem amb els infortunats amors de Modigliani i la seva musa, Jeanne Hebutterne.Per acabar, l'Orquestra Simfònica del Vallès ens delectarà amb una magistral peça d'Héctor Berlioz, inspirada en la dona que més va estimar, la Harriet Smithson. Es tracta de 'La simfonia fantàstica', una de les obres musicals més brillants mai compostes.</desc>
+    <length units="minutes">00:48:03</length>
   </programme>
-  <programme start="20261201080015 +0000" channel="tvi" stop="20261201103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4724</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:45</length>
+  <programme start="20261202105822 +0000" channel="tv3" stop="20261202112450 +0000">
+    <title lang="ca">Òpera en texans</title>
+    <sub-title lang="ca">Parsifal</sub-title>
+    <desc lang="ca">Wagner en estat pur. Una òpera total plena de misticisme. Amb una música sublim, Wagner porta l'espectador fins a la recerca del seu propi Sant Graal. Començarem a la primera fila del Liceu i acabarem a Montserrat, la muntanya somiada per Richard Wagner. Objectiu: descobrir les claus per gaudir sense por d'una òpera immensa. Si Catalunya és fan de Wagner és per òperes com aquesta.'Parsifal', de Richard Wagner (1882).</desc>
+    <length units="minutes">00:26:28</length>
   </programme>
-  <programme start="20261201103000 +0000" channel="tvi" stop="20261201135500 +0000">
+  <programme start="20261202093740 +0000" channel="tv3" stop="20261202135235 +0000">
+    <title lang="ca">Ple del Parlament</title>
+    <sub-title lang="ca">4235</sub-title>
+    <length units="minutes">04:14:55</length>
+  </programme>
+  <programme start="20261202103019 +0000" channel="tvi" stop="20261202135500 +0000">
     <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1861</sub-title>
+    <sub-title lang="ca">1862</sub-title>
     <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+    <length units="minutes">03:24:41</length>
   </programme>
-  <programme start="20261201080000 +0000" channel="324" stop="20261201103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4724</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:30:00</length>
+  <programme start="20261202135500 +0000" channel="tvi" stop="20261202143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7088</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261201103000 +0000" channel="324" stop="20261201123000 +0000">
+  <programme start="20261202090000 +0000" channel="324" stop="20261202120000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11843</sub-title>
+    <sub-title lang="ca">11852</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">03:00:00</length>
   </programme>
-  <programme start="20261201082652 +0000" channel="esport3" stop="20261201091535 +0000">
-    <title lang="ca">Aire Lliure</title>
-    <sub-title lang="ca">Delta</sub-title>
-    <desc lang="ca">En l'Aire Lliure dedicat a les Terres de l'Ebre, la Judit Mascó farà una ruta en bicicleta al costat del periodista Albert Om per descobrir la biodiversitat tan característica de la zona i rebrà les primeres lliçons d'esgrima en el centre de tecnificació que aquest esport té a la localitat d'Amposta.</desc>
-    <length units="minutes">00:48:43</length>
+  <programme start="20261202120000 +0000" channel="324" stop="20261202135500 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11853</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261201091535 +0000" channel="esport3" stop="20261201100227 +0000">
-    <title lang="ca">Aire Lliure</title>
-    <sub-title lang="ca">Nord</sub-title>
-    <desc lang="ca">El cuiner Nandu Jubany serà el convidat de la Judit Mascó en el programa que dedicarem a les comarques de l'Alt Empordà i les del Rosselló i Conflent a la Catalunya Nord. A part del Camí de Ronda, ramarem a mar obert, visitarem les noies de rugbi dels Dragons de Perpinyà i farem espeleologia a les entranyes del Canigó.</desc>
-    <length units="minutes">00:46:52</length>
+  <programme start="20261202100151 +0000" channel="esport3" stop="20261202105401 +0000">
+    <title lang="ca">Experiència Catalana</title>
+    <sub-title lang="ca">Mary Jean i Kelly</sub-title>
+    <desc lang="ca">La Mary Jean Jecklin i el Kelley Rea són un matrimoni dels Estats Units a qui l'any 2012 la revista National Geographic va anomenar viatgers de l'any. La Ivana Miño s'ha proposat que viatgin per Catalunya i els acompanya a descobrir el Montseny, l'Anoia i el Penedès.</desc>
+    <length units="minutes">00:52:10</length>
   </programme>
-  <programme start="20261201085136 +0000" channel="sx3" stop="20261201090158 +0000">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">Fulles amb forma de mà</sub-title>
-    <desc lang="ca">En Cincsegons retalla papers amb la forma de la seva mà i les penja a les branques d'un arbre pelat. Semblen fulles de la tardor!</desc>
-    <length units="minutes">00:10:22</length>
+  <programme start="20261202105401 +0000" channel="esport3" stop="20261202112842 +0000">
+    <title lang="ca">GR Pirineus</title>
+    <sub-title lang="ca">Un mar de muntanyes</sub-title>
+    <desc lang="ca">Avui la ruta ens portarà des de la Noguera fins a l'Alt Urgell.Començarem a la Baronia de Rialb, on buscarem un fong molt preuat per la gastronomia: la tòfona! I després continuarem per Ponts, Bassella, Ogern i Oliana, on el Marc aprendrà a jugar a la botifarra! L'endemà matinarem per anar a pescar truites al riu Segre. I anirem fins a Tragó i a Peramola, on farem una coca de bolets amb allioli de codony. A Coll de Nargó descobrirem com era la Catalunya de fa milions d'anys i qui l'habitava. I, finalment, acabarem a Organyà, bressol de les 'Homilies' i de la nostra llengua.En total, uns 66 quilòmetres, fets a peu, amb cotxe i també navegant, però sense vaixell!</desc>
+    <length units="minutes">00:34:41</length>
   </programme>
-  <programme start="20261201090158 +0000" channel="sx3" stop="20261201091251 +0000">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">Mireu els meus ànecs</sub-title>
-    <desc lang="ca">'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
-    <length units="minutes">00:10:53</length>
+  <programme start="20261202103006 +0000" channel="sx3" stop="20261202104039 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva un funàmbul</sub-title>
+    <desc lang="ca">En François Turbot fa les delícies de tot Badia Aventures amb un número de funambulisme molt valent.</desc>
+    <length units="minutes">00:10:33</length>
+  </programme>
+  <programme start="20261202104039 +0000" channel="sx3" stop="20261202105112 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva la febre de l'or</sub-title>
+    <desc lang="ca">Un prospector troba or a Badia Aventures i provoca una autèntica febre de l'or!</desc>
+    <length units="minutes">00:10:33</length>
   </programme>
 </tv>
