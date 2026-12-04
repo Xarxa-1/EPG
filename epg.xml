@@ -1,90 +1,93 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261204080005 +0000" channel="tv3" stop="20261204103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4727</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:55</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261204210000 +0000" channel="tv3" stop="20261204220522 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7407</sub-title>
+    <length units="minutes">01:05:22</length>
   </programme>
-  <programme start="20261204103000 +0000" channel="tv3" stop="20261204135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1864</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <programme start="20261204220522 +0000" channel="tv3" stop="20261205002511 +0000">
+    <title lang="ca">La gran pel·lícula</title>
+    <sub-title lang="ca">Segrestat</sub-title>
+    <desc lang="ca">SEGRESTAT 'Rapito'Direcció: Marco BellocchioGuió: Marco Bellocchio, Susanna Nicchiarelli, Edoardo Albinati, Daniela CeselliProducció: Kavac Film, IBC Movie, Ad Vitam Production, Match Factory Productions, RaiAny: 2023Durada: 134País: ItàliaMúsica: Fabio Massimo CapogrossoFotografia: Francesco Di GiacomoIntèrprets: Filippo Timi, Fabrizio Gifuni, Barbara Ronchi, Paolo Pierobon, Fausto Russo Alesi, Enea Sala, Leonardo Maltese, Andrea Gherpelli, Samuele Teneggi, Corrado Invernizzi, Aurora Camatti, Paolo Calabresi, Bruno Cariello, Renato Sarti, Fabrizio Contri, Federica FracassiUn film de Marco Bellocchio, lliurement inspirat en l'assaig històric 'Il caso Mortara' (1996), del periodista i escriptor Daniele Scalise, que reconstrueix la història real d'Edgardo Mortara, un infant de sis anys que l'any 1858 va ser arrabassat als seus pares, Salomone Mortara i Marianna Padovani, membres de la comunitat jueva de Bolonya, pertanyent aleshores a l'Estat Pontifici.L'ordre provenia del papa Pius IX, a través del tribunal del Sant Ofici, sota el pretext que a l'edat de sis mesos, pretesament en perill de mort, havia estat batejat en secret per una mainadera catòlica.Edgardo va ser internat en un col·legi de catecúmens i van posar a la família la condició de convertir-se al cristianisme si volien que l'infant pogués tornar a casa.</desc>
+    <length units="minutes">02:19:49</length>
   </programme>
-  <programme start="20261204095142 +0000" channel="tv3" stop="20261204103911 +0000">
-    <title lang="ca">This Is Art</title>
-    <sub-title lang="ca">Vanitat</sub-title>
-    <desc lang="ca">La vanitat forma part de la naturalesa humana, però també és intrínsec a l'esperit artístic.En el capítol d'avui, farem un recorregut per diferents formes de vanitat humana i artística. Parlarem d'això amb el doctor Manuel Antón, crític d'art, al Museu del Prado, a partir d'alguns retrats de monarques que van intentar aconseguir diferents objectius amb els seus posats. També amb Sarai López, campiona d'Espanya de Bodybuilding, una especialitat esportiva que ens evoca a les magnífiques escultures que al llarg de la història han representat els més vanitosos. A més, viatjarem al Palau de Versalles, construït per Lluís XIV, per comprovar que és un dels exemples més evidents de vanitat en la història de la humanitat. Recorrerem també l'arquitectura vanitosa de la Barcelona modernista, entrevistarem l'escultor Jaume Plensa i gaudirem de la càlida veu de la soprano Desirée Rancatore. I tot això per reflexionar sobre si l'art, enfront de la mort, ens converteix realment en immortals.</desc>
-    <length units="minutes">00:47:29</length>
+  <programme start="20261204200038 +0000" channel="tv3" stop="20261204205941 +0000">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Cadis</sub-title>
+    <desc lang="ca">En Rick Stein aquesta vegada viatja a la ciutat andalusa de Cadis, on quedarà captivat per la llum i resseguirà el seu passat, recordant la petjada dels fenicis o la fascinant batalla de Trafalagar. I s'emocionarà amb la passió que transmet el flamenc. Tastarà, entre altres plats, peixet fregit, seitons, calamarsons o l'exquisida 'tortillita de camarones' (coca fregida de gambetes), sense oblidar el xerès. I cuinarà orada a la 'roteña', arròs verd i ous a la flamenca.</desc>
+    <length units="minutes">00:59:03</length>
   </programme>
-  <programme start="20261204103911 +0000" channel="tv3" stop="20261204110604 +0000">
-    <title lang="ca">Òpera en texans</title>
-    <sub-title lang="ca">Turandot</sub-title>
-    <desc lang="ca">25 minuts de programa gravats íntegrament a Milà, un dels epicentres mundials de l'òpera. Visitarem la Scala, viurem la passió per l'òpera dels milanesos i coneixerem el darrer èxit de Puccini, un conte de fades ambientat a l'antiga Xina que Puccini transforma en una òpera inoblidable i que conté l'ària més famosa de la història: 'Nessun dorma'. Que ningú dormi. 'Turandot', de Giacomo Puccini (1926).</desc>
-    <length units="minutes">00:26:53</length>
+  <programme start="20261204205941 +0000" channel="tv3" stop="20261204210206 +0000">
+    <title lang="ca">SENSE FI CANAL 33</title>
+    <sub-title lang="ca">0</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:02:25</length>
   </programme>
-  <programme start="20261204080005 +0000" channel="tvi" stop="20261204103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4727</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:55</length>
+  <programme start="20261204200035 +0000" channel="tv3" stop="20261204222030 +0000">
+    <title lang="ca">E3D</title>
+    <sub-title lang="ca">- Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
+    <desc lang="ca">Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
+    <length units="minutes">02:19:55</length>
   </programme>
-  <programme start="20261204103000 +0000" channel="tvi" stop="20261204135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1864</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <programme start="20261204210000 +0000" channel="tvi" stop="20261204220522 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7407</sub-title>
+    <length units="minutes">01:05:22</length>
   </programme>
-  <programme start="20261204080000 +0000" channel="324" stop="20261204103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4727</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:30:00</length>
+  <programme start="20261204220030 +0000" channel="tvi" stop="20261204222257 +0000">
+    <title lang="ca">Després de tu</title>
+    <sub-title lang="ca">El proverbi anglès</sub-title>
+    <desc lang="ca">En Pau té moltes coses a celebrar i, tot i que considera que les bones noticies són el preludi de la catàstrofe, convida la família a dinar fora de casa per tal de festejar els èxits familiars. El dinar no surt com estava previst i en Pau s'ho pren molt malament. L'Encarna i la resta de la família li faran veure que no, que cal celebrar les bones notícies i que la vida ens té mania a tots.</desc>
+    <length units="minutes">00:22:27</length>
   </programme>
-  <programme start="20261204103000 +0000" channel="324" stop="20261204120000 +0000">
+  <programme start="20261204200000 +0000" channel="324" stop="20261204210000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11870</sub-title>
+    <sub-title lang="ca">11875</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261204095839 +0000" channel="esport3" stop="20261204105055 +0000">
-    <title lang="ca">Experiència Catalana</title>
-    <sub-title lang="ca">Resum</sub-title>
-    <desc lang="ca">Diem adeu a la segona temporada amb un resum dels millors moments d'aquest viatge per Catalunya, tant davant com darrere les càmeres.</desc>
-    <length units="minutes">00:52:16</length>
+  <programme start="20261204210000 +0000" channel="324" stop="20261204220500 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7407</sub-title>
+    <length units="minutes">01:05:00</length>
   </programme>
-  <programme start="20261204105055 +0000" channel="esport3" stop="20261204112538 +0000">
-    <title lang="ca">GR Pirineus</title>
-    <sub-title lang="ca">Viatge al centre de la nostra terra</sub-title>
-    <desc lang="ca">Avui la ruta ens portarà des del Solsonès fins al Bages.El punt de sortida el marcarem al centre geogràfic de Catalunya, el santuari de Pinós. I des d'aquí anirem fins a Ardèvol, on se celebra cada any una de les tradicions nadalenques més conegudes de la zona: el pessebre vivent... A veure si endevineu quin paper li tocarà fer al Marc... L'endemà, ben d'hora, ben d'hora, ben d'hora, començarem a Su, fent un bon esmorzar i anirem primer al Miracle i després a Freixenet per conèixer com s'estudia en una escola rural. Seguirem per Cardona, la ciutat de la sal, on aprendrem a treballar-la des d'un punt de vista molt artístic. I, finalment, arribarem al nostre últim destí, Valls de Torroella, on farem cervesa artesana. En total, uns 50 quilòmetres repartits en dues jornades, fets a peu i en cotxe. Passejant-nos per la frontera que forma l'imponent Prepirineu!</desc>
-    <length units="minutes">00:34:43</length>
+  <programme start="20261204202500 +0000" channel="esport3" stop="20261204221359 +0000">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Barça-Olmissum / Champions League / Vuitens tornada</sub-title>
+    <desc lang="ca">Els blaugranes han de confirmar la classificació per als quarts de final, després de l'1 a 5 que van aconseguir a l'anada.</desc>
+    <length units="minutes">01:48:59</length>
   </programme>
-  <programme start="20261204101820 +0000" channel="sx3" stop="20261204102932 +0000">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva l'Apollo</sub-title>
-    <desc lang="ca">Els cadells es passen tot el dia mirant una marató d'episodis del supercadell Apollo. Quan s'adorm tothom menys en Rubble, l'Apollo cau a la teranyina del seu pitjor enemic, el Rei Aranya.</desc>
-    <length units="minutes">00:11:12</length>
+  <programme start="20261204221359 +0000" channel="esport3" stop="20261204230000 +0000">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
+    <desc lang="ca">Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
+    <length units="minutes">00:46:01</length>
   </programme>
-  <programme start="20261204102932 +0000" channel="sx3" stop="20261204104005 +0000">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva els hipopòtams</sub-title>
-    <desc lang="ca">Els hipopòtams ballarins del circ s'han escapat ballant la conga i la Patrulla Peluda haurà d'intervenir per controlar la situació!</desc>
-    <length units="minutes">00:10:33</length>
+  <programme start="20261204203858 +0000" channel="sx3" stop="20261204205958 +0000">
+    <title lang="ca">Henry Danger</title>
+    <sub-title lang="ca">Malalt i espiat</sub-title>
+    <desc lang="ca">Quan Henry es posa malalt i deixa de treballar, Ray sospita que l'està enganyant i decideix investigar-lo d'amagat.</desc>
+    <length units="minutes">00:21:00</length>
+  </programme>
+  <programme start="20261204205958 +0000" channel="sx3" stop="20261204212245 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Una confessió colpidora! La promesa commovedora d'en Law!</sub-title>
+    <desc lang="ca">En Ruffy s'apropa cada vegada més a en Doflamingo per lluitar contra ell, en Zoro s'enfronta a en Pica, ara amb el seu cos vertader, i la Rebecca es compromet a entregar-li la clau de les manilles a en Law. A la fi es revela el motiu de l'odi d'en Law vers en Doflamingo!</desc>
+    <length units="minutes">00:22:47</length>
   </programme>
 </tv>
