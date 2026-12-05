@@ -1,89 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261205153836 +0000" channel="tv3" stop="20261205173704 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">El Rei dels Lladres</sub-title>
-    <desc lang="ca">EL REI DELS LLADRES 'King of Thieves'Direcció: James MarshGuió: Joe Penhall, Mark SealProducció: Working Title FilmsAny: 2018Durada: 108País: Regne UnitMúsica: Benjamin WallfischFotografia: Danny CohenIntèrprets: Michael Caine, Jim Broadbent, Tom Courtenay, Charlie Cox, Michael Gambon, Ray Winstone, Francesca Annis, Paul Whitehouse, Kellie Shirley, Jackson Kai, Bernardo Santos, Martha Howe-Douglas, Keely Cat Wells, Lampros Kalfuntzos, Dino Fazzani, Matt Townsend, Phil Hodges, Nathanjohn Carter, Adam Leese, Dardan Kolicaj, Rich Keeble, Rich Keeble, Claire Lichie, Sephora Venites, Jeanette Maskell, Andy Gillies, Andy Gillies, Anna Elijasz, Kit Harvey, Richard PriceUn lladre veterà, el Brian Reader, reuneix una banda d'antics companys de professió per mirar d'entrar en una cambra cuirassada del districte dels diamants de Londres. Tot i les dificultats, els lladres s'enduen un botí de molts milions de lliures en or i joies, i el cop es converteix en el robatori més important de la història del Regne Unit. Però mentre la policia investiga el cas, la cobdícia i la desconfiança es van escampant entre els excèntrics membres de la banda.</desc>
-    <length units="minutes">01:58:28</length>
-  </programme>
-  <programme start="20261205173704 +0000" channel="tv3" stop="20261205192332 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- La gran escapada</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:46:28</length>
-  </programme>
-  <programme start="20261205152854 +0000" channel="tv3" stop="20261205155504 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les illes Canàries. Els prodigis de l'enginy</sub-title>
-    <desc lang="ca">A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.</desc>
-    <length units="minutes">00:26:10</length>
-  </programme>
-  <programme start="20261205155504 +0000" channel="tv3" stop="20261205162051 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Cap Verd. Els irreductibles del cràter</sub-title>
-    <desc lang="ca">A l'illa de Fogo, a l'arxipèlag de Cap Verd, s'alça el volcà Pico. Des de fa més de dos segles, les persones conviuen amb aquest monstre de foc en una petita comunitat al peu del volcà. L'última gran erupció es va produir l'any 2014 i va ser devastadora. La lava va enterrar pràcticament totes les cases del poble. Tot i això, molts illencs van decidir tornar a instal·lar-s'hi i reconstruir el poble de mica en mica.Página 1 de 1</desc>
-    <length units="minutes">00:25:47</length>
-  </programme>
-  <programme start="20261205153302 +0000" channel="tvi" stop="20261205165739 +0000">
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261206003421 +0000" channel="tv3" stop="20261206015427 +0000">
     <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Amb el cor al genoll</sub-title>
-    <desc lang="ca">'Amb el cor al genoll' (2018), una producció de LABARRANCOFILMS amb la col·laboració de Mousiké, A Punt Media i Televisió de Catalunya, i amb el suport de l'ICEC.Amb el cor al genoll és un documental sobre la ballarina Sol Picó. Tant a la ballarina sota els focus com a la realitat de darrere de l'escenari, el documental s'acosta al dia a dia de Sol Picó en un moment crucial de la seva carrera, després d'haver guanyat el premi Nacional de Dansa.La força del seu moviment, però també la delicadesa dels canvis rítmics de la seva dansa, formen un llenguatge molt personal que enllaça la dansa contemporània amb elements d'altres mons, creant, d'aquesta manera, una iconografia pròpia i particular amb el sentit de l'humor sempre present. El documental també recorrerà la trajectòria artística de Sol Picó, des dels seus inicis més de performance, al teatre de carrer i, finalment, la seva consolidació artística i la creació de la seva pròpia companyia. La seva obra es caracteritza per mostrar una dona forta i guerrera, però que no té por de mostrar les seves debilitats sense tabús. El projecte s'acosta també a la faceta més personal de l'artista: les dificultats de créixer com a ballarina, les dificultats de la creació i com encarar la seva carrera després de fer 50 anys.Direcció, guió i realització: Susanna BarrancoProductor: LABARRANCOFILMSProductor executiu TVC: Jordi AmbròsMuntatge: Juan Morales Calvo i Susanna BarrancoDirector de producció: Susanna BarrancoMúsica: Mireia Tejero i Mariona SagarraLingüista: Jordi Espinet Grafisme: Vanina del Monte</desc>
-    <length units="minutes">01:24:37</length>
+    <sub-title lang="ca">La campana dels desitjos</sub-title>
+    <desc lang="ca">LA CAMPANA DELS DESITJOS 'Every Time a Bell Rings'Direcció: Maclain NelsonGuió: Alys MurrayProducció: Hallmark Channel [United States]Any: 2021Durada: 84País: Estats UnitsMúsica: Andrew Morgan SmithFotografia: Newton TerMeerIntèrprets: Wes Brown, Erin Cahill, Major Dodge, Princess Elmore, Lyndie Greenwood, Brittany Ishibashi, Ali Liebert, Ritchie Montgomery, Maury Morgan, Ryan Sands, Summer Selby, Hailey Smith, Jessica Lemon WilkinsonTres germanes es retroben per Nadal i descobreixen una gimcana que el seu pare els va deixar per tornar-les a unir. A través dels records, els desitjos i l'afecte familiar, aprendran a reconciliar-se i recuperar la màgia de la seva història.</desc>
+    <length units="minutes">01:20:06</length>
   </programme>
-  <programme start="20261205165739 +0000" channel="tvi" stop="20261205175400 +0000">
-    <title lang="ca">Infidels</title>
-    <sub-title lang="ca">19</sub-title>
-    <desc lang="ca">La Lídia aconsegueix per fi el seu objectiu: que la considerin idònia per ser família d'acollida. Arriba a casa el Manu, un adolescent conflictiu que no es mostra gaire entusiasmat amb la idea d'adaptar-se a la seva nova vida. La Cruz se sent assetjada per la Sònia, la seva cap, mentre intenta compaginar la seva vida professional amb el seu paper de mare soltera. La Dani busca feina i acaba tenint cura d'una persona gran. Per la seva banda, l'Arlet es retroba amb la Francina, la strip del seu comiat de soltera, que la portarà un altre cop a dubtar sobre la seva vida matrimonial. La Paula continua sense poder fer front al deute del bar, i les amigues, tot i les diferències amb ella, es proposen ajudar-la... però no serà fàcil.</desc>
-    <length units="minutes">00:56:21</length>
-  </programme>
-  <programme start="20261205143000 +0000" channel="324" stop="20261205163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7410</sub-title>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261205163000 +0000" channel="324" stop="20261205183000 +0000">
+  <programme start="20261206015427 +0000" channel="tv3" stop="20261206040000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11881</sub-title>
+    <sub-title lang="ca">11885</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">02:05:33</length>
   </programme>
-  <programme start="20261205140000 +0000" channel="esport3" stop="20261205153759 +0000">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel FIP Tarragona / 1a semifinal masculina</sub-title>
-    <desc lang="ca">El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.</desc>
-    <length units="minutes">01:37:59</length>
+  <programme start="20261205235558 +0000" channel="tv3" stop="20261206012451 +0000">
+    <title lang="ca">60 minuts</title>
+    <sub-title lang="ca">Mr. Nobody contra Putin</sub-title>
+    <desc lang="ca">Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.</desc>
+    <length units="minutes">01:28:53</length>
   </programme>
-  <programme start="20261205153759 +0000" channel="esport3" stop="20261205160100 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Hansi Flick / Prèvia Barça-Celta / J15</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:23:01</length>
+  <programme start="20261206012451 +0000" channel="tv3" stop="20261206015028 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Els Nevados de Chillán. Pistes d'esquí sobre el volcà</sub-title>
+    <desc lang="ca">A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.</desc>
+    <length units="minutes">00:25:37</length>
   </programme>
-  <programme start="20261205154253 +0000" channel="sx3" stop="20261205155423 +0000">
-    <title lang="ca">Les Sisters</title>
-    <sub-title lang="ca">El nòvio ideal</sub-title>
-    <desc lang="ca">La Marine descobreix que el Maxence espera viure algun dia amb la Wendy... però sense ella! Per evitar-ho, decideix substituir el Maxence per un altre nòvio, un que s'adapti més als seus gustos. Però no és fàcil trobar el nòvio ideal. Potser el nou ajudant del pare faria el fet?</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261206003158 +0000" channel="tvi" stop="20261206020001 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11885</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:28:03</length>
   </programme>
-  <programme start="20261205155423 +0000" channel="sx3" stop="20261205160710 +0000">
-    <title lang="ca">Les Sisters</title>
-    <sub-title lang="ca">Festival de Sisters</sub-title>
-    <desc lang="ca">Jugant a buscar ninos, la Marine troba al garatge una videocàmera vella amb unes quantes cintes. Les germanes en miren una i descobreixen que el seu pare feia pel·lícules de terror amb la seva mare. La Marine i la Wendy es riuen del film del seu pare, que les desafia a fer-ne un de millor. Les germanes faran una pel·lícula i els pares, una altra. A veure qui s'endú la Palma de Pommes les Bains!</desc>
-    <length units="minutes">00:12:47</length>
+  <programme start="20261206003000 +0000" channel="324" stop="20261206010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11885</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
+  </programme>
+  <programme start="20261206010000 +0000" channel="324" stop="20261206060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11885</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261206003306 +0000" channel="esport3" stop="20261206010346 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5588</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:30:40</length>
+  </programme>
+  <programme start="20261206010346 +0000" channel="esport3" stop="20261206033454 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Post Barça-Celta / J15</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">02:31:08</length>
+  </programme>
+  <programme start="20261206003048 +0000" channel="sx3" stop="20261206004136 +0000">
+    <title lang="ca">La gateta Arc iris papallona unicorn</title>
+    <sub-title lang="ca">Ningú és purrfecte</sub-title>
+    <desc lang="ca">La Felicity està obsessionada amb convertir-se en una gateta perfecta. Però, com més ho intenta, més malament li surt tot i més sapastre se sent, fins al punt que els poders li comencen a fallar. Els seus amics, amoïnats, ideen un pla per animar-la.</desc>
+    <length units="minutes">00:10:48</length>
+  </programme>
+  <programme start="20261206004136 +0000" channel="sx3" stop="20261206010243 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">La problemàtica</sub-title>
+    <desc lang="ca">El Jagged Stone i la seva ajudant, la Penny, accepten participar en un reallity show que es grava a casa de la Marinette. Es tracta de veure les habilitats del Jagged fent de forner. Però les exigències de la gravació i de tots els participants fan que la Penny arribi al seu límit i es converteixi en la Problemàtica, que en comptes de resoldre problemes en crearà.</desc>
+    <length units="minutes">00:21:07</length>
   </programme>
 </tv>
