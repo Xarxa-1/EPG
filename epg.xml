@@ -1,55 +1,55 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261206003421 +0000" channel="tv3" stop="20261206015427 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">La campana dels desitjos</sub-title>
-    <desc lang="ca">LA CAMPANA DELS DESITJOS 'Every Time a Bell Rings'Direcció: Maclain NelsonGuió: Alys MurrayProducció: Hallmark Channel [United States]Any: 2021Durada: 84País: Estats UnitsMúsica: Andrew Morgan SmithFotografia: Newton TerMeerIntèrprets: Wes Brown, Erin Cahill, Major Dodge, Princess Elmore, Lyndie Greenwood, Brittany Ishibashi, Ali Liebert, Ritchie Montgomery, Maury Morgan, Ryan Sands, Summer Selby, Hailey Smith, Jessica Lemon WilkinsonTres germanes es retroben per Nadal i descobreixen una gimcana que el seu pare els va deixar per tornar-les a unir. A través dels records, els desitjos i l'afecte familiar, aprendran a reconciliar-se i recuperar la màgia de la seva història.</desc>
-    <length units="minutes">01:20:06</length>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261206050000 +0000" channel="tv3" stop="20261206060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Gorka Benitez</sub-title>
+    <desc lang="ca">Ha estat premiat diverses vegades per l'Associació de Músics de Jazz i Música Moderna com a millor saxofonista, millor disc i millor grup.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261206015427 +0000" channel="tv3" stop="20261206040000 +0000">
+  <programme start="20261206060000 +0000" channel="tv3" stop="20261206070000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
     <sub-title lang="ca">11885</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:05:33</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261205235558 +0000" channel="tv3" stop="20261206012451 +0000">
-    <title lang="ca">60 minuts</title>
-    <sub-title lang="ca">Mr. Nobody contra Putin</sub-title>
-    <desc lang="ca">Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.</desc>
-    <length units="minutes">01:28:53</length>
+  <programme start="20261206053522 +0000" channel="tv3" stop="20261206054035 +0000">
+    <title lang="ca">Gran!</title>
+    <sub-title lang="ca">'Les aventures d'en Massagran'</sub-title>
+    <desc lang="ca">Josep Maria Folch i Torres, un dels autors clàssics de la narrativa catalana i pare d''Els pastorets', va crear l'any 1910, a la mítica revista En Patufet, les primeres aventures de l'intrèpid Massagran. Les històries del personatge, que inicialment van ser publicades en forma de fulletó i per entregues, ens van descobrir un món ple de perills i meravelles. Un gran clàssic de la literatura juvenil catalana que també va conèixer adaptacions posteriors al teatre, a les sèries de dibuixos animats o, fins i tot, al còmic, adaptat amb èxit per Ramon Folch i Camarasa, el fill del mateix Folch i Torres, i pel dibuixant Josep Maria Madorell.</desc>
+    <length units="minutes">00:05:13</length>
   </programme>
-  <programme start="20261206012451 +0000" channel="tv3" stop="20261206015028 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Els Nevados de Chillán. Pistes d'esquí sobre el volcà</sub-title>
-    <desc lang="ca">A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.</desc>
-    <length units="minutes">00:25:37</length>
+  <programme start="20261206054035 +0000" channel="tv3" stop="20261206054612 +0000">
+    <title lang="ca">Gran!</title>
+    <sub-title lang="ca">'Núria Feliu amb Tete Montoliu'</sub-title>
+    <desc lang="ca">Publicat l'any 1965, el disc 'Núria Feliu amb Tete Montoliu' està considerat una peça clàssica dins el jazz català. A banda de ser l'inici d'una llarga i sincera amistat, la gravació també va suposar l'exitosa suma musical del piano de Tete Montoliu amb el carisma vocal i escènic de Núria Feliu. Amb els ulls posats als grans noms del jazz vocal nord-americà, el duet va fer un disc irrepetible, acompanyats del contrabaixista Erich Peter, el bateria Billie Brooks i el saxofonista Booker Ervin. I amb adaptacions al català d'estàndards com 'Misty', convertida en 'Tot és gris', o 'Lullaby of Birdland' ('El país dels ocells')</desc>
+    <length units="minutes">00:05:37</length>
   </programme>
-  <programme start="20261206003158 +0000" channel="tvi" stop="20261206020001 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11885</sub-title>
+  <programme start="20261206050000 +0000" channel="tvi" stop="20261206060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">- Gorka Benitez</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:28:03</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261206003000 +0000" channel="324" stop="20261206010000 +0000">
+  <programme start="20261206060000 +0000" channel="tvi" stop="20261206070000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
     <sub-title lang="ca">11885</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">01:00:00</length>
   </programme>
   <programme start="20261206010000 +0000" channel="324" stop="20261206060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
@@ -57,28 +57,34 @@
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261206003306 +0000" channel="esport3" stop="20261206010346 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5588</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:30:40</length>
+  <programme start="20261206060000 +0000" channel="324" stop="20261206070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11885</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261206010346 +0000" channel="esport3" stop="20261206033454 +0000">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Barça-Celta / J15</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="minutes">02:31:08</length>
+  <programme start="20261206053620 +0000" channel="esport3" stop="20261206054833 +0000">
+    <title lang="ca">Temps de neu</title>
+    <sub-title lang="ca">El Temps de Neu canvia de pista</sub-title>
+    <desc lang="ca">Estrenem el nou Temps de Neu amb els millors moments de la festa de presentació al Nalüa Beach Club de Viladecans i les primeres cares de l'equip de col·laboradors.Ens preguntem quin hivern ens espera al Pirineu i repassem les primeres pistes que ens dona la meteorologia.La Mireia Massagué canvia la neu per la sorra i prova el sandboard a les dunes del Marroc.En Gerard Daffi desmunta tres mites sobre les botes d'esquí i la Núria Pau ens proposa un primer entrenament per preparar les cames.Tanquem el programa amb en Ferriol Llibre i les seves baixades per la neu seca de les muntanyes de Xile.</desc>
+    <length units="minutes">00:12:13</length>
   </programme>
-  <programme start="20261206003048 +0000" channel="sx3" stop="20261206004136 +0000">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">Ningú és purrfecte</sub-title>
-    <desc lang="ca">La Felicity està obsessionada amb convertir-se en una gateta perfecta. Però, com més ho intenta, més malament li surt tot i més sapastre se sent, fins al punt que els poders li comencen a fallar. Els seus amics, amoïnats, ideen un pla per animar-la.</desc>
-    <length units="minutes">00:10:48</length>
+  <programme start="20261206054833 +0000" channel="esport3" stop="20261206062121 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Adeu a Marc Màrquez</sub-title>
+    <desc lang="ca">Marc Màrquez va córrer a València diumenge la seva última cursa de motos. El campió de Cervera s'ha retirat de la competició per sorpresa amb una gran commoció en el mon del motociclisme.Dan Peralbo i El Comboi acomiaden el programa amb 'Pel camí de la ronda' una versió de 'La casa de la bomba' dels barcelonins Brighton 64, un tema inclòs en el disc de La Marató de 3Cat.</desc>
+    <length units="minutes">00:32:48</length>
   </programme>
-  <programme start="20261206004136 +0000" channel="sx3" stop="20261206010243 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">La problemàtica</sub-title>
-    <desc lang="ca">El Jagged Stone i la seva ajudant, la Penny, accepten participar en un reallity show que es grava a casa de la Marinette. Es tracta de veure les habilitats del Jagged fent de forner. Però les exigències de la gravació i de tots els participants fan que la Penny arribi al seu límit i es converteixi en la Problemàtica, que en comptes de resoldre problemes en crearà.</desc>
-    <length units="minutes">00:21:07</length>
+  <programme start="20261206053318 +0000" channel="sx3" stop="20261206053918 +0000">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">L'esquirol veloç</sub-title>
+    <desc lang="ca">L'esquirol Stash és prodigiosament ràpid quan es mou amunt i avall, i provoca el caos quan s'emporta tota la fruita seca que el Bitzer, aficionat a observar els ocells, posa per atraure ocells que es veuen molt poc aquí a la granja. Va tan ràpid que sembla que la fruita seca desaparegui sola. El Shaun i el Bitzer es posen a treballar en equip per descobrir el lladre.</desc>
+    <length units="minutes">00:06:00</length>
+  </programme>
+  <programme start="20261206053918 +0000" channel="sx3" stop="20261206054517 +0000">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Bitzer, l'astronauta</sub-title>
+    <desc lang="ca">El Bitzer fa servir un dron per fer la seva feina la granja mentre jeu tranquil·lament a la seva gandula, però quan el Shaun n'agafa el control, la càrrega del dron és el Bitzer amb gandula inclosa. Cada vegada va més amunt però al dron se li acaba la bateria. Com anirà la reentrada a l'atmosfera i la caiguda?1</desc>
+    <length units="minutes">00:05:59</length>
   </programme>
 </tv>
