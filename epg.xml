@@ -3,11 +3,11 @@
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
@@ -15,74 +15,76 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261207055447 +0000" channel="tv3" stop="20261207055730 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Vienna &amp; Roserona - El bany</sub-title>
-    <length units="minutes">00:02:43</length>
+  <programme start="20261207172633 +0000" channel="tv3" stop="20261207191425 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">466</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:47:52</length>
   </programme>
-  <programme start="20261207055730 +0000" channel="tv3" stop="20261207060000 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Quimo - Em vas fer mal</sub-title>
-    <length units="minutes">00:02:30</length>
+  <programme start="20261207191425 +0000" channel="tv3" stop="20261207201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1012</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:00:35</length>
   </programme>
-  <programme start="20261207055401 +0000" channel="tv3" stop="20261207055708 +0000">
-    <title lang="ca">VIDEOCLIPS CATALANS</title>
-    <sub-title lang="ca">- ARC DE TRIOMF - DE QUÈ VAS</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:03:07</length>
+  <programme start="20261207181421 +0000" channel="tv3" stop="20261207190205 +0000">
+    <title lang="ca">This Is Art</title>
+    <sub-title lang="ca">Valentia</sub-title>
+    <desc lang="ca">El nostre capítol d'avui és un homenatge als valents. Com van fer les fantàstiques valquíries de la mitologia nòrdica, cavalcarem pel món per trobar les persones o els personatges que s'han convertit en els nostres referents i la nostra inspiració.El primer valent de la nostra llista és un heroi de l'època clàssica, del llibre que explica la guerra de Troia. El coneixerem lliurant una batalla en un ring de boxa i, amb l'ajuda de ceràmiques i escultures del Museu Arqueològic Nacional d'Atenes, descobrirem moltes coses que no sabíem d'ell.Per conèixer el nostre segon valent, haurem de volar cap al País de Mai Més, i la meravellosa Simfonia 'Heroica' ens conduirà cap al tercer: un músic que va definir els seus propis criteris artístics i es va convertir en el primer gran geni creador.Artistes com Dominique Ingres, Rubens, Rossetti o Lenepveu posaran cara a la nostra quarta valenta, una camperola que es va convertir en l'heroïna medieval més valenta de França. I, de la mà d'Andrea del Castagno, Guido Reni, Paul Rubens, Caravaggio i el mateix Miquel Àngel, destaparem el cinquè: el foner més famós i valent de la tradició judeocristiana.Els dos següents valents de la nostra llista mai es van deixar vèncer per l'edat i van seguir creant coses fins a la fi dels seus dies. I el vuitè valent és un cavaller de trista figura que va enamorar artistes com Dalí, Daumier o Picasso perquè, tot i ser tractat per tothom com un boig, mai va deixar de lluitar pels seus ideals. El nostre viatge acabarà amb el valent que dona sentit a l'art, el valent més important de tots.</desc>
+    <length units="minutes">00:47:44</length>
   </programme>
-  <programme start="20261207055708 +0000" channel="tv3" stop="20261207060000 +0000">
-    <title lang="ca">VIDEOCLIPS CATALANS</title>
-    <sub-title lang="ca">- XIRINGUITO - EUFÒRIA</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:02:52</length>
+  <programme start="20261207190205 +0000" channel="tv3" stop="20261207200108 +0000">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Viena</sub-title>
+    <desc lang="ca">En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.</desc>
+    <length units="minutes">00:59:03</length>
   </programme>
-  <programme start="20261207055447 +0000" channel="tvi" stop="20261207055729 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Vienna &amp; Roserona - El bany</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:02:42</length>
+  <programme start="20261207172633 +0000" channel="tvi" stop="20261207191425 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">466</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:47:52</length>
   </programme>
-  <programme start="20261207055729 +0000" channel="tvi" stop="20261207060000 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Quimo - Em vas fer mal</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:02:31</length>
+  <programme start="20261207191425 +0000" channel="tvi" stop="20261207201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1012</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:00:35</length>
   </programme>
-  <programme start="20261207010000 +0000" channel="324" stop="20261207060000 +0000">
+  <programme start="20261207183000 +0000" channel="324" stop="20261207200000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11893</sub-title>
+    <sub-title lang="ca">11899</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261207060000 +0000" channel="324" stop="20261207080000 +0000">
+  <programme start="20261207200000 +0000" channel="324" stop="20261207210000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11894</sub-title>
+    <sub-title lang="ca">11900</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261207044541 +0000" channel="esport3" stop="20261207062933 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15</sub-title>
-    <desc lang="ca">Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.</desc>
-    <length units="minutes">01:43:52</length>
+  <programme start="20261207182617 +0000" channel="esport3" stop="20261207190000 +0000">
+    <title lang="ca">La frontal</title>
+    <sub-title lang="ca">El CE Unió 10 Terrassa, passió pel futbol sala</sub-title>
+    <desc lang="ca">Visitem un club que es va fundar el 2019 i que, malgrat haver d'afrontar la pandèmia poc després de constituir-se, va sortir endavant. Amb més de 150 llicències i una organització que s'alimenta del món del lleure, el CE Unió 10 Terrassa és un clar exemple que les coses surten bé quan les persones que hi ha al darrere treballen amb passió i estima. Durant el programa, Carles Fité entrevista la presidenta del CE Unió 10 Terrassa, Alícia Ferrer; el secretari del club, Isma Quirós; i l'entrenador i coordinador, Jon Carol. I a més a més, els resums dels partits del cap de setmana.</desc>
+    <length units="minutes">00:33:43</length>
   </programme>
-  <programme start="20261207062933 +0000" channel="esport3" stop="20261207080311 +0000">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J15 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="minutes">01:33:38</length>
+  <programme start="20261207190000 +0000" channel="esport3" stop="20261207202500 +0000">
+    <title lang="ca">Tot Costa</title>
+    <sub-title lang="ca">Toc d'atenció de Flick als jugadors</sub-title>
+    <desc lang="ca">Arran de la lesió de Pedri, Hansi Flick ha dit que els jugadors han de ser més honestos quan noten molèsties i que no han de forçar per evitar lesions.</desc>
+    <length units="minutes">01:25:00</length>
   </programme>
-  <programme start="20261207055542 +0000" channel="sx3" stop="20261207055724 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">El nen tauró (a la platja)</sub-title>
-    <desc lang="ca">La cançó de la família tauró cantada per tota la família d'en Jaume, el papa, la mama, l'avi i l'àvia.</desc>
-    <length units="minutes">00:01:42</length>
+  <programme start="20261207183508 +0000" channel="sx3" stop="20261207192253 +0000">
+    <title lang="ca">El món prodigiós. París, les aventures de Toxibug i l'Urpa Noire</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">EL MÓN PRODIGIÓS. PARÍS, LES AVENTURES DE TOXIBUG I L'URPA NOIRE 'Miraculous World: Paris, les aventures de Toxinelle et Griffe Noire'Direcció: Thomas AstrucGuió: Thomas AstrucProducció: Method Animation, SAMG Animation, Mediawan Kids &amp; Family, Zagtoon, Disney+Any: 2023Durada: 50País: FrançaFotografia: AnimacióLadybug i el Gat Noir descobreixen que existeix un món paral·lel en què els portadors dels prodigis de la marieta i del gat negre són dolents i, en canvi, el portador del prodigi de la papallona es fa dir Hespèria i és un heroi que lluita pel bé dels altres. Toxibug i l'Urpa Noire apareixen a París amb molt males intencions. Aconseguiran Ladybug i el Gat Noir, amb l'ajuda de l'Alya, fer que Toxibug i l'Urpa Noire s'adonin que serian més feliços fent el bé?</desc>
+    <length units="minutes">00:47:45</length>
   </programme>
-  <programme start="20261207055724 +0000" channel="sx3" stop="20261207060000 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">Les pomes i els plàtans</sub-title>
-    <desc lang="ca">Ens nens canten la cançó de les pomes i els plàtans, però d'una manera molt divertida.</desc>
-    <length units="minutes">00:02:36</length>
+  <programme start="20261207192253 +0000" channel="sx3" stop="20261207195128 +0000">
+    <title lang="ca">Fuet</title>
+    <sub-title lang="ca">La democràcia és el trend de moda a Grècia</sub-title>
+    <desc lang="ca">El Fuet continua fent trapelleries. Aquest cop ha viatjat fins a la Grècia clàssica per canviar les idees dels filòsofs. El Jau Coloma i la Kiry, gràcies a l'ajuda de l'Anna, viatjaran fins a Atenes, on acaba de néixer una nova manera de decidir les coses: la democràcia.</desc>
+    <length units="minutes">00:28:35</length>
   </programme>
 </tv>
