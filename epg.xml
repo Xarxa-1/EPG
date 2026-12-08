@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261208060000 +0000" channel="tv3" stop="20261208070000 +0000">
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261208175400 +0000" channel="tv3" stop="20261208200919 +0000">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">FC Barcelona-RCD Espanyol / Lliga F / J13</sub-title>
+    <desc lang="ca">Les blaugranes lideren la classificació amb 10 victòries, 1 empat i 1 derrota. Les blanc-i-blaves, que estan fent una bona temporada, tenen 5 partits guanyats, 3 empatats i 4 perduts.</desc>
+    <length units="minutes">02:15:19</length>
+  </programme>
+  <programme start="20261208200919 +0000" channel="tv3" stop="20261208202341 +0000">
+    <title lang="ca">ZZ</title>
+    <sub-title lang="ca">163</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:14:22</length>
+  </programme>
+  <programme start="20261208171855 +0000" channel="tv3" stop="20261208181758 +0000">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Viena</sub-title>
+    <desc lang="ca">En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.</desc>
+    <length units="minutes">00:59:03</length>
+  </programme>
+  <programme start="20261208181758 +0000" channel="tv3" stop="20261208191701 +0000">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Copenhaguen</sub-title>
+    <desc lang="ca">A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.</desc>
+    <length units="minutes">00:59:03</length>
+  </programme>
+  <programme start="20261208180637 +0000" channel="tvi" stop="20261208193136 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Les veus del Pamano (II)</sub-title>
+    <desc lang="ca">LES VEUS DEL PAMANOProducció: Televisió de Catalunya, Diagonal Televisió i Mallerich Films amb la col·laboració de l' ICIC, 2009Direcció: Lluís M. GüellGuions: Xesc Barceló i Eduard Cortés, basats en la novel·la homònima d'en Jaume CabréDirecció de fotografia: Raimon LordaMúsica: Mauricio VillavecchiaProducció executiva TVC: Elisa Plaza i Jordi SerraIntèrprets: Roger Coma (Oriol), Francesc Orella (Targa), Montse Germán (Elisenda), Mar Ulldemolins (Rosa), Àlex Brendemühl (Tinent Marcò), Rosa Renom (Tina), Lluïsa Castell (Glòria), Pau Poch (Ventureta), Àurea Márquez (la Bàscones), Ruben Ametllé (Balansó), Lolo Herrero (Arcadio) i Xevi Vilar (Jacinto)1943. En plena postguerra, un jove mestre d'escola és destinat a un petit poble dels Pirineus, on s'estableix amb la seva dona embarassada. Però molt aviat la seva idea d'una vida idíl·lica a la muntanya s'esvairà i es veurà obligat a portar una doble vida, atrapat entre el sector falangista del poble i les lluites secretes dels maquis. Cinquanta anys més tard, una mestra d'escola trobarà les llibretes on el jove va deixar constància de la seva veritat, diametralment oposada a la història oficial que ha passat de generació a generació.</desc>
+    <length units="minutes">01:24:59</length>
+  </programme>
+  <programme start="20261208193136 +0000" channel="tvi" stop="20261208195729 +0000">
+    <title lang="ca">Caràcter</title>
+    <sub-title lang="ca">3</sub-title>
+    <desc lang="ca">Per conversar sobre la seva darrera pel·lícula, Ballbè es troba amb el cineasta Albert Serra i el seu actor, el crític d'art i poeta Vicenç Altaió, mentre fan una de les seves habituals passejades pel Cap de Creus. Un altre binomi és el que ens presenta la ballarina, coreògrafa, realitzadora i guitarrista de 'Les Sueques', Tuixent Benet, explicant la seva passió per les matemàtiques i com les aplica a la dansa. Rambles avall, la Bibiana queda amb Marcel·lí Antúnez per celebrar la seva exposició retrospectiva a l'Arts Santa Mònica, en el marc de la qual Esperit! ens interpreta la banda sonora del programa, presentant el seu darrer treball, 'La Lluminosa'.</desc>
+    <length units="minutes">00:25:53</length>
+  </programme>
+  <programme start="20261208170000 +0000" channel="324" stop="20261208183000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11901</sub-title>
+    <sub-title lang="ca">11907</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261208070000 +0000" channel="tv3" stop="20261208100000 +0000">
+  <programme start="20261208183000 +0000" channel="324" stop="20261208200000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11903</sub-title>
+    <sub-title lang="ca">11908</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261208064110 +0000" channel="tv3" stop="20261208071052 +0000">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Història d'una llonganissa</sub-title>
-    <desc lang="ca">La llonganissa és un producte càrnic de gran valor nutricional i de molta tradició al nostre país. De fet, Vic se'n pot considerar la capital mundial. Però tot el procés d'elaboració es du a terme a Vic? Reconstruirem la història complerta d'una llonganissa. Seguirem la pista d'aquest aliment a través de l'assecador on es va curar, la fàbrica on es va embutir, l'escorxador en el que varen sacrificar el porc, la granja on es va engreixar, la truja que el va parir i el mascle que el va engendrar per inseminació artificial.</desc>
-    <length units="minutes">00:29:42</length>
+  <programme start="20261208173703 +0000" channel="esport3" stop="20261208183307 +0000">
+    <title lang="ca">Tenis taula</title>
+    <sub-title lang="ca">Trofeu Ciutat de Barcelona 2026</sub-title>
+    <desc lang="ca">Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
+    <length units="minutes">00:56:04</length>
   </programme>
-  <programme start="20261208071052 +0000" channel="tv3" stop="20261208073544 +0000">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Oli d'oliva: l'or líquid</sub-title>
-    <desc lang="ca">Els efectes beneficiosos de l'oli d'oliva seran exposats demà a 'Quèquicom', amb el reportatge titulat 'L'oli d'oliva: l'or líquid', elaborat per Pere Renom i Dani Vallvé, i que s'emetrà a partir de les 21.45.L'oli d'oliva és l'or líquid pel color, però sobretot perquè és un aliment molt beneficiós per a la salut. S'ha demostrat que prevé les malalties cardiovasculars i alguns tipus de càncers. Un equip de la UAB ha descobert els mecanismes moleculars pels quals l'oli d'oliva verge ajuda a alentir el càncer de mama. Ha vist també que per obtenir el màxim profit de l'oli d'oliva cal consumir-ne poca quantitat, però de molta qualitat i durant tota la vida. El reporter Pere Renom tasta a la Universitat de Lleida un oli reforçat amb antioxidants, especialment indicat per a persones hipertenses. També cull olives, en fa oli al molí i visita a l'IRTA l'olivera més famosa del món, la i-18, a partir de la qual s'han produït 14 milions de plantes. El color de l'oliL'oli d'oliva és l'or líquid, d'entrada, pel color. En realitat, a l'inici de la campanya és de color verd, per la presència de clorofil·les, i a mesura que avança la temporada adquireix els característics colors grocs i daurats per la presència dels carotenoides i les xantofil·les. És el mateix que passa amb les fulles a la tardor. Josep Maria Mallafré és productor d'oli d'oliva de Riudoms, al Baix Camp, i mostra el procés de recol·lecció i premsada. L'oli d'oliva verge és el que s'obté en la primera premsada de les olives. Segons el grau d'acidesa, aquest oli pot ser, a més, extra.Per tenir olis de més qualitat, a l'IRTA (Institut de Recerca i Tècnica Agroalimentària) de Mas Bover, Joan Tous i altres col·laboradors investiguen amb diferents varietats i mètodes de conreu. Són també els responsables de l'obtenció de l'i-18, un clon d'una olivera arbequina a partir de la qual s'han produït 14 milions de plantes. Aquest clon es va seleccionar perquè destacava sobretot en productivitat, reg</desc>
-    <length units="minutes">00:24:52</length>
+  <programme start="20261208183307 +0000" channel="esport3" stop="20261208190000 +0000">
+    <title lang="ca">Top gols La Lliga</title>
+    <sub-title lang="ca">Jornada 15</sub-title>
+    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
+    <length units="minutes">00:26:53</length>
   </programme>
-  <programme start="20261208060000 +0000" channel="tvi" stop="20261208070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11901</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261208174322 +0000" channel="sx3" stop="20261208182508 +0000">
+    <title lang="ca">La Patrulla Peluda: La Superpatrulla</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Un meteorit que cau a Badia Aventures dona superpoders a qui el toca, i la Patrulla Peluda haurà d'evitar que l'alcalde Humdinger i el seu nebot se n'aprofitin per fer-ne de les seves.</desc>
+    <length units="minutes">00:41:46</length>
   </programme>
-  <programme start="20261208070000 +0000" channel="tvi" stop="20261208100001 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11903</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:01</length>
-  </programme>
-  <programme start="20261208060000 +0000" channel="324" stop="20261208070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11902</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261208070000 +0000" channel="324" stop="20261208100000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11903</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:00</length>
-  </programme>
-  <programme start="20261208064425 +0000" channel="esport3" stop="20261208065908 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5590</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:14:43</length>
-  </programme>
-  <programme start="20261208065908 +0000" channel="esport3" stop="20261208083112 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Lliga al sac; Mayola Academy i 'El Colegiado'</sub-title>
-    <desc lang="ca">Carles Fité, Jordi Martí, Juli Garcia, Joan Poquí i Joaquín Maroto comenten la jornada de lliga que ha deixat el Barça molt lluny dels seus perseguidors. En Marc Mayola analitza alguns aspectes tàctics del Barça-Celta i en Joan Fàbregas jutja les jugades polèmiques.</desc>
-    <length units="minutes">01:32:04</length>
-  </programme>
-  <programme start="20261208064534 +0000" channel="sx3" stop="20261208065739 +0000">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">La cabana d'en Henri</sub-title>
-    <desc lang="ca">Una formiga lleó ha atacat el formiguer i s'ha d'evacuar immediatament. La Maia i en Willi de seguida s'han ofert voluntaris per ajudar les formigues. Estan convençuts que la cabana d'en Henri, una formiga excepcional que han conegut abans, serà perfecta per guarda-hi els ous fins que passi el perill. El problema és que és un secret, que en Henri té una cabana. Què han de fer ara?!</desc>
-    <length units="minutes">00:12:05</length>
-  </programme>
-  <programme start="20261208065739 +0000" channel="sx3" stop="20261208071923 +0000">
+  <programme start="20261208182508 +0000" channel="sx3" stop="20261208183713 +0000">
     <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla Voladora</sub-title>
-    <desc lang="ca">La Patrulla Peluda s'enlaira a bord d'un vehicle nou, el Patrullavió! I el podran estrenar de seguida per salvar en François i el capità Turbot, que han quedat atrapats en una illa amb uns micos després de l'erupció d'un volcà.</desc>
-    <length units="minutes">00:21:44</length>
+    <sub-title lang="ca">La Patrulla salva els amics que floten</sub-title>
+    <desc lang="ca">Una nau espacial que està espatllada es posa a llançar rajos antigravetat i en Ryder i els cadells l'hauran d'arreglar.</desc>
+    <length units="minutes">00:12:05</length>
   </programme>
 </tv>
