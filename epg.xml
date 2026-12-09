@@ -1,90 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261208175400 +0000" channel="tv3" stop="20261208200919 +0000">
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261209010000 +0000" channel="tv3" stop="20261209040000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11911</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">03:00:00</length>
+  </programme>
+  <programme start="20261209040000 +0000" channel="tv3" stop="20261209050031 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Miguel Talavera Power Trio</sub-title>
+    <desc lang="ca">Miguel Talavera és un guitarrista incansable a l'hora de defensar el seu so i la seva visió del blues. El 'Power Trio' és aquest format de banda que es va definir als anys seixanta i setanta com a rock-blues. Talavera és un músic que ens pot dur des de la tècnica del finger-picking, més pròxima al country, fins al blues més profund i ho farà juntament amb Miki Santamaría, al baix, i Miguel Ballester, a la bateria.</desc>
+    <length units="minutes">01:00:31</length>
+  </programme>
+  <programme start="20261209035829 +0000" channel="tv3" stop="20261209044541 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La perxa d'atletisme</sub-title>
+    <desc lang="ca">Tots hem passat tardes de Jocs Olímpics mirant esports que no coneixem. El salt de perxa, per exemple. Com pot ser que aquell pal aguanti el pes d'una persona mentre es doblega i es torna a posar recte? Dediquem el capítol a la perxa d'atletisme. Ens visita en Max Codinach, de Gavina.mp3, que també és poeta i té un llibre (tot i que es veu que no ho sabia). Amb l'Arnau Tordera i la Laia Glück interpreten 'Sempre instint'. Sortim a passejar en Rufus per la defensa de Baler, a les Filipines del 1898.</desc>
+    <length units="minutes">00:47:12</length>
+  </programme>
+  <programme start="20261209044541 +0000" channel="tv3" stop="20261209050700 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Miquel Serra</sub-title>
+    <desc lang="ca">Aquest especial de 'Les feres' documenta un altre moment històric: l'últim concert de la banda del músic eivissenc, però establert a Manacor, Miquel Serra. El cantant i guitarrista, que ha enregistrat deu discos en gairebé quinze anys de trajectòria musical, s'acomiada de moment d'una formació que no ha tingut mai un nom concret però que l'ha acompanyat al llarg d'un repertori extens i melòdic, impulsat per brots de psicodèlia i amb un cor folk i pop. De moment, Miquel Serra sembla encetar una nova etapa més íntima amb el disc 'Consolacions' i amb l'edició d'una mena d'autobiografia singular amb el mateix títol.  Miquel Serra – veu i guitarra Jorra Santiago – guitarra Michael Mesquida – baix Miquel Perelló – bateria Xisco Perelló – bateria Simó Femenias – ukelele i veu  'L'elegància dorm' 'Petit omnívor' 'Opilions' 'Entorn de serena violència' '10 minuts' Localització: Can Lliro, a Manacor, Mallorca Data: 28 de febrer del 2025</desc>
+    <length units="minutes">00:21:19</length>
+  </programme>
+  <programme start="20261209001323 +0000" channel="tvi" stop="20261209060001 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11911</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:46:38</length>
+  </programme>
+  <programme start="20261209010000 +0000" channel="324" stop="20261209060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11911</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261209060000 +0000" channel="324" stop="20261209080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11912</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261209030521 +0000" channel="esport3" stop="20261209045439 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Barça-iLERNA Lleida / Lliga / J11</sub-title>
+    <desc lang="ca">Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.</desc>
+    <length units="minutes">01:49:18</length>
+  </programme>
+  <programme start="20261209045439 +0000" channel="esport3" stop="20261209064939 +0000">
     <title lang="ca">Futbol</title>
     <sub-title lang="ca">FC Barcelona-RCD Espanyol / Lliga F / J13</sub-title>
     <desc lang="ca">Les blaugranes lideren la classificació amb 10 victòries, 1 empat i 1 derrota. Les blanc-i-blaves, que estan fent una bona temporada, tenen 5 partits guanyats, 3 empatats i 4 perduts.</desc>
-    <length units="minutes">02:15:19</length>
+    <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261208200919 +0000" channel="tv3" stop="20261208202341 +0000">
-    <title lang="ca">ZZ</title>
-    <sub-title lang="ca">163</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:14:22</length>
+  <programme start="20261209035438 +0000" channel="sx3" stop="20261209041516 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Camaleó</sub-title>
+    <desc lang="ca">Amb la tornada de la Lila a l'institut, es revolucionen els llocs que ocupen els alumnes a l'aula, i al final la Marinette acaba seient sola al fons de tot. Al mateix temps, la Marinette vol deixar en evidència les mentides de la Lila, però l'Esfinx aprofita aquests sentiments de ràbia i rivalitat per intentar sembrar el caos.</desc>
+    <length units="minutes">00:20:38</length>
   </programme>
-  <programme start="20261208171855 +0000" channel="tv3" stop="20261208181758 +0000">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Viena</sub-title>
-    <desc lang="ca">En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.</desc>
-    <length units="minutes">00:59:03</length>
-  </programme>
-  <programme start="20261208181758 +0000" channel="tv3" stop="20261208191701 +0000">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Copenhaguen</sub-title>
-    <desc lang="ca">A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.</desc>
-    <length units="minutes">00:59:03</length>
-  </programme>
-  <programme start="20261208180637 +0000" channel="tvi" stop="20261208193136 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Les veus del Pamano (II)</sub-title>
-    <desc lang="ca">LES VEUS DEL PAMANOProducció: Televisió de Catalunya, Diagonal Televisió i Mallerich Films amb la col·laboració de l' ICIC, 2009Direcció: Lluís M. GüellGuions: Xesc Barceló i Eduard Cortés, basats en la novel·la homònima d'en Jaume CabréDirecció de fotografia: Raimon LordaMúsica: Mauricio VillavecchiaProducció executiva TVC: Elisa Plaza i Jordi SerraIntèrprets: Roger Coma (Oriol), Francesc Orella (Targa), Montse Germán (Elisenda), Mar Ulldemolins (Rosa), Àlex Brendemühl (Tinent Marcò), Rosa Renom (Tina), Lluïsa Castell (Glòria), Pau Poch (Ventureta), Àurea Márquez (la Bàscones), Ruben Ametllé (Balansó), Lolo Herrero (Arcadio) i Xevi Vilar (Jacinto)1943. En plena postguerra, un jove mestre d'escola és destinat a un petit poble dels Pirineus, on s'estableix amb la seva dona embarassada. Però molt aviat la seva idea d'una vida idíl·lica a la muntanya s'esvairà i es veurà obligat a portar una doble vida, atrapat entre el sector falangista del poble i les lluites secretes dels maquis. Cinquanta anys més tard, una mestra d'escola trobarà les llibretes on el jove va deixar constància de la seva veritat, diametralment oposada a la història oficial que ha passat de generació a generació.</desc>
-    <length units="minutes">01:24:59</length>
-  </programme>
-  <programme start="20261208193136 +0000" channel="tvi" stop="20261208195729 +0000">
-    <title lang="ca">Caràcter</title>
-    <sub-title lang="ca">3</sub-title>
-    <desc lang="ca">Per conversar sobre la seva darrera pel·lícula, Ballbè es troba amb el cineasta Albert Serra i el seu actor, el crític d'art i poeta Vicenç Altaió, mentre fan una de les seves habituals passejades pel Cap de Creus. Un altre binomi és el que ens presenta la ballarina, coreògrafa, realitzadora i guitarrista de 'Les Sueques', Tuixent Benet, explicant la seva passió per les matemàtiques i com les aplica a la dansa. Rambles avall, la Bibiana queda amb Marcel·lí Antúnez per celebrar la seva exposició retrospectiva a l'Arts Santa Mònica, en el marc de la qual Esperit! ens interpreta la banda sonora del programa, presentant el seu darrer treball, 'La Lluminosa'.</desc>
-    <length units="minutes">00:25:53</length>
-  </programme>
-  <programme start="20261208170000 +0000" channel="324" stop="20261208183000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11907</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20261208183000 +0000" channel="324" stop="20261208200000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11908</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20261208173703 +0000" channel="esport3" stop="20261208183307 +0000">
-    <title lang="ca">Tenis taula</title>
-    <sub-title lang="ca">Trofeu Ciutat de Barcelona 2026</sub-title>
-    <desc lang="ca">Finals del 39è Trofeu Internacional Ciutat de Barcelona que es disputen al Poliesportiu La Salle Bonanova.</desc>
-    <length units="minutes">00:56:04</length>
-  </programme>
-  <programme start="20261208183307 +0000" channel="esport3" stop="20261208190000 +0000">
-    <title lang="ca">Top gols La Lliga</title>
-    <sub-title lang="ca">Jornada 15</sub-title>
-    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <length units="minutes">00:26:53</length>
-  </programme>
-  <programme start="20261208174322 +0000" channel="sx3" stop="20261208182508 +0000">
-    <title lang="ca">La Patrulla Peluda: La Superpatrulla</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Un meteorit que cau a Badia Aventures dona superpoders a qui el toca, i la Patrulla Peluda haurà d'evitar que l'alcalde Humdinger i el seu nebot se n'aprofitin per fer-ne de les seves.</desc>
-    <length units="minutes">00:41:46</length>
-  </programme>
-  <programme start="20261208182508 +0000" channel="sx3" stop="20261208183713 +0000">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva els amics que floten</sub-title>
-    <desc lang="ca">Una nau espacial que està espatllada es posa a llançar rajos antigravetat i en Ryder i els cadells l'hauran d'arreglar.</desc>
-    <length units="minutes">00:12:05</length>
+  <programme start="20261209041516 +0000" channel="sx3" stop="20261209043606 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Animaestro</sub-title>
+    <desc lang="ca">Avui hi ha la presentació de la pel·lícula de dibuixos animats inspirada en Ladybug i el Gat Noir, i la Marinette és l'encarregada de servir el càtering que ha preparat el seu pare. Hi assisteixen molts famosos, a l'estrena, però ningú coneix el Thomas Astruc, el director de la pel·lícula, que no s'ho prendrà gaire bé.</desc>
+    <length units="minutes">00:20:50</length>
   </programme>
 </tv>
