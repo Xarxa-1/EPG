@@ -1,84 +1,100 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
-  <programme start="20261209010000 +0000" channel="tv3" stop="20261209040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11911</sub-title>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261209193005 +0000" channel="tv3" stop="20261209210000 +0000">
+    <title lang="ca">Gala</title>
+    <sub-title lang="ca">Gala Blaugrana Solidària</sub-title>
+    <desc lang="ca">La Llotja de Mar és l'escenari de la primera edició d'aquesta gala que organitzen el FC Barcelona i la Fundació Barça en favor dels infants amb malalties greus.</desc>
+    <length units="minutes">01:29:55</length>
+  </programme>
+  <programme start="20261209210000 +0000" channel="tv3" stop="20261209215918 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7412</sub-title>
+    <length units="minutes">00:59:18</length>
+  </programme>
+  <programme start="20261209200804 +0000" channel="tv3" stop="20261209205945 +0000">
+    <title lang="ca">L'ascens dels Nazis</title>
+    <sub-title lang="ca">Els primers sis mesos al poder</sub-title>
+    <desc lang="ca">A principis de 1933, Hitler és el canceller d'Alemanya però no té el poder absolut. El seu objectiu és el desmantellament de l'estat alemany.</desc>
+    <length units="minutes">00:51:41</length>
+  </programme>
+  <programme start="20261209205945 +0000" channel="tv3" stop="20261209210218 +0000">
+    <title lang="ca">SENSE FI CANAL 33</title>
+    <sub-title lang="ca">0</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">03:00:00</length>
+    <length units="minutes">00:02:33</length>
   </programme>
-  <programme start="20261209040000 +0000" channel="tv3" stop="20261209050031 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Miguel Talavera Power Trio</sub-title>
-    <desc lang="ca">Miguel Talavera és un guitarrista incansable a l'hora de defensar el seu so i la seva visió del blues. El 'Power Trio' és aquest format de banda que es va definir als anys seixanta i setanta com a rock-blues. Talavera és un músic que ens pot dur des de la tècnica del finger-picking, més pròxima al country, fins al blues més profund i ho farà juntament amb Miki Santamaría, al baix, i Miguel Ballester, a la bateria.</desc>
-    <length units="minutes">01:00:31</length>
-  </programme>
-  <programme start="20261209035829 +0000" channel="tv3" stop="20261209044541 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La perxa d'atletisme</sub-title>
-    <desc lang="ca">Tots hem passat tardes de Jocs Olímpics mirant esports que no coneixem. El salt de perxa, per exemple. Com pot ser que aquell pal aguanti el pes d'una persona mentre es doblega i es torna a posar recte? Dediquem el capítol a la perxa d'atletisme. Ens visita en Max Codinach, de Gavina.mp3, que també és poeta i té un llibre (tot i que es veu que no ho sabia). Amb l'Arnau Tordera i la Laia Glück interpreten 'Sempre instint'. Sortim a passejar en Rufus per la defensa de Baler, a les Filipines del 1898.</desc>
-    <length units="minutes">00:47:12</length>
-  </programme>
-  <programme start="20261209044541 +0000" channel="tv3" stop="20261209050700 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Miquel Serra</sub-title>
-    <desc lang="ca">Aquest especial de 'Les feres' documenta un altre moment històric: l'últim concert de la banda del músic eivissenc, però establert a Manacor, Miquel Serra. El cantant i guitarrista, que ha enregistrat deu discos en gairebé quinze anys de trajectòria musical, s'acomiada de moment d'una formació que no ha tingut mai un nom concret però que l'ha acompanyat al llarg d'un repertori extens i melòdic, impulsat per brots de psicodèlia i amb un cor folk i pop. De moment, Miquel Serra sembla encetar una nova etapa més íntima amb el disc 'Consolacions' i amb l'edició d'una mena d'autobiografia singular amb el mateix títol.  Miquel Serra – veu i guitarra Jorra Santiago – guitarra Michael Mesquida – baix Miquel Perelló – bateria Xisco Perelló – bateria Simó Femenias – ukelele i veu  'L'elegància dorm' 'Petit omnívor' 'Opilions' 'Entorn de serena violència' '10 minuts' Localització: Can Lliro, a Manacor, Mallorca Data: 28 de febrer del 2025</desc>
-    <length units="minutes">00:21:19</length>
-  </programme>
-  <programme start="20261209001323 +0000" channel="tvi" stop="20261209060001 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11911</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:46:38</length>
-  </programme>
-  <programme start="20261209010000 +0000" channel="324" stop="20261209060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11911</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261209060000 +0000" channel="324" stop="20261209080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11912</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261209030521 +0000" channel="esport3" stop="20261209045439 +0000">
+  <programme start="20261209185500 +0000" channel="tv3" stop="20261209212500 +0000">
     <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Barça-iLERNA Lleida / Lliga / J11</sub-title>
-    <desc lang="ca">Els barcelonins volen posar fi a la ratxa negativa després de 6 derrotes seguides entre la Lliga i l'Eurolliga. Els lleidatans, penúltims, també necessiten la victòria. Aquests dos equips van disputar la final de l'última Lliga Catalana amb victòria blaugrana per 96 a 87.</desc>
-    <length units="minutes">01:49:18</length>
+    <sub-title lang="ca">- Ratiopharm Ulm-Kids&amp;Us Manresa / Eurocup / J9</sub-title>
+    <desc lang="ca">Els manresans, tercers classificats, visiten la pista d'un dels seus principals perseguidors. Al Nou Congost, es van imposar al conjunt alemany per 101 a 89.</desc>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20261209045439 +0000" channel="esport3" stop="20261209064939 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">FC Barcelona-RCD Espanyol / Lliga F / J13</sub-title>
-    <desc lang="ca">Les blaugranes lideren la classificació amb 10 victòries, 1 empat i 1 derrota. Les blanc-i-blaves, que estan fent una bona temporada, tenen 5 partits guanyats, 3 empatats i 4 perduts.</desc>
-    <length units="minutes">01:55:00</length>
+  <programme start="20261209193006 +0000" channel="tv3" stop="20261209231006 +0000">
+    <title lang="ca">E3D</title>
+    <sub-title lang="ca">- Gala Blaugrana solidària</sub-title>
+    <desc lang="ca">La Llotja de Mar és l'escenari de la primera edició d'aquesta gala que organitzen el FC Barcelona i la Fundació Barça en favor dels infants amb malalties greus.</desc>
+    <length units="minutes">03:40:00</length>
   </programme>
-  <programme start="20261209035438 +0000" channel="sx3" stop="20261209041516 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Camaleó</sub-title>
-    <desc lang="ca">Amb la tornada de la Lila a l'institut, es revolucionen els llocs que ocupen els alumnes a l'aula, i al final la Marinette acaba seient sola al fons de tot. Al mateix temps, la Marinette vol deixar en evidència les mentides de la Lila, però l'Esfinx aprofita aquests sentiments de ràbia i rivalitat per intentar sembrar el caos.</desc>
-    <length units="minutes">00:20:38</length>
+  <programme start="20261209203233 +0000" channel="tvi" stop="20261209205239 +0000">
+    <title lang="ca">Correspondències</title>
+    <sub-title lang="ca">Correspondències entre Luna Miguel i María Sánchez</sub-title>
+    <desc lang="ca">En aquest capítol veurem les correspondències que l'escriptora, editora i periodista Luna Miguel va fer amb la veterinària de camp i escriptora María Sánchez.En la primera correspondència les dues escriptores reflexionen sobre la nostàlgia, sobre com la nostàlgia pot ser una font d'inspiració per escriure i com, de vegades, sentim nostàlgia de coses que no hem viscut.La segona carta parla sobre si hi ha una manera d'escriure femenina, de dona. Són els temes dels que parlen? La manera visceral des d'on escriuren? Reflexionen també sobre com, sovint, es senten petites, com quan eren una nena, insignificants i amb por, patint el que s'anomena 'la síndrome de la impostora'. La tercera carta parla sobre els viatges, com busquen refugi allà on poden i com, quan menys t'ho esperes, el trobes.El capítol acaba amb un manifest-homenatge a Agnès Varda amb diferents dones feministes que es pregunten 'què vol dir ser dona'.</desc>
+    <length units="minutes">00:20:06</length>
   </programme>
-  <programme start="20261209041516 +0000" channel="sx3" stop="20261209043606 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Animaestro</sub-title>
-    <desc lang="ca">Avui hi ha la presentació de la pel·lícula de dibuixos animats inspirada en Ladybug i el Gat Noir, i la Marinette és l'encarregada de servir el càtering que ha preparat el seu pare. Hi assisteixen molts famosos, a l'estrena, però ningú coneix el Thomas Astruc, el director de la pel·lícula, que no s'ho prendrà gaire bé.</desc>
-    <length units="minutes">00:20:50</length>
+  <programme start="20261209205239 +0000" channel="tvi" stop="20261209210000 +0000">
+    <title lang="ca">Xarxa Natura</title>
+    <sub-title lang="ca">L''Albera</sub-title>
+    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
+    <length units="minutes">00:07:21</length>
+  </programme>
+  <programme start="20261209200000 +0000" channel="324" stop="20261209210000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11918</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261209210000 +0000" channel="324" stop="20261209220500 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7412</sub-title>
+    <length units="minutes">01:05:00</length>
+  </programme>
+  <programme start="20261209203000 +0000" channel="esport3" stop="20261209221603 +0000">
+    <title lang="ca">Handbol</title>
+    <sub-title lang="ca">Barça-SC Magdeburg / EHF Champions / Main Round J4</sub-title>
+    <desc lang="ca">El liderat del grup, en joc. Aquests dos grans equips estan empatats després d'haver guanyat tots els partits disputats. Els catalans (4) i els alemanys (2) s'han repartit els últims sis títols de la màxima competició europea.</desc>
+    <length units="minutes">01:46:03</length>
+  </programme>
+  <programme start="20261209221603 +0000" channel="esport3" stop="20261209230000 +0000">
+    <title lang="ca">Gales esportives</title>
+    <sub-title lang="ca">Gala Blaugrana Solidària</sub-title>
+    <desc lang="ca">La Llotja de Mar és l'escenari de la primera edició d'aquesta gala que organitzen el FC Barcelona i la Fundació Barça en favor dels infants amb malalties greus.</desc>
+    <length units="minutes">00:43:57</length>
+  </programme>
+  <programme start="20261209201646 +0000" channel="sx3" stop="20261209203955 +0000">
+    <title lang="ca">Henry Danger</title>
+    <sub-title lang="ca">Aneguet de goma</sub-title>
+    <desc lang="ca">Amb els pares fora de casa, en Henry intenta seguir les normes que li han deixat, però en Jasper el tempta a aprofitar l'ocasió per divertir-se.</desc>
+    <length units="minutes">00:23:09</length>
+  </programme>
+  <programme start="20261209203955 +0000" channel="sx3" stop="20261209210016 +0000">
+    <title lang="ca">Henry Danger</title>
+    <sub-title lang="ca">Retallades</sub-title>
+    <desc lang="ca">L'Ajuntament retalla dràsticament el pressupost del Capità Man i en Kid Danger, que han de buscar maneres d'estalviar diners sense deixar de combatre el crim.</desc>
+    <length units="minutes">00:20:21</length>
   </programme>
 </tv>
