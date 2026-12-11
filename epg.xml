@@ -1,7 +1,13 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
@@ -9,79 +15,76 @@
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <programme start="20261210102952 +0000" channel="tv3" stop="20261210135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1867</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:08</length>
+  <programme start="20261211050000 +0000" channel="tv3" stop="20261211060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Shu-Shu</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261210135500 +0000" channel="tv3" stop="20261210143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7093</sub-title>
-    <length units="minutes">00:35:00</length>
-  </programme>
-  <programme start="20261210120943 +0000" channel="tv3" stop="20261210130243 +0000">
-    <title lang="ca">Atrapa'm si pots</title>
-    <sub-title lang="ca">132</sub-title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="minutes">00:53:00</length>
-  </programme>
-  <programme start="20261210130243 +0000" channel="tv3" stop="20261210135549 +0000">
-    <title lang="ca">Atrapa'm si pots</title>
-    <sub-title lang="ca">133</sub-title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="minutes">00:53:06</length>
-  </programme>
-  <programme start="20261210102952 +0000" channel="tvi" stop="20261210140400 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1867</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:34:08</length>
-  </programme>
-  <programme start="20261210140400 +0000" channel="tvi" stop="20261210142938 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7093</sub-title>
-    <length units="minutes">00:25:38</length>
-  </programme>
-  <programme start="20261210120000 +0000" channel="324" stop="20261210135500 +0000">
+  <programme start="20261211060000 +0000" channel="tv3" stop="20261211080000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11923</sub-title>
+    <sub-title lang="ca">11930</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:55:00</length>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261210135500 +0000" channel="324" stop="20261210143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7093</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261211055106 +0000" channel="tv3" stop="20261211055700 +0000">
+    <title lang="ca">Xarxa Natura</title>
+    <sub-title lang="ca">Medes</sub-title>
+    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
+    <length units="minutes">00:05:54</length>
   </programme>
-  <programme start="20261210112708 +0000" channel="esport3" stop="20261210130000 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Cop d'autoritat a Europa; pendents de la Champions i 'El predicador'</sub-title>
-    <desc lang="ca">Lluís Carrasco, Víctor Lozano, Gemma Mallorca i Joan Poquí comenten la victòria del Barça contra el Manchester City i la resta de la jornada de la Champions. L'Òscar Pérez-Dolz predica els manaments del bon culer.</desc>
-    <length units="minutes">01:32:52</length>
+  <programme start="20261211055700 +0000" channel="tv3" stop="20261211060004 +0000">
+    <title lang="ca">VIDEOCLIPS CATALANS</title>
+    <sub-title lang="ca">- P.A.W.N. GANG - IO VULDRIA SABER</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:03:04</length>
   </programme>
-  <programme start="20261210130000 +0000" channel="esport3" stop="20261210140136 +0000">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">3302</sub-title>
-    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
-    <length units="minutes">01:01:36</length>
+  <programme start="20261211050000 +0000" channel="tvi" stop="20261211060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Shu-Shu</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261210123234 +0000" channel="sx3" stop="20261210125500 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Quin trencacolls!</sub-title>
-    <desc lang="ca">Mentre en Chris i en Martin intenten esbrinar com és que les girafes tenen el coll tan llarg, una girafa molt trapella els comença a prendre trossos del vestit de poder animal i provisions de la nau Tortuga. A més de tenir el coll molt llarg, també la sap molt llarga! I si no l'aturen a temps, al final potser acabaran tots amb l'aigua al coll!</desc>
-    <length units="minutes">00:22:26</length>
+  <programme start="20261211060000 +0000" channel="tvi" stop="20261211080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11930</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261210125500 +0000" channel="sx3" stop="20261210131725 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">En Kaito Kid i el truc de la corona (segona part)</sub-title>
-    <desc lang="ca">En Conan descobreix on és la corona desapareguda i revela el truc que ha fet servir en Kaito Kid per amagar-la. Aquest truc apunta directament a un dels tres sospitosos. El lladre, desemmascarat, demostra que ho tenia tot perfectament planejat per fugir de la sala d'exposicions i emportar-se la joia malgrat la presència de la policia i el túnel del vent que en Jirokichi Suzuki havia dissenyat expressament per atrapar-lo.</desc>
-    <length units="minutes">00:22:25</length>
+  <programme start="20261211010000 +0000" channel="324" stop="20261211060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11929</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261211060000 +0000" channel="324" stop="20261211080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11930</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261211054737 +0000" channel="esport3" stop="20261211062127 +0000">
+    <title lang="ca">Espòiler</title>
+    <sub-title lang="ca">- El Changan Deepal S07, l'Omoda 7 SHS, el Range Rover i el WEC al Circuit de...</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:33:50</length>
+  </programme>
+  <programme start="20261211062127 +0000" channel="esport3" stop="20261211063320 +0000">
+    <title lang="ca">Temps de neu</title>
+    <sub-title lang="ca">De les primeres esquiades a l'espectacle del freeride</sub-title>
+    <desc lang="ca">En el segon capítol de Temps de Neu analitzem un inici de temporada marcat per l'escassetat de neu al Pirineu i descobrim el paper de la neu de cultiu. Vivim les primeres esquiades a Boí Taüll i ens traslladem a Val Thorens, als Alps francesos. Aprenem a revisar el material, analitzem els avantatges del sistema BOA en les botes d'esquí i descobrim com millorar la tècnica enregistrant les nostres baixades. Tanquem el programa amb les espectaculars imatges de «We Can't Not», una producció que ens endinsa en el món del freeride i ens mostra què s'amaga darrere les càmeres d'una pel·lícula d'esquí.</desc>
+    <length units="minutes">00:11:53</length>
+  </programme>
+  <programme start="20261211055355 +0000" channel="sx3" stop="20261211055725 +0000">
+    <title lang="ca">Looloo Kids (cançons)</title>
+    <sub-title lang="ca">Txu-txu-uà, uà, uà</sub-title>
+    <desc lang="ca">En Jaume, l'elefant i el dinosaure Zigaloo, canten la cançó del Txu-txu-uà, uà, uà.</desc>
+    <length units="minutes">00:03:30</length>
+  </programme>
+  <programme start="20261211055725 +0000" channel="sx3" stop="20261211060000 +0000">
+    <title lang="ca">Looloo Kids (cançons)</title>
+    <sub-title lang="ca">La Gin i en Jan</sub-title>
+    <desc lang="ca">La Gin i en Jan van a buscar aigua al pou, però rellisquen i cauen.</desc>
+    <length units="minutes">00:02:35</length>
   </programme>
 </tv>
