@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261211050000 +0000" channel="tv3" stop="20261211060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Shu-Shu</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261211220702 +0000" channel="tv3" stop="20261212000102 +0000">
+    <title lang="ca">La gran pel·lícula</title>
+    <sub-title lang="ca">Alta costura</sub-title>
+    <desc lang="ca">ALTA COSTURA 'Haute couture'Direcció: Sylvie OhayonGuió: Sylvie Ohayon, Sylvie VerheydeProducció: Les Films Du Premier, Les Productions du Renard, Jouror Production, OCS, Cofimage 31, SofiTVciné 7, Région Ile-de-FranceAny: 2021Durada: 100País: FrançaMúsica: Pascal LengagneFotografia: Georges LechaptoisIntèrprets: Nathalie Baye, Lyna Khoudri, Pascale Arbillot, Claude Perron, Soumaye Bocoum, Adam Bessa, Alexandrina Turcan, Romain Brau, Claudine Vincent, Farida Ouchani, Virgile Bramley, Saïd Benchnafa, Sandra Choquet, Clotilde CourauL'Esther està al final de la seva carrera com a cap de costura al taller Dior Avenue Montaigne. Un dia, una dona jove li roba la bossa de mà al metro. En lloc de trucar a la policia, decideix fer-se'n càrrec, ja que veu l'oportunitat de transmetre les seves habilitats i l'ofici, la seva única riquesa.</desc>
+    <length units="minutes">01:54:00</length>
+  </programme>
+  <programme start="20261212000102 +0000" channel="tv3" stop="20261212013923 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Yves Saint Laurent</sub-title>
+    <desc lang="ca">YVES SAINT LAURENT 'Yves Saint Laurent'Direcció: Jalil LespertGuió: Jacques Fieschi, Jérémie Guez, Marie-Pierre Huster, Jalil LespertProducció: SND Groupe M6, Wy ProductionsAny: 2014Durada: 101País: FrançaMúsica: Ibrahim MaaloufFotografia: Thomas HardmeierIntèrprets: Pierre Niney, Guillaume Gallienne, Charlotte Le Bon, Laura Smet, Marie de Villepin, Nikolai Kinski, Ruben Alves, Astrid Whettnall, Marianne Basler, Jean-Édouard Bodziak, Adeline D'Hermy, Xavier Lafitte, Alexandre Steiger, Philippe Morier-Genoud, Anne Alvaro, Patrice Thibaud, Gérard Lartigau, Michèle Garcia, Laura Martin-Bassot, Olivier Pajot, Joakim Latzko, Laurent Maria, Arnaud Denis, Xavier Alcan, Julien Lacroix, Déborah Amsens, Sophie Riffont, Laura Giudice, Annick Christiaens.París, 1957. Amb tot just vint-i-un anys, el dissenyador de moda francès Yves Saint-Laurent és anomenat inesperadament supervisor de la gran casa de moda fundada pel Christian Dior. Tots els ulls es giren cap a aquest jove assistent quan presenta la seva primera col·lecció d'alta costura. Durant la trencadora desfilada, Yves Saint-Laurent coneix a Pierre Bergé, qui no sols es convertirà en el seu soci, sinó també en el gran amor de la seva vida. 3 anys després, crearan l'empresa YSL, que de la nit al dia es converteix en una de les marques mundials més famoses de moda i luxe. Però plagat de dubtes i dimonis, Saint-Laurent acabarà lliurant una amarga batalla contra ell mateix i contra nombrosos factors externs en la seva croada per donar-li la volta a l'immobilista món de la moda i convertir-se en una de les majors icones del segle XX.</desc>
+    <length units="minutes">01:38:21</length>
+  </programme>
+  <programme start="20261211232013 +0000" channel="tv3" stop="20261211234521 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
+    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
+    <length units="minutes">00:25:08</length>
+  </programme>
+  <programme start="20261211234521 +0000" channel="tv3" stop="20261212000959 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">El Santiaguito. Volcans en terra Maia</sub-title>
+    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés.</desc>
+    <length units="minutes">00:24:38</length>
+  </programme>
+  <programme start="20261211222540 +0000" channel="tvi" stop="20261212002410 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Elisa i Marcela</sub-title>
+    <desc lang="ca">ELISA I MARCELAProducció: Una pel·lícula original de Netflix amb coproducció de Televisió de Catalunya, Rodar y Rodar, Zenit tv, Lanube peliculas, Movies Production AIE, amb l'associació de Film Factory i la participació de Canal Sur Radio y Televisión, Televisión de Galicia i la col·laboració d'ICEC i subvenció da Axencia Galega Das Industrias Culturals, 2019Direcció i guió: Isabel CoixetDirector de fotografia: Jennifer CoxProducció executiva TVC: Oriol Sala-Patau i Cruz RodriguezProducció executiva: Joaquín Padró, Mar Targarona, Zaza Ceballos i Jose Carmona Música: Sofia Oriana Infante SoutoIntèrprets: Natalia de Molina (Elisa/Mario), Greta Fernández (Marcela), Sara Casasnovas (Ana), Tamar Novas (Andrés), María Pujalte (Mare Marcela), Francesc Orella (Pare Marcela), Manolo Solo (Alcaide) i Lluís Homar (Gobernador de Porto)1885. La Corunya. El primer dia d'escola la Marcela coneix l'Elisa, amb qui farà una gran amistat, que amb el temps comença a ser mal vista pels pares de la Marcela, que l'enviaran a estudiar fora per posar fi a les seves sospites. Els anys passen, però els sentiments es mantenen. Quan torna a Galícia, decideix anar a buscar l'Elisa i viure felices una vida en comú. Però la gent del poble comença a parlar i la parella decideix traçar un pla: l'Elisa abandonarà un temps el poble per tornar convertida en el Mario i casar-se amb la Marcela.</desc>
+    <length units="minutes">01:58:30</length>
+  </programme>
+  <programme start="20261212002410 +0000" channel="tvi" stop="20261212012939 +0000">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Sol a Groenlàndia</sub-title>
+    <desc lang="ca">'Sol a Groenlàndia' (2025) una producció de OHM Proyectos de Implantación en coproducció amb Wanda Films i 3Cat, i la col·laboració de Rumbak. L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre filma els bous i descobreix la vida salvatge de l'Àrtic. A l'hivern, l'Unai es trasllada a l'oceà glaçat per intentar trobar l'os polar. Passa diverses setmanes tot sol en un poblat abandonat, però no aconsegueix veure'n cap. El seu pare, un experimentat fotògraf de natura, arriba per ajudar-lo. Finalment, junts, aconsegueixen observar i filmar els ossos polars. Equip:Direcció i guió: Unai Canela Realització: Unai Canela i Andoni Canela Productor: José María Morales Productor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó Vila Coordinació de continguts 3Cat: Ricard Belis Garcia Productor delegat 3Cat: Daniel Barea Delgado Director fotografia: Andoni Canela Muntatge: Unai CanelaDirector de producció: Miguel Morales Música: Kirill Valeev, Marina Iñesta, Biel Pons, Damià Lingüista: Anna Sadurní Grafisme: Adrià Rodríguez Veu en off: Unai Canela</desc>
+    <length units="minutes">01:05:29</length>
+  </programme>
+  <programme start="20261211233000 +0000" channel="324" stop="20261212003000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11937</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261211060000 +0000" channel="tv3" stop="20261211080000 +0000">
+  <programme start="20261212003000 +0000" channel="324" stop="20261212010000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11930</sub-title>
+    <sub-title lang="ca">11938</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261211055106 +0000" channel="tv3" stop="20261211055700 +0000">
-    <title lang="ca">Xarxa Natura</title>
-    <sub-title lang="ca">Medes</sub-title>
-    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
-    <length units="minutes">00:05:54</length>
+  <programme start="20261211230009 +0000" channel="esport3" stop="20261212003100 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">El somni de la Champions; Flick, 2031?; Delmàs, Fàbregas i Nin</sub-title>
+    <desc lang="ca">Míriam Riau fa tertúlia amb Lluis Carrasco, Juli Garcia, Laia Bonals i Santi Ovalle. Parlem del desig de Laporta de mantenir Flick fins a final de mandat i la pressió del Barça per guanyar la Champions. Fem la prèvia del Màlaga-Barça amb Àlex Delmàs, ens visita Joan Fàbregas i acabem amb Òscar Nin i Les Golfes de l'Onze.</desc>
+    <length units="minutes">01:30:51</length>
   </programme>
-  <programme start="20261211055700 +0000" channel="tv3" stop="20261211060004 +0000">
-    <title lang="ca">VIDEOCLIPS CATALANS</title>
-    <sub-title lang="ca">- P.A.W.N. GANG - IO VULDRIA SABER</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:03:04</length>
+  <programme start="20261212003100 +0000" channel="esport3" stop="20261212005142 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5594</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:20:42</length>
   </programme>
-  <programme start="20261211050000 +0000" channel="tvi" stop="20261211060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Shu-Shu</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261211232144 +0000" channel="sx3" stop="20261211234409 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">Yamahime, la princesa de les muntanyes de Yakushima. Segona part.</sub-title>
+    <desc lang="ca">Han trobat el cos d'una dona sota un arbre mil·lenari a l'illa de Yakushima. En Conan, en Kogoro i la Ran investiguen qui és l'assassí. Tot fa pensar que la Yamahime, el fantasma llegendari de l'illa, hi ha tingut alguna cosa a veure.</desc>
+    <length units="minutes">00:22:25</length>
   </programme>
-  <programme start="20261211060000 +0000" channel="tvi" stop="20261211080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11930</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261211010000 +0000" channel="324" stop="20261211060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11929</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261211060000 +0000" channel="324" stop="20261211080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11930</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261211054737 +0000" channel="esport3" stop="20261211062127 +0000">
-    <title lang="ca">Espòiler</title>
-    <sub-title lang="ca">- El Changan Deepal S07, l'Omoda 7 SHS, el Range Rover i el WEC al Circuit de...</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:33:50</length>
-  </programme>
-  <programme start="20261211062127 +0000" channel="esport3" stop="20261211063320 +0000">
-    <title lang="ca">Temps de neu</title>
-    <sub-title lang="ca">De les primeres esquiades a l'espectacle del freeride</sub-title>
-    <desc lang="ca">En el segon capítol de Temps de Neu analitzem un inici de temporada marcat per l'escassetat de neu al Pirineu i descobrim el paper de la neu de cultiu. Vivim les primeres esquiades a Boí Taüll i ens traslladem a Val Thorens, als Alps francesos. Aprenem a revisar el material, analitzem els avantatges del sistema BOA en les botes d'esquí i descobrim com millorar la tècnica enregistrant les nostres baixades. Tanquem el programa amb les espectaculars imatges de «We Can't Not», una producció que ens endinsa en el món del freeride i ens mostra què s'amaga darrere les càmeres d'una pel·lícula d'esquí.</desc>
-    <length units="minutes">00:11:53</length>
-  </programme>
-  <programme start="20261211055355 +0000" channel="sx3" stop="20261211055725 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">Txu-txu-uà, uà, uà</sub-title>
-    <desc lang="ca">En Jaume, l'elefant i el dinosaure Zigaloo, canten la cançó del Txu-txu-uà, uà, uà.</desc>
-    <length units="minutes">00:03:30</length>
-  </programme>
-  <programme start="20261211055725 +0000" channel="sx3" stop="20261211060000 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">La Gin i en Jan</sub-title>
-    <desc lang="ca">La Gin i en Jan van a buscar aigua al pou, però rellisquen i cauen.</desc>
-    <length units="minutes">00:02:35</length>
+  <programme start="20261211234409 +0000" channel="sx3" stop="20261212000439 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">Taxi! Segueixi aquell furgó! 2</sub-title>
+    <desc lang="ca">El taxista Genki Ishikawa, gran admirador d'en Kogoro Mouri, veu uns homes que es comporten d'una manera sospitosa en un santuari. El noi no dubta que estan a punt de cometre un delicte i l'hi consulta a en Kogoro, però veient que ell no li fa gaire cas, decideix investigar el cas pel seu compte.</desc>
+    <length units="minutes">00:20:30</length>
   </programme>
 </tv>
