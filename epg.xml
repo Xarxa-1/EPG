@@ -3,88 +3,91 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261211220702 +0000" channel="tv3" stop="20261212000102 +0000">
-    <title lang="ca">La gran pel·lícula</title>
-    <sub-title lang="ca">Alta costura</sub-title>
-    <desc lang="ca">ALTA COSTURA 'Haute couture'Direcció: Sylvie OhayonGuió: Sylvie Ohayon, Sylvie VerheydeProducció: Les Films Du Premier, Les Productions du Renard, Jouror Production, OCS, Cofimage 31, SofiTVciné 7, Région Ile-de-FranceAny: 2021Durada: 100País: FrançaMúsica: Pascal LengagneFotografia: Georges LechaptoisIntèrprets: Nathalie Baye, Lyna Khoudri, Pascale Arbillot, Claude Perron, Soumaye Bocoum, Adam Bessa, Alexandrina Turcan, Romain Brau, Claudine Vincent, Farida Ouchani, Virgile Bramley, Saïd Benchnafa, Sandra Choquet, Clotilde CourauL'Esther està al final de la seva carrera com a cap de costura al taller Dior Avenue Montaigne. Un dia, una dona jove li roba la bossa de mà al metro. En lloc de trucar a la policia, decideix fer-se'n càrrec, ja que veu l'oportunitat de transmetre les seves habilitats i l'ofici, la seva única riquesa.</desc>
-    <length units="minutes">01:54:00</length>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <programme start="20261212113016 +0000" channel="tv3" stop="20261212143000 +0000">
+    <title lang="ca">Retorn Carles Puigdemont</title>
+    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
+    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <length units="minutes">02:59:44</length>
   </programme>
-  <programme start="20261212000102 +0000" channel="tv3" stop="20261212013923 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Yves Saint Laurent</sub-title>
-    <desc lang="ca">YVES SAINT LAURENT 'Yves Saint Laurent'Direcció: Jalil LespertGuió: Jacques Fieschi, Jérémie Guez, Marie-Pierre Huster, Jalil LespertProducció: SND Groupe M6, Wy ProductionsAny: 2014Durada: 101País: FrançaMúsica: Ibrahim MaaloufFotografia: Thomas HardmeierIntèrprets: Pierre Niney, Guillaume Gallienne, Charlotte Le Bon, Laura Smet, Marie de Villepin, Nikolai Kinski, Ruben Alves, Astrid Whettnall, Marianne Basler, Jean-Édouard Bodziak, Adeline D'Hermy, Xavier Lafitte, Alexandre Steiger, Philippe Morier-Genoud, Anne Alvaro, Patrice Thibaud, Gérard Lartigau, Michèle Garcia, Laura Martin-Bassot, Olivier Pajot, Joakim Latzko, Laurent Maria, Arnaud Denis, Xavier Alcan, Julien Lacroix, Déborah Amsens, Sophie Riffont, Laura Giudice, Annick Christiaens.París, 1957. Amb tot just vint-i-un anys, el dissenyador de moda francès Yves Saint-Laurent és anomenat inesperadament supervisor de la gran casa de moda fundada pel Christian Dior. Tots els ulls es giren cap a aquest jove assistent quan presenta la seva primera col·lecció d'alta costura. Durant la trencadora desfilada, Yves Saint-Laurent coneix a Pierre Bergé, qui no sols es convertirà en el seu soci, sinó també en el gran amor de la seva vida. 3 anys després, crearan l'empresa YSL, que de la nit al dia es converteix en una de les marques mundials més famoses de moda i luxe. Però plagat de dubtes i dimonis, Saint-Laurent acabarà lliurant una amarga batalla contra ell mateix i contra nombrosos factors externs en la seva croada per donar-li la volta a l'immobilista món de la moda i convertir-se en una de les majors icones del segle XX.</desc>
-    <length units="minutes">01:38:21</length>
+  <programme start="20261212143000 +0000" channel="tv3" stop="20261212154105 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7417</sub-title>
+    <length units="minutes">01:11:05</length>
   </programme>
-  <programme start="20261211232013 +0000" channel="tv3" stop="20261211234521 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
-    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
-    <length units="minutes">00:25:08</length>
+  <programme start="20261212125801 +0000" channel="tv3" stop="20261212134416 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El bastonet de les orelles</sub-title>
+    <desc lang="ca">Creieu que els metges han dit prou vegades que els bastonets de les orelles no s'han de fer servir mai? Per què es continuen comercialitzant si són tan dolents? Us sentiu rebels quan en feu servir? Feu-ho bé, que acabareu sense poder escoltar 'La Renaixença'. Avui els hi dediquem aquest capítol. Passa per l'escó en Víctor Amat, que s'autodefineix com a 'psicòleg punk'. Posem a prova la seva paciència amb frases motivacionals. A 'Històries per passejar el gos', anem amb la Mia fins a l'operació Gatet Acústic, que va tenir lloc a Washington el 1965.</desc>
+    <length units="minutes">00:46:15</length>
   </programme>
-  <programme start="20261211234521 +0000" channel="tv3" stop="20261212000959 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">El Santiaguito. Volcans en terra Maia</sub-title>
-    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés.</desc>
-    <length units="minutes">00:24:38</length>
+  <programme start="20261212134416 +0000" channel="tv3" stop="20261212141357 +0000">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Castellers, pinya, força i manilles.</sub-title>
+    <desc lang="ca">'Castellers: pinya força i manilles''Quèquicom', 5 d'octubre del 2011Un reportatge de Pere Renom, Cari Pardo i Dani VallvéEls castellers fan servir la força amb saviesa per aixecar construccions humanes que poden arribar a ser de 800 participants i de 10 metres d'alçada. Han passat de guiar-se intuïtivament a aplicar una tècnica depurada que inclou coneixements de física, arquitectura, biomecànica, fisiologia i psicologia, que ara s'apliquen per millorar el rendiment i la seguretat del món casteller. 'Quèquicom' analitza molts d'aquests principis ajudat per Jaume Rosset, director mèdic de la coordinadora de colles castelleres i membre dels Minyons de Terrassa.A més, el reporter Pere Renom s'estrena com a casteller amb els Micacos de Badalona per poder entendre els castells també des de dins.Durant dos mesos d'assajos als Micacos de Badalona, Pere Renom aprèn que és importantíssim saber analitzar la postura i les tensions del cos, que l'esforç és molt puntual i agut, i que es fonamenta en la força d'abdominals, cames i en l'equilibri. Finalment, el reporter debuta a la diada de la Candela de Valls, una diada que se celebra cada 10 anys i que aplega més de 50 colles castelleres d'arreu dels Països Catalans. La colla dels Micacos aixeca un 4d6 amb agulla i Pere Renom hi participa de segon. Al plató, el presentador Jaume Vilalta explica que, gràcies a la faixa, el tronc del casteller es converteix en una columna hidropneumàtica que reforça la columna vertebral i contribueix a fer més suportable el pes. Posteriorment, al plató es demostra per què és fonamental mantenir els pesos equilibrats, tant per fer castells com per carregar pesos a casa.Els músculs dorsals estan separats de la columna de tal manera que fan palanca. Allunyar un pes de la columna pot multiplicar l'esforç a fer per 10, de manera que els 25 quilos d'una bombona de gas, per posar un exemple, poden convertir-se, per a la nostra columna, en 250 kg.Arquitectura del cas</desc>
+    <length units="minutes">00:29:41</length>
   </programme>
-  <programme start="20261211222540 +0000" channel="tvi" stop="20261212002410 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Elisa i Marcela</sub-title>
-    <desc lang="ca">ELISA I MARCELAProducció: Una pel·lícula original de Netflix amb coproducció de Televisió de Catalunya, Rodar y Rodar, Zenit tv, Lanube peliculas, Movies Production AIE, amb l'associació de Film Factory i la participació de Canal Sur Radio y Televisión, Televisión de Galicia i la col·laboració d'ICEC i subvenció da Axencia Galega Das Industrias Culturals, 2019Direcció i guió: Isabel CoixetDirector de fotografia: Jennifer CoxProducció executiva TVC: Oriol Sala-Patau i Cruz RodriguezProducció executiva: Joaquín Padró, Mar Targarona, Zaza Ceballos i Jose Carmona Música: Sofia Oriana Infante SoutoIntèrprets: Natalia de Molina (Elisa/Mario), Greta Fernández (Marcela), Sara Casasnovas (Ana), Tamar Novas (Andrés), María Pujalte (Mare Marcela), Francesc Orella (Pare Marcela), Manolo Solo (Alcaide) i Lluís Homar (Gobernador de Porto)1885. La Corunya. El primer dia d'escola la Marcela coneix l'Elisa, amb qui farà una gran amistat, que amb el temps comença a ser mal vista pels pares de la Marcela, que l'enviaran a estudiar fora per posar fi a les seves sospites. Els anys passen, però els sentiments es mantenen. Quan torna a Galícia, decideix anar a buscar l'Elisa i viure felices una vida en comú. Però la gent del poble comença a parlar i la parella decideix traçar un pla: l'Elisa abandonarà un temps el poble per tornar convertida en el Mario i casar-se amb la Marcela.</desc>
-    <length units="minutes">01:58:30</length>
+  <programme start="20261212125500 +0000" channel="tv3" stop="20261212143955 +0000">
+    <title lang="ca">OK Liga Iberdrola</title>
+    <sub-title lang="ca">- Cerdanyola CH-Bembibre HC / OK Lliga / J8</sub-title>
+    <desc lang="ca">Les vallesanes tenen 11 punts, 1 més que el conjunt de Lleó, i amb la victòria se situarien provisionalment a la 4a posició.</desc>
+    <length units="minutes">01:44:55</length>
   </programme>
-  <programme start="20261212002410 +0000" channel="tvi" stop="20261212012939 +0000">
-    <title lang="ca">Documental</title>
-    <sub-title lang="ca">Sol a Groenlàndia</sub-title>
-    <desc lang="ca">'Sol a Groenlàndia' (2025) una producció de OHM Proyectos de Implantación en coproducció amb Wanda Films i 3Cat, i la col·laboració de Rumbak. L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre filma els bous i descobreix la vida salvatge de l'Àrtic. A l'hivern, l'Unai es trasllada a l'oceà glaçat per intentar trobar l'os polar. Passa diverses setmanes tot sol en un poblat abandonat, però no aconsegueix veure'n cap. El seu pare, un experimentat fotògraf de natura, arriba per ajudar-lo. Finalment, junts, aconsegueixen observar i filmar els ossos polars. Equip:Direcció i guió: Unai Canela Realització: Unai Canela i Andoni Canela Productor: José María Morales Productor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó Vila Coordinació de continguts 3Cat: Ricard Belis Garcia Productor delegat 3Cat: Daniel Barea Delgado Director fotografia: Andoni Canela Muntatge: Unai CanelaDirector de producció: Miguel Morales Música: Kirill Valeev, Marina Iñesta, Biel Pons, Damià Lingüista: Anna Sadurní Grafisme: Adrià Rodríguez Veu en off: Unai Canela</desc>
-    <length units="minutes">01:05:29</length>
+  <programme start="20261212113016 +0000" channel="tvi" stop="20261212143000 +0000">
+    <title lang="ca">Retorn Carles Puigdemont</title>
+    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
+    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <length units="minutes">02:59:44</length>
   </programme>
-  <programme start="20261211233000 +0000" channel="324" stop="20261212003000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11937</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261212143000 +0000" channel="tvi" stop="20261212154105 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7417</sub-title>
+    <length units="minutes">01:11:05</length>
   </programme>
-  <programme start="20261212003000 +0000" channel="324" stop="20261212010000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11938</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+  <programme start="20261212113000 +0000" channel="324" stop="20261212143000 +0000">
+    <title lang="ca">Retorn Carles Puigdemont</title>
+    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
+    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+    <length units="minutes">03:00:00</length>
   </programme>
-  <programme start="20261211230009 +0000" channel="esport3" stop="20261212003100 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">El somni de la Champions; Flick, 2031?; Delmàs, Fàbregas i Nin</sub-title>
-    <desc lang="ca">Míriam Riau fa tertúlia amb Lluis Carrasco, Juli Garcia, Laia Bonals i Santi Ovalle. Parlem del desig de Laporta de mantenir Flick fins a final de mandat i la pressió del Barça per guanyar la Champions. Fem la prèvia del Màlaga-Barça amb Àlex Delmàs, ens visita Joan Fàbregas i acabem amb Òscar Nin i Les Golfes de l'Onze.</desc>
-    <length units="minutes">01:30:51</length>
+  <programme start="20261212143000 +0000" channel="324" stop="20261212163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7417</sub-title>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261212003100 +0000" channel="esport3" stop="20261212005142 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5594</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:20:42</length>
+  <programme start="20261212125500 +0000" channel="esport3" stop="20261212143207 +0000">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Palma Futsal-Barça / Primera Divisió / J12</sub-title>
+    <desc lang="ca">Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
+    <length units="minutes">01:37:07</length>
   </programme>
-  <programme start="20261211232144 +0000" channel="sx3" stop="20261211234409 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">Yamahime, la princesa de les muntanyes de Yakushima. Segona part.</sub-title>
-    <desc lang="ca">Han trobat el cos d'una dona sota un arbre mil·lenari a l'illa de Yakushima. En Conan, en Kogoro i la Ran investiguen qui és l'assassí. Tot fa pensar que la Yamahime, el fantasma llegendari de l'illa, hi ha tingut alguna cosa a veure.</desc>
-    <length units="minutes">00:22:25</length>
+  <programme start="20261212143207 +0000" channel="esport3" stop="20261212145427 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Celta / J16</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="minutes">00:22:20</length>
   </programme>
-  <programme start="20261211234409 +0000" channel="sx3" stop="20261212000439 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">Taxi! Segueixi aquell furgó! 2</sub-title>
-    <desc lang="ca">El taxista Genki Ishikawa, gran admirador d'en Kogoro Mouri, veu uns homes que es comporten d'una manera sospitosa en un santuari. El noi no dubta que estan a punt de cometre un delicte i l'hi consulta a en Kogoro, però veient que ell no li fa gaire cas, decideix investigar el cas pel seu compte.</desc>
-    <length units="minutes">00:20:30</length>
+  <programme start="20261212132557 +0000" channel="sx3" stop="20261212135236 +0000">
+    <title lang="ca">Manduka</title>
+    <sub-title lang="ca">Llum i Laura (Eufòria). Eufòries de peix</sub-title>
+    <desc lang="ca">Dues joves artistes que s'han donat a conèixer amb el talent show de TV3 'Eufòria', dues de les participants més estimades pel públic… I com que la Paula té molt clar que cuinar no està entre les virtuts de cap de les dues, els farà fer uns snacks ben fàcils. Amb peix en conserva. Riures, música, bitxos i sorpreses en un programa que us deixarà eufòrics!</desc>
+    <length units="minutes">00:26:39</length>
+  </programme>
+  <programme start="20261212135236 +0000" channel="sx3" stop="20261212142139 +0000">
+    <title lang="ca">Manduka</title>
+    <sub-title lang="ca">Jaume Copons i  Liliana Fortuny. Llibrets d'èxit</sub-title>
+    <desc lang="ca">Per primera vegada, un escriptor i una il·lustradora són els convidats de la Paula al programa. I no són dos autors qualssevol; són els autors de la col·lecció 'Agus i els monstres', que ha estat traduïda a més de 10 llengües. Per això, la Paula ha pensat que, a banda de parlar de com es fa un llibre i de cultura en general, la millor recepta que poden fer són uns llibrets..., uns llibrets d'èxit!</desc>
+    <length units="minutes">00:29:03</length>
   </programme>
 </tv>
