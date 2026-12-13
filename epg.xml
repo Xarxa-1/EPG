@@ -1,93 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261212113016 +0000" channel="tv3" stop="20261212143000 +0000">
-    <title lang="ca">Retorn Carles Puigdemont</title>
-    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
-    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
-    <length units="minutes">02:59:44</length>
+  <programme start="20261213070000 +0000" channel="tv3" stop="20261213093000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11947</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20261212143000 +0000" channel="tv3" stop="20261212154105 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7417</sub-title>
-    <length units="minutes">01:11:05</length>
+  <programme start="20261213093000 +0000" channel="tv3" stop="20261213143000 +0000">
+    <title lang="ca">La Marató de 3Cat</title>
+    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261212125801 +0000" channel="tv3" stop="20261212134416 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El bastonet de les orelles</sub-title>
-    <desc lang="ca">Creieu que els metges han dit prou vegades que els bastonets de les orelles no s'han de fer servir mai? Per què es continuen comercialitzant si són tan dolents? Us sentiu rebels quan en feu servir? Feu-ho bé, que acabareu sense poder escoltar 'La Renaixença'. Avui els hi dediquem aquest capítol. Passa per l'escó en Víctor Amat, que s'autodefineix com a 'psicòleg punk'. Posem a prova la seva paciència amb frases motivacionals. A 'Històries per passejar el gos', anem amb la Mia fins a l'operació Gatet Acústic, que va tenir lloc a Washington el 1965.</desc>
-    <length units="minutes">00:46:15</length>
-  </programme>
-  <programme start="20261212134416 +0000" channel="tv3" stop="20261212141357 +0000">
+  <programme start="20261213074927 +0000" channel="tv3" stop="20261213082138 +0000">
     <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Castellers, pinya, força i manilles.</sub-title>
-    <desc lang="ca">'Castellers: pinya força i manilles''Quèquicom', 5 d'octubre del 2011Un reportatge de Pere Renom, Cari Pardo i Dani VallvéEls castellers fan servir la força amb saviesa per aixecar construccions humanes que poden arribar a ser de 800 participants i de 10 metres d'alçada. Han passat de guiar-se intuïtivament a aplicar una tècnica depurada que inclou coneixements de física, arquitectura, biomecànica, fisiologia i psicologia, que ara s'apliquen per millorar el rendiment i la seguretat del món casteller. 'Quèquicom' analitza molts d'aquests principis ajudat per Jaume Rosset, director mèdic de la coordinadora de colles castelleres i membre dels Minyons de Terrassa.A més, el reporter Pere Renom s'estrena com a casteller amb els Micacos de Badalona per poder entendre els castells també des de dins.Durant dos mesos d'assajos als Micacos de Badalona, Pere Renom aprèn que és importantíssim saber analitzar la postura i les tensions del cos, que l'esforç és molt puntual i agut, i que es fonamenta en la força d'abdominals, cames i en l'equilibri. Finalment, el reporter debuta a la diada de la Candela de Valls, una diada que se celebra cada 10 anys i que aplega més de 50 colles castelleres d'arreu dels Països Catalans. La colla dels Micacos aixeca un 4d6 amb agulla i Pere Renom hi participa de segon. Al plató, el presentador Jaume Vilalta explica que, gràcies a la faixa, el tronc del casteller es converteix en una columna hidropneumàtica que reforça la columna vertebral i contribueix a fer més suportable el pes. Posteriorment, al plató es demostra per què és fonamental mantenir els pesos equilibrats, tant per fer castells com per carregar pesos a casa.Els músculs dorsals estan separats de la columna de tal manera que fan palanca. Allunyar un pes de la columna pot multiplicar l'esforç a fer per 10, de manera que els 25 quilos d'una bombona de gas, per posar un exemple, poden convertir-se, per a la nostra columna, en 250 kg.Arquitectura del cas</desc>
-    <length units="minutes">00:29:41</length>
+    <sub-title lang="ca">Tres cares del carboni</sub-title>
+    <desc lang="ca">'Quèquicom' explicarà demà les propietats extraordinàries del carboni, un element químic que pot servir per a usos ben diferents, segons com s'organitza. Què tenen en comú el carbó de cremar, un casc de motorista i un diamant? Són tres usos que es mostraran al reportatge 'Les tres cares del carboni', elaborats pels reporters Pere Renom i Cari Pardo.Pere Renom construeix una pila carbonera per fer carbó vegetal. Més tard assisteix a la talla d'un diamant i entén per què és tan brillant. Finalment, s'explica per què la fibra de carboni és resistent com l'acer, però es treballa com si fos cotó.La pila carboneraTradicionalment, una pila carbonera es construeix amb fusta d'alzina, ja que dóna un carbó de gran qualitat. Marc Boada ensenya la tècnica per construir-ne al reporter Pere Renom. A plató, el presentador Jaume Vilalta explica que la fusta d'una pila carbonera es manté a 100ºC fins que perd tota l'aigua. A partir d'aleshores augmenta progressivament de temperatura i va perdent diferents substàncies químiques fins que es converteix en carbó vegetal, amb un 85% de contingut en carboni. La clau és limitar l'entrada d'oxigen per evitar la inflamació espontània de la fusta. La talla de diamants En condicions d'altíssima pressió i temperatura, pròpies de les profunditats terrestres, el carboni cristal·litza en unes pedretes de formes prou regulars: són els diamants en brut. Una cop tallats, els diamants es converteixen en les joies més apreciades del món, a causa de la seva bellesa i perdurabilitat. El preu final del diamant el determina sobretot el pes (quirats), però la brillantor també compta. Es tracta de triar la talla que doni més quirats sense perdre brillantor. El joier i tallador Paco Corodia ensenya com es talla un diamant. Vilalta explica a plató la difracció de la llum, el fenomen òptic que hi ha darrere el llambreig multicolor dels diamants.La fibra de carboni A més de les diverses formes naturals, el carboni també pot adoptar</desc>
+    <length units="minutes">00:32:11</length>
   </programme>
-  <programme start="20261212125500 +0000" channel="tv3" stop="20261212143955 +0000">
-    <title lang="ca">OK Liga Iberdrola</title>
-    <sub-title lang="ca">- Cerdanyola CH-Bembibre HC / OK Lliga / J8</sub-title>
-    <desc lang="ca">Les vallesanes tenen 11 punts, 1 més que el conjunt de Lleó, i amb la victòria se situarien provisionalment a la 4a posició.</desc>
-    <length units="minutes">01:44:55</length>
+  <programme start="20261213082138 +0000" channel="tv3" stop="20261213090826 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 18</sub-title>
+    <desc lang="ca">Hem parlat del flotador, de la clau, del pal de golf i de la paella. Quatre objectes que aparentment no tenen cap relació, i és que no la tenen. Per això són 4 capítols separats que us hem deixat aquí juntets perquè els pugueu recordar. També hi trobareu les xerrades amb els qui han vingut a seure al nostre escó: en Dídac Costa, la Maria Jesús Puerta, la Mar Pujol i en David Repullés.</desc>
+    <length units="minutes">00:46:48</length>
   </programme>
-  <programme start="20261212113016 +0000" channel="tvi" stop="20261212143000 +0000">
-    <title lang="ca">Retorn Carles Puigdemont</title>
-    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
-    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
-    <length units="minutes">02:59:44</length>
+  <programme start="20261213070000 +0000" channel="tvi" stop="20261213093001 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11947</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:30:01</length>
   </programme>
-  <programme start="20261212143000 +0000" channel="tvi" stop="20261212154105 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7417</sub-title>
-    <length units="minutes">01:11:05</length>
+  <programme start="20261213093001 +0000" channel="tvi" stop="20261213143000 +0000">
+    <title lang="ca">La Marató de 3Cat</title>
+    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+    <length units="minutes">04:59:59</length>
   </programme>
-  <programme start="20261212113000 +0000" channel="324" stop="20261212143000 +0000">
-    <title lang="ca">Retorn Carles Puigdemont</title>
-    <sub-title lang="ca">Retorn de Carles Puigdemont</sub-title>
-    <desc lang="ca">Xavi Coral condueix el programa especial 'Retorn de Carles Puigdemont' per seguir la tornada a Catalunya de l'expresident de la Generalitat després de nou anys a l'exili i l'arxivament de la seva causa judicial. És un programa amb diferents connexions en directe per seguir el retorn de Puigdemont a Barcelona i l'acte institucional de benvinguda, que es farà al Parlament. La cobertura compta amb una taula d'anàlisi formada per periodistes polítics per valorar l'abast institucional i el nou escenari que s'obre al país.</desc>
+  <programme start="20261213070000 +0000" channel="324" stop="20261213100000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11947</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">03:00:00</length>
   </programme>
-  <programme start="20261212143000 +0000" channel="324" stop="20261212163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7417</sub-title>
+  <programme start="20261213100000 +0000" channel="324" stop="20261213120000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11948</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261212125500 +0000" channel="esport3" stop="20261212143207 +0000">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Palma Futsal-Barça / Primera Divisió / J12</sub-title>
-    <desc lang="ca">Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
-    <length units="minutes">01:37:07</length>
+  <programme start="20261213065122 +0000" channel="esport3" stop="20261213082233 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Anàlisi de la jornada / J16 / Dissabte</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">01:31:11</length>
   </programme>
-  <programme start="20261212143207 +0000" channel="esport3" stop="20261212145427 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Celta / J16</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:22:20</length>
+  <programme start="20261213082233 +0000" channel="esport3" stop="20261213084411 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5595</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:21:38</length>
   </programme>
-  <programme start="20261212132557 +0000" channel="sx3" stop="20261212135236 +0000">
-    <title lang="ca">Manduka</title>
-    <sub-title lang="ca">Llum i Laura (Eufòria). Eufòries de peix</sub-title>
-    <desc lang="ca">Dues joves artistes que s'han donat a conèixer amb el talent show de TV3 'Eufòria', dues de les participants més estimades pel públic… I com que la Paula té molt clar que cuinar no està entre les virtuts de cap de les dues, els farà fer uns snacks ben fàcils. Amb peix en conserva. Riures, música, bitxos i sorpreses en un programa que us deixarà eufòrics!</desc>
-    <length units="minutes">00:26:39</length>
+  <programme start="20261213080302 +0000" channel="sx3" stop="20261213081544 +0000">
+    <title lang="ca">El Mic i els seus amics</title>
+    <sub-title lang="ca">Anem de viatge</sub-title>
+    <desc lang="ca">El Mic i els seus amics juguen a anar de viatge.</desc>
+    <length units="minutes">00:12:42</length>
   </programme>
-  <programme start="20261212135236 +0000" channel="sx3" stop="20261212142139 +0000">
-    <title lang="ca">Manduka</title>
-    <sub-title lang="ca">Jaume Copons i  Liliana Fortuny. Llibrets d'èxit</sub-title>
-    <desc lang="ca">Per primera vegada, un escriptor i una il·lustradora són els convidats de la Paula al programa. I no són dos autors qualssevol; són els autors de la col·lecció 'Agus i els monstres', que ha estat traduïda a més de 10 llengües. Per això, la Paula ha pensat que, a banda de parlar de com es fa un llibre i de cultura en general, la millor recepta que poden fer són uns llibrets..., uns llibrets d'èxit!</desc>
-    <length units="minutes">00:29:03</length>
+  <programme start="20261213081544 +0000" channel="sx3" stop="20261213082628 +0000">
+    <title lang="ca">Titó</title>
+    <sub-title lang="ca">Excursió al refugi d'animals</sub-title>
+    <desc lang="ca">Avui anem d'excursió a un refugi d'animals. Aquí hi trobarem cabres, burros, conills... i porcs! Molts porcs! Tots aquests animals van ser rescatats de situacions de perill i ara viuen feliços en aquest refugi. En John C ens portarà una sorpresa per als porcs: Watermelons!</desc>
+    <length units="minutes">00:10:44</length>
   </programme>
 </tv>
