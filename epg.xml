@@ -1,90 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261213070000 +0000" channel="tv3" stop="20261213093000 +0000">
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261214033418 +0000" channel="tv3" stop="20261214040000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11947</sub-title>
+    <sub-title lang="ca">11954</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:00</length>
+    <length units="minutes">00:25:42</length>
   </programme>
-  <programme start="20261213093000 +0000" channel="tv3" stop="20261213143000 +0000">
-    <title lang="ca">La Marató de 3Cat</title>
-    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
-    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+  <programme start="20261214040000 +0000" channel="tv3" stop="20261214050000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Tòfol Martínez</sub-title>
+    <desc lang="ca">Guitarrista, compositor i productor musical sabadellenc que després del seu debut discogràfic en solitari, ens presenta el seu nou repertori. Del blues més clàssic al funk més contemporani, Martínez combina l'essència d'aire blues, sempre present en els seus projectes, amb lletres que ens mostren un univers molt personal. En aquesta ocasió, entra a l'estudi acompanyat de Josep Buch al baix, Marc Buch a la bateria i Lluís Coloma al piano i l'orgue Hammond.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261214031519 +0000" channel="tv3" stop="20261214042343 +0000">
+    <title lang="ca">Rosa Sensat, per una escola plena de vida</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Rosa Sensat va fer realitat una dels propòsits dels pedagogs renovadors de principis del segle XX: fer una escola pública, activa i de qualitat. L'Escola de Bosc, inaugurada el 1914 a la muntanya de Montjuïc, és una de les fites més importants de l'educació a Catalunya i, en bona part, va ser gràcies a la directora de la secció de nenes, Rosa Sensat (Masnou 1873 - Barcelona 1961). Sensat ha estat una de les pedagogues catalanes més influents de tots els temps perquè va dur a la pràctica molts dels principis de l'anomenada Escola Nova però també pel seu compromís amb l'educació de qualitat, la formació de les dones i l'autoexigència dels mestres. Apartada pel franquisme, va viure els últims anys de vida reclosa a casa seva i sense cap reconeixement públic. El 1965, una incipient Escola de Mestres i l'Escola d'Estiu van adoptar el seu nom amb el que s'acabaria convertint en l'Associació de Mestres Rosa Sensat, un dels agents més importants a favor de l'escola pública i de qualitat de Catalunya.</desc>
+    <length units="minutes">01:08:24</length>
+  </programme>
+  <programme start="20261214042343 +0000" channel="tv3" stop="20261214051035 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Les puntes de coixí</sub-title>
+    <desc lang="ca">Que som uns nostàlgics ja ho sabem, nosaltres i vosaltres. Però és que no podem deixar de ser-ho. Per això, hem decidit dedicar aquest capítol a les puntes de coixí. Per si no ho sabeu, antigament s'havien utilitzat per enviar missatges secrets! Poca broma amb les puntaires! Passen per 'La Renaixença' Els Amics de les Arts. Parlar amb ells i escoltar-los amb l'Arnau i la Laia fent 'Jean-Luc' és d'aquelles coses que recordarem. A 'Històries per passejar el gos' anem amb en Jumo fins a la vaga dels tramvies del 1951.</desc>
+    <length units="minutes">00:46:52</length>
+  </programme>
+  <programme start="20261214020318 +0000" channel="tvi" stop="20261214034153 +0000">
+    <title lang="ca">Notícies 3/24</title>
+    <sub-title lang="ca">7386</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:38:35</length>
+  </programme>
+  <programme start="20261214010000 +0000" channel="324" stop="20261214060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11954</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261213074927 +0000" channel="tv3" stop="20261213082138 +0000">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Tres cares del carboni</sub-title>
-    <desc lang="ca">'Quèquicom' explicarà demà les propietats extraordinàries del carboni, un element químic que pot servir per a usos ben diferents, segons com s'organitza. Què tenen en comú el carbó de cremar, un casc de motorista i un diamant? Són tres usos que es mostraran al reportatge 'Les tres cares del carboni', elaborats pels reporters Pere Renom i Cari Pardo.Pere Renom construeix una pila carbonera per fer carbó vegetal. Més tard assisteix a la talla d'un diamant i entén per què és tan brillant. Finalment, s'explica per què la fibra de carboni és resistent com l'acer, però es treballa com si fos cotó.La pila carboneraTradicionalment, una pila carbonera es construeix amb fusta d'alzina, ja que dóna un carbó de gran qualitat. Marc Boada ensenya la tècnica per construir-ne al reporter Pere Renom. A plató, el presentador Jaume Vilalta explica que la fusta d'una pila carbonera es manté a 100ºC fins que perd tota l'aigua. A partir d'aleshores augmenta progressivament de temperatura i va perdent diferents substàncies químiques fins que es converteix en carbó vegetal, amb un 85% de contingut en carboni. La clau és limitar l'entrada d'oxigen per evitar la inflamació espontània de la fusta. La talla de diamants En condicions d'altíssima pressió i temperatura, pròpies de les profunditats terrestres, el carboni cristal·litza en unes pedretes de formes prou regulars: són els diamants en brut. Una cop tallats, els diamants es converteixen en les joies més apreciades del món, a causa de la seva bellesa i perdurabilitat. El preu final del diamant el determina sobretot el pes (quirats), però la brillantor també compta. Es tracta de triar la talla que doni més quirats sense perdre brillantor. El joier i tallador Paco Corodia ensenya com es talla un diamant. Vilalta explica a plató la difracció de la llum, el fenomen òptic que hi ha darrere el llambreig multicolor dels diamants.La fibra de carboni A més de les diverses formes naturals, el carboni també pot adoptar</desc>
-    <length units="minutes">00:32:11</length>
-  </programme>
-  <programme start="20261213082138 +0000" channel="tv3" stop="20261213090826 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 18</sub-title>
-    <desc lang="ca">Hem parlat del flotador, de la clau, del pal de golf i de la paella. Quatre objectes que aparentment no tenen cap relació, i és que no la tenen. Per això són 4 capítols separats que us hem deixat aquí juntets perquè els pugueu recordar. També hi trobareu les xerrades amb els qui han vingut a seure al nostre escó: en Dídac Costa, la Maria Jesús Puerta, la Mar Pujol i en David Repullés.</desc>
-    <length units="minutes">00:46:48</length>
-  </programme>
-  <programme start="20261213070000 +0000" channel="tvi" stop="20261213093001 +0000">
+  <programme start="20261214060000 +0000" channel="324" stop="20261214080000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11947</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:01</length>
-  </programme>
-  <programme start="20261213093001 +0000" channel="tvi" stop="20261213143000 +0000">
-    <title lang="ca">La Marató de 3Cat</title>
-    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
-    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
-    <length units="minutes">04:59:59</length>
-  </programme>
-  <programme start="20261213070000 +0000" channel="324" stop="20261213100000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11947</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:00</length>
-  </programme>
-  <programme start="20261213100000 +0000" channel="324" stop="20261213120000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11948</sub-title>
+    <sub-title lang="ca">11955</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261213065122 +0000" channel="esport3" stop="20261213082233 +0000">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J16 / Dissabte</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="minutes">01:31:11</length>
+  <programme start="20261214025245 +0000" channel="esport3" stop="20261214043824 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Asisa Joventut-Monbus Obradoiro / Lliga / J12</sub-title>
+    <desc lang="ca">Els dos equips estan empatats a la classificació amb 4 victòries i 7 derrotes.</desc>
+    <length units="minutes">01:45:39</length>
   </programme>
-  <programme start="20261213082233 +0000" channel="esport3" stop="20261213084411 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5595</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:21:38</length>
+  <programme start="20261214043824 +0000" channel="esport3" stop="20261214064357 +0000">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">RCD Espanyol-Sevilla FC / Lliga F / J14</sub-title>
+    <desc lang="ca">Les blanc-i-blaves, que es volen mantenir a la zona alta de la taula, afronten la jornada amb 18 punts. El conjunt andalús en té 13, i pretén allunyar-se de la zona baixa.</desc>
+    <length units="minutes">02:05:33</length>
   </programme>
-  <programme start="20261213080302 +0000" channel="sx3" stop="20261213081544 +0000">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">Anem de viatge</sub-title>
-    <desc lang="ca">El Mic i els seus amics juguen a anar de viatge.</desc>
-    <length units="minutes">00:12:42</length>
+  <programme start="20261214034749 +0000" channel="sx3" stop="20261214035749 +0000">
+    <title lang="ca">Pop, la ciutat de paper</title>
+    <sub-title lang="ca">El Zip Exprés</sub-title>
+    <desc lang="ca">En l'aventura poptàstica d'avui, la colla d'amics pugen al Zip Exprés, un tren que els durà per tot Pop, la ciutat de paper. El Zip els vol portar a veure unes llums del cel brillants que són espectaculars, i per això tots pugen al tren per anar-hi. Però els sorgeix un imprevist. Arribaran a temps a la seva destinació?</desc>
+    <length units="minutes">00:10:00</length>
   </programme>
-  <programme start="20261213081544 +0000" channel="sx3" stop="20261213082628 +0000">
-    <title lang="ca">Titó</title>
-    <sub-title lang="ca">Excursió al refugi d'animals</sub-title>
-    <desc lang="ca">Avui anem d'excursió a un refugi d'animals. Aquí hi trobarem cabres, burros, conills... i porcs! Molts porcs! Tots aquests animals van ser rescatats de situacions de perill i ara viuen feliços en aquest refugi. En John C ens portarà una sorpresa per als porcs: Watermelons!</desc>
-    <length units="minutes">00:10:44</length>
+  <programme start="20261214035749 +0000" channel="sx3" stop="20261214040749 +0000">
+    <title lang="ca">Pop, la ciutat de paper</title>
+    <sub-title lang="ca">La doctora Mae-Mae</sub-title>
+    <desc lang="ca">En l'aventura poptàstica d'avui, al Plom se li espatlla la seva joguina preferida i la doctora Mae-Mae li promet que l'arreglarà. Quan la Mae-Mae està a punt de començar, el Hooper i la Fly li demanen que els arregli totes les seves joguines espatllades. I quan la doctora Mae-Mae se n'adona, veu que ha agafat massa pacients. Podrà arreglar finalment la joguina del Plom?</desc>
+    <length units="minutes">00:10:00</length>
   </programme>
 </tv>
