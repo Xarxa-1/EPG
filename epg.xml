@@ -1,84 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261214033418 +0000" channel="tv3" stop="20261214040000 +0000">
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261214234917 +0000" channel="tv3" stop="20261215014342 +0000">
+    <title lang="ca">Pel.lícula</title>
+    <sub-title lang="ca">El 47</sub-title>
+    <desc lang="ca">Sinopsis: Fart que l'Ajuntament de Barcelona sostingués que el transport públic no podia arribar al barri de Torre Baró perquè els carrers eren massa estrets i insegurs, Manolo Vital, un dels seus veïns i conductor d'autobús de Transports Metropolitans de Barcelona, es va proposar demostrar, al volant d''El 47', que les autoritats s'equivocaven. La pel·lícula explica la història del barri barceloní de Torre Baró, però és també la de molts altres barris formats als anys 50 per emigrants que s'instal·laven en la perifèria de les grans ciutats del nostre país. En molts casos, en habitatges aixecats per les seves pròpies mans després d'haver hagut de deixar la seva terra per llaurar-se un futur lluny de la seva llar. Anys després, en la dècada dels 70, molts d'aquests barris seguien encara sense ser considerats part de la ciutat. Ni tan sols tenien aigua corrent, electricitat ni altres serveis bàsics. Direcció: Marcel BarrenaIntèrprets: Eduard Fernándes, Clara Segura, Zoe Bonafonte, Salva Reina, Óscar de la Fuente, Betsy Túrnez, Vicente Romero, Carlos Cuevas, David VerdaguerGuió: Marcel Barrena, Alberto MariniFotografia: Isacc Vila AIECMúsica: Arnau BatallerProducció: produïda per The Mediapro Studio, coproduïda per 3Cat i RTVE, compta amb la participació de Movistar Plus+ i el suport de l'ICEC</desc>
+    <length units="minutes">01:54:25</length>
+  </programme>
+  <programme start="20261215014342 +0000" channel="tv3" stop="20261215040000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11954</sub-title>
+    <sub-title lang="ca">11963</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:25:42</length>
+    <length units="minutes">02:16:18</length>
   </programme>
-  <programme start="20261214040000 +0000" channel="tv3" stop="20261214050000 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Tòfol Martínez</sub-title>
-    <desc lang="ca">Guitarrista, compositor i productor musical sabadellenc que després del seu debut discogràfic en solitari, ens presenta el seu nou repertori. Del blues més clàssic al funk més contemporani, Martínez combina l'essència d'aire blues, sempre present en els seus projectes, amb lletres que ens mostren un univers molt personal. En aquesta ocasió, entra a l'estudi acompanyat de Josep Buch al baix, Marc Buch a la bateria i Lluís Coloma al piano i l'orgue Hammond.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261215003650 +0000" channel="tv3" stop="20261215004916 +0000">
+    <title lang="ca">Programa sindical CC.OO.</title>
+    <sub-title lang="ca">Capítol 333</sub-title>
+    <desc lang="ca">En aquest programa des de Comissions Obreres expliquen com es preparen davant la majoria absoluta que PP i Vox van aconseguir a les eleccions generals. A més, coneixerem la història de Carles Beltran, exdirector del Centre d'Informació per a Treballadors Estrangers de CCOO de Catalunya. I, finalment, tenim un record per la matança dels advocats d'Atocha, que fa cinquanta anys va fer trontollar el delicat camí cap a la democràcia.</desc>
+    <length units="minutes">00:12:26</length>
   </programme>
-  <programme start="20261214031519 +0000" channel="tv3" stop="20261214042343 +0000">
-    <title lang="ca">Rosa Sensat, per una escola plena de vida</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Rosa Sensat va fer realitat una dels propòsits dels pedagogs renovadors de principis del segle XX: fer una escola pública, activa i de qualitat. L'Escola de Bosc, inaugurada el 1914 a la muntanya de Montjuïc, és una de les fites més importants de l'educació a Catalunya i, en bona part, va ser gràcies a la directora de la secció de nenes, Rosa Sensat (Masnou 1873 - Barcelona 1961). Sensat ha estat una de les pedagogues catalanes més influents de tots els temps perquè va dur a la pràctica molts dels principis de l'anomenada Escola Nova però també pel seu compromís amb l'educació de qualitat, la formació de les dones i l'autoexigència dels mestres. Apartada pel franquisme, va viure els últims anys de vida reclosa a casa seva i sense cap reconeixement públic. El 1965, una incipient Escola de Mestres i l'Escola d'Estiu van adoptar el seu nom amb el que s'acabaria convertint en l'Associació de Mestres Rosa Sensat, un dels agents més importants a favor de l'escola pública i de qualitat de Catalunya.</desc>
-    <length units="minutes">01:08:24</length>
+  <programme start="20261215004916 +0000" channel="tv3" stop="20261215014225 +0000">
+    <title lang="ca">Experiència Catalana</title>
+    <sub-title lang="ca">Rick Hansen</sub-title>
+    <desc lang="ca">El Rick Hansen és un exatleta paralímpic canadenc i la Ivana Miño ha decidit acompanyar-lo en la seva aventura per Catalunya. Viatjar en cadira de rodes no li impedeix fer un viatge espectacular i ple d'acció, com navegar o anar en bicicleta.</desc>
+    <length units="minutes">00:53:09</length>
   </programme>
-  <programme start="20261214042343 +0000" channel="tv3" stop="20261214051035 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Les puntes de coixí</sub-title>
-    <desc lang="ca">Que som uns nostàlgics ja ho sabem, nosaltres i vosaltres. Però és que no podem deixar de ser-ho. Per això, hem decidit dedicar aquest capítol a les puntes de coixí. Per si no ho sabeu, antigament s'havien utilitzat per enviar missatges secrets! Poca broma amb les puntaires! Passen per 'La Renaixença' Els Amics de les Arts. Parlar amb ells i escoltar-los amb l'Arnau i la Laia fent 'Jean-Luc' és d'aquelles coses que recordarem. A 'Històries per passejar el gos' anem amb en Jumo fins a la vaga dels tramvies del 1951.</desc>
-    <length units="minutes">00:46:52</length>
-  </programme>
-  <programme start="20261214020318 +0000" channel="tvi" stop="20261214034153 +0000">
-    <title lang="ca">Notícies 3/24</title>
-    <sub-title lang="ca">7386</sub-title>
+  <programme start="20261214234932 +0000" channel="tvi" stop="20261215020000 +0000">
+    <title lang="ca">Notícies 3Catinfo</title>
+    <sub-title lang="ca">0</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:38:35</length>
+    <length units="minutes">02:10:28</length>
   </programme>
-  <programme start="20261214010000 +0000" channel="324" stop="20261214060000 +0000">
+  <programme start="20261215003000 +0000" channel="324" stop="20261215010000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11954</sub-title>
+    <sub-title lang="ca">11963</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
+  </programme>
+  <programme start="20261215010000 +0000" channel="324" stop="20261215060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11963</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261214060000 +0000" channel="324" stop="20261214080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11955</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261215003137 +0000" channel="esport3" stop="20261215005829 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5597</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:26:52</length>
   </programme>
-  <programme start="20261214025245 +0000" channel="esport3" stop="20261214043824 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Asisa Joventut-Monbus Obradoiro / Lliga / J12</sub-title>
-    <desc lang="ca">Els dos equips estan empatats a la classificació amb 4 victòries i 7 derrotes.</desc>
-    <length units="minutes">01:45:39</length>
+  <programme start="20261215005829 +0000" channel="esport3" stop="20261215023300 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">La copa mola; Mayola Academy i 'El Colegiado'La copa mola; Mayola Academy i 'El Colegiado'</sub-title>
+    <desc lang="ca">Carles Fité, Jordi Martí, Aina Cerdà, Xavi Torres i Joaquín Maroto comenten la jornada de lliga i la prèvia del partit de copa entre el Saragossa i el Barça. En Marc Mayola repassa alguns aspectes tàctics del partit del Barça a la Rosaleda i en Joan Fàbregas posa la lupa en les jugades polèmiques.</desc>
+    <length units="minutes">01:34:31</length>
   </programme>
-  <programme start="20261214043824 +0000" channel="esport3" stop="20261214064357 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">RCD Espanyol-Sevilla FC / Lliga F / J14</sub-title>
-    <desc lang="ca">Les blanc-i-blaves, que es volen mantenir a la zona alta de la taula, afronten la jornada amb 18 punts. El conjunt andalús en té 13, i pretén allunyar-se de la zona baixa.</desc>
-    <length units="minutes">02:05:33</length>
+  <programme start="20261215004330 +0000" channel="sx3" stop="20261215005430 +0000">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">Amor d'ogre, 2a part</sub-title>
+    <desc lang="ca">El Bocagrossa segresta la Barrufeta i se l'emporta a casa seva perquè visquin junts per sempre. Ella mira de convèncer-lo que això és impossible, però l'ogre n'està ben enamorat. Mentrestant, el Gran Barrufet, l'Ulleres, l'Inventor i el Forçut es preparen per al rescat de la seva amiga. Quan arriben a casa de l'ogre, la Barrufeta els proposa un pla per treure-se'l de sobre, però implica anar a casa del Gargamel.</desc>
+    <length units="minutes">00:11:00</length>
   </programme>
-  <programme start="20261214034749 +0000" channel="sx3" stop="20261214035749 +0000">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">El Zip Exprés</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, la colla d'amics pugen al Zip Exprés, un tren que els durà per tot Pop, la ciutat de paper. El Zip els vol portar a veure unes llums del cel brillants que són espectaculars, i per això tots pugen al tren per anar-hi. Però els sorgeix un imprevist. Arribaran a temps a la seva destinació?</desc>
-    <length units="minutes">00:10:00</length>
-  </programme>
-  <programme start="20261214035749 +0000" channel="sx3" stop="20261214040749 +0000">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">La doctora Mae-Mae</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, al Plom se li espatlla la seva joguina preferida i la doctora Mae-Mae li promet que l'arreglarà. Quan la Mae-Mae està a punt de començar, el Hooper i la Fly li demanen que els arregli totes les seves joguines espatllades. I quan la doctora Mae-Mae se n'adona, veu que ha agafat massa pacients. Podrà arreglar finalment la joguina del Plom?</desc>
-    <length units="minutes">00:10:00</length>
+  <programme start="20261215005430 +0000" channel="sx3" stop="20261215010530 +0000">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">Tornada a la natura</sub-title>
+    <desc lang="ca">El Gran Barrufet s'empipa molt amb el Poeta, el Presumit i el Tanoca perquè no coneixen bé el bosc. Per recomanació de l'Ulleres, el Salvatge els fa unes classes de supervivència al bosc, però la incompetència dels tres barrufets supera totes les expectatives. Com a mesura desesperada, el Salvatge fa veure que els abandona al bosc de nit perquè s'espavilin. Però l'aparició d'un os acabarà de complicar la situació.</desc>
+    <length units="minutes">00:11:00</length>
   </programme>
 </tv>
