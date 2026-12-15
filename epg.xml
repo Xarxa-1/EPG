@@ -1,84 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261214234917 +0000" channel="tv3" stop="20261215014342 +0000">
-    <title lang="ca">Pel.lícula</title>
-    <sub-title lang="ca">El 47</sub-title>
-    <desc lang="ca">Sinopsis: Fart que l'Ajuntament de Barcelona sostingués que el transport públic no podia arribar al barri de Torre Baró perquè els carrers eren massa estrets i insegurs, Manolo Vital, un dels seus veïns i conductor d'autobús de Transports Metropolitans de Barcelona, es va proposar demostrar, al volant d''El 47', que les autoritats s'equivocaven. La pel·lícula explica la història del barri barceloní de Torre Baró, però és també la de molts altres barris formats als anys 50 per emigrants que s'instal·laven en la perifèria de les grans ciutats del nostre país. En molts casos, en habitatges aixecats per les seves pròpies mans després d'haver hagut de deixar la seva terra per llaurar-se un futur lluny de la seva llar. Anys després, en la dècada dels 70, molts d'aquests barris seguien encara sense ser considerats part de la ciutat. Ni tan sols tenien aigua corrent, electricitat ni altres serveis bàsics. Direcció: Marcel BarrenaIntèrprets: Eduard Fernándes, Clara Segura, Zoe Bonafonte, Salva Reina, Óscar de la Fuente, Betsy Túrnez, Vicente Romero, Carlos Cuevas, David VerdaguerGuió: Marcel Barrena, Alberto MariniFotografia: Isacc Vila AIECMúsica: Arnau BatallerProducció: produïda per The Mediapro Studio, coproduïda per 3Cat i RTVE, compta amb la participació de Movistar Plus+ i el suport de l'ICEC</desc>
-    <length units="minutes">01:54:25</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261215170022 +0000" channel="tv3" stop="20261215191500 +0000">
+    <title lang="ca">Comiat del president Maragall</title>
+    <sub-title lang="ca">Cerimònia institucional</sub-title>
+    <desc lang="ca">Un programa especial conduït per Toni Cruanyes per detallar l'inici del comiat institucional del president de la Generalitat Pasqual Maragall. En aquest primer dia de comiat, explicarem com el fèretre arriba al Parlament i com després es trasllada a la Generalitat, on s'instal·larà la capella ardent. Ho farem acompanyats d'analistes i experts en protocol i amb connexions en directe des del Parlament i el Palau de la Generalitat.</desc>
+    <length units="minutes">02:14:38</length>
   </programme>
-  <programme start="20261215014342 +0000" channel="tv3" stop="20261215040000 +0000">
+  <programme start="20261215191500 +0000" channel="tv3" stop="20261215200000 +0000">
+    <title lang="ca">Està passant</title>
+    <sub-title lang="ca">1871</sub-title>
+    <desc lang="ca">'Està passant' és un programa d'humor que analitza les claus de l'actualitat cada dia, durant 45 minuts, en la franja anterior al 'Telenotícies vespre'.El programa, presentat per Òscar Andreu, Jair Domínguez, Natza Farré, Queco Novell i Núria Marín, ens apropa als principals temes del dia, amb especial atenció a l'actualitat política i al seguiment dels mitjans de comunicació i les xarxes socials. Tot plegat, sense renunciar a la sàtira que caracteritza la trajectòria de l'equip de Minoria Absoluta.</desc>
+    <length units="minutes">00:45:00</length>
+  </programme>
+  <programme start="20261215173605 +0000" channel="tv3" stop="20261215182441 +0000">
+    <title lang="ca">This Is Art</title>
+    <sub-title lang="ca">Fe</sub-title>
+    <desc lang="ca">La fe mou muntanyes. I així ho van entendre al llarg de la història tots els artistes que es van posar al servei de Déu per intentar plasmar-la. En el període de la Contrareforma, per exemple, alguns van anar més enllà: tenien com a objectiu principal evangelitzar a través de l'art. En aquest capítol agafarem com a 'leitmotiv' la basílica de la Sagrada Família i la figura del constructor, Antoni Gaudí, que va veure com creixia la seva fe i, alhora, es consolidava el seu somni. Ens submergirem a l'interior d'aquest temple per ser testimonis d'un espectacle fascinant. L'arribada del sol dona llum a tots els racons en una explosió de color, calidesa i harmonia. Un espai màgic ple de corbes sinuoses, amb unes aportacions arquitectòniques que neixen de l'observació de la naturalesa. Però una de les grans inspiracions de Gaudí per a la construcció d'aquest temple van ser les catedrals gòtiques. Visitarem la catedral de Notre-Dame de Rouen, un gran exemple del gòtic. Com totes les esglésies d'aquest estil, pretenia ser una gran elevació cap a la fe i cap a Déu. També analitzarem l'obra de Vassili Kandinski, el pare de l'art abstracte i el primer artista que va abandonar el món material per entrar al món espiritual. I ho va fer relacionant música i pintura. En aquest capítol ho demostrarem, gràcies a la col·laboració d'alguns músics de l'Orquestra Simfònica del Vallès.I en un marc arquitectònic incomparable com la Universitat d'Oxford, parlarem amb Luciano Floridi, professor de Filosofia i Ètica de la Informació, sobre fe i espiritualitat.</desc>
+    <length units="minutes">00:48:36</length>
+  </programme>
+  <programme start="20261215182441 +0000" channel="tv3" stop="20261215185154 +0000">
+    <title lang="ca">Artistes</title>
+    <sub-title lang="ca">Gisela</sub-title>
+    <desc lang="ca">La Gisela és una magnífica cantant que compartirà a Artistes el seu punt de vista de l'art i la música. Farà un duet musical que ens farà volar, però també amb els nostres artistes aprendrem coses del pintor valencià Joaquim Sorolla, intentarem pintar com ell i tindrem de convidada una descendent seva. Però, sobretot, veurem com ens ho podem passar bé compartint activitats artístiques amb la Gisela, des del cant fins a la pintura i la fotografia.</desc>
+    <length units="minutes">00:27:13</length>
+  </programme>
+  <programme start="20261215170022 +0000" channel="tvi" stop="20261215191501 +0000">
+    <title lang="ca">Comiat del president Maragall</title>
+    <sub-title lang="ca">Cerimònia institucional</sub-title>
+    <desc lang="ca">Un programa especial conduït per Toni Cruanyes per detallar l'inici del comiat institucional del president de la Generalitat Pasqual Maragall. En aquest primer dia de comiat, explicarem com el fèretre arriba al Parlament i com després es trasllada a la Generalitat, on s'instal·larà la capella ardent. Ho farem acompanyats d'analistes i experts en protocol i amb connexions en directe des del Parlament i el Palau de la Generalitat.</desc>
+    <length units="minutes">02:14:39</length>
+  </programme>
+  <programme start="20261215191501 +0000" channel="tvi" stop="20261215200208 +0000">
+    <title lang="ca">Està passant</title>
+    <sub-title lang="ca">1871</sub-title>
+    <desc lang="ca">'Està passant' és un programa d'humor que analitza les claus de l'actualitat cada dia, durant 45 minuts, en la franja anterior al 'Telenotícies vespre'.El programa, presentat per Òscar Andreu, Jair Domínguez, Natza Farré, Queco Novell i Núria Marín, ens apropa als principals temes del dia, amb especial atenció a l'actualitat política i al seguiment dels mitjans de comunicació i les xarxes socials. Tot plegat, sense renunciar a la sàtira que caracteritza la trajectòria de l'equip de Minoria Absoluta.</desc>
+    <length units="minutes">00:47:07</length>
+  </programme>
+  <programme start="20261215163000 +0000" channel="324" stop="20261215190000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11963</sub-title>
+    <sub-title lang="ca">11968</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:16:18</length>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20261215003650 +0000" channel="tv3" stop="20261215004916 +0000">
-    <title lang="ca">Programa sindical CC.OO.</title>
-    <sub-title lang="ca">Capítol 333</sub-title>
-    <desc lang="ca">En aquest programa des de Comissions Obreres expliquen com es preparen davant la majoria absoluta que PP i Vox van aconseguir a les eleccions generals. A més, coneixerem la història de Carles Beltran, exdirector del Centre d'Informació per a Treballadors Estrangers de CCOO de Catalunya. I, finalment, tenim un record per la matança dels advocats d'Atocha, que fa cinquanta anys va fer trontollar el delicat camí cap a la democràcia.</desc>
-    <length units="minutes">00:12:26</length>
-  </programme>
-  <programme start="20261215004916 +0000" channel="tv3" stop="20261215014225 +0000">
-    <title lang="ca">Experiència Catalana</title>
-    <sub-title lang="ca">Rick Hansen</sub-title>
-    <desc lang="ca">El Rick Hansen és un exatleta paralímpic canadenc i la Ivana Miño ha decidit acompanyar-lo en la seva aventura per Catalunya. Viatjar en cadira de rodes no li impedeix fer un viatge espectacular i ple d'acció, com navegar o anar en bicicleta.</desc>
-    <length units="minutes">00:53:09</length>
-  </programme>
-  <programme start="20261214234932 +0000" channel="tvi" stop="20261215020000 +0000">
-    <title lang="ca">Notícies 3Catinfo</title>
-    <sub-title lang="ca">0</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">02:10:28</length>
-  </programme>
-  <programme start="20261215003000 +0000" channel="324" stop="20261215010000 +0000">
+  <programme start="20261215190000 +0000" channel="324" stop="20261215193000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11963</sub-title>
+    <sub-title lang="ca">11969</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261215010000 +0000" channel="324" stop="20261215060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11963</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+  <programme start="20261215175342 +0000" channel="esport3" stop="20261215185500 +0000">
+    <title lang="ca">Esport Club</title>
+    <sub-title lang="ca">Prèvies Saragossa-Barça i Europa-Màlaga, i l'empat de l'Espanyol</sub-title>
+    <desc lang="ca">El Barça debuta a la Copa. Última hora amb Francesc Latorre i l'anàlisi d'Àlex Delmàs. L'Europa, preparat per plantar cara al Màlaga. En parlem amb Marc Cornet. Javi Puado falla dos penals i l'Espanyol empata amb el Celta a l'RCDE Stadium. Ens ho explica Juli Garcia. A la tertúlia ens acompanyen Irati Vidal, Edgar Fornós i Joan Poquí.</desc>
+    <length units="minutes">01:01:18</length>
   </programme>
-  <programme start="20261215003137 +0000" channel="esport3" stop="20261215005829 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5597</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:26:52</length>
+  <programme start="20261215185500 +0000" channel="esport3" stop="20261215204805 +0000">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Barça-Jaén FS / Primera Divisió / J11</sub-title>
+    <desc lang="ca">Els blaugranes, ara mateix quarts, tenen com a objectiu recuperar la segona posició en aquest torneig d'obertura. Amb la victòria, superarien el conjunt andalús que ocupa el tercer lloc.</desc>
+    <length units="minutes">01:53:05</length>
   </programme>
-  <programme start="20261215005829 +0000" channel="esport3" stop="20261215023300 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">La copa mola; Mayola Academy i 'El Colegiado'La copa mola; Mayola Academy i 'El Colegiado'</sub-title>
-    <desc lang="ca">Carles Fité, Jordi Martí, Aina Cerdà, Xavi Torres i Joaquín Maroto comenten la jornada de lliga i la prèvia del partit de copa entre el Saragossa i el Barça. En Marc Mayola repassa alguns aspectes tàctics del partit del Barça a la Rosaleda i en Joan Fàbregas posa la lupa en les jugades polèmiques.</desc>
-    <length units="minutes">01:34:31</length>
+  <programme start="20261215181358 +0000" channel="sx3" stop="20261215182432 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva la collita de blat de moro</sub-title>
+    <desc lang="ca">La Chickaletta es perd en un laberint d'un camp de blat de moro i la Patrulla Peluda l'ha d'anar a rescatar urgentment!</desc>
+    <length units="minutes">00:10:34</length>
   </programme>
-  <programme start="20261215004330 +0000" channel="sx3" stop="20261215005430 +0000">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">Amor d'ogre, 2a part</sub-title>
-    <desc lang="ca">El Bocagrossa segresta la Barrufeta i se l'emporta a casa seva perquè visquin junts per sempre. Ella mira de convèncer-lo que això és impossible, però l'ogre n'està ben enamorat. Mentrestant, el Gran Barrufet, l'Ulleres, l'Inventor i el Forçut es preparen per al rescat de la seva amiga. Quan arriben a casa de l'ogre, la Barrufeta els proposa un pla per treure-se'l de sobre, però implica anar a casa del Gargamel.</desc>
-    <length units="minutes">00:11:00</length>
-  </programme>
-  <programme start="20261215005430 +0000" channel="sx3" stop="20261215010530 +0000">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">Tornada a la natura</sub-title>
-    <desc lang="ca">El Gran Barrufet s'empipa molt amb el Poeta, el Presumit i el Tanoca perquè no coneixen bé el bosc. Per recomanació de l'Ulleres, el Salvatge els fa unes classes de supervivència al bosc, però la incompetència dels tres barrufets supera totes les expectatives. Com a mesura desesperada, el Salvatge fa veure que els abandona al bosc de nit perquè s'espavilin. Però l'aparició d'un os acabarà de complicar la situació.</desc>
-    <length units="minutes">00:11:00</length>
+  <programme start="20261215182432 +0000" channel="sx3" stop="20261215183534 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla deixa en Marshall sol a casa</sub-title>
+    <desc lang="ca">Mentre els altres cadells van a fer pràctiques de paracaigudisme, en Marshall ha de trobar ell sol uns gatets que s'han perdut. Però té l'ajuda de les motxilles dels altres!</desc>
+    <length units="minutes">00:11:02</length>
   </programme>
 </tv>
