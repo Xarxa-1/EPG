@@ -1,95 +1,100 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261216080006 +0000" channel="tv3" stop="20261216103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4734</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:54</length>
+  <programme start="20261216205000 +0000" channel="tv3" stop="20261216230232 +0000">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">Bayern de Múnic-FC Barcelona / Champions League / J6</sub-title>
+    <desc lang="ca">Última jornada amb la primera posició a la fase de Lliga en joc. Les blaugranes són líders amb 2 punts més que les bavareses, i empatades amb el Lió.</desc>
+    <length units="minutes">02:12:32</length>
   </programme>
-  <programme start="20261216103000 +0000" channel="tv3" stop="20261216135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1871</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <programme start="20261216230232 +0000" channel="tv3" stop="20261217002531 +0000">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor restaurant d'especialitat de Lleida</sub-title>
+    <desc lang="ca">Aquesta setmana, 'Joc de cartes' fa parada a Lleida per descobrir quin restaurant defensa millor la seva especialitat. Quatre establiments amb propostes molt diferents competiran per convèncer els seus rivals i el nostre presentador i xef  Marc Ribas, que també puntuarà els participants i que, amb el mig punt del Plat Estrella, podria capgirar el resultat final. El primer destí és l'Amoca, on el gerent, Joan Gómez, lidera un restaurant amb història, obert des del 1961, que combina sabors autèntics amb un estil modern i una carta que evoluciona sense perdre les arrels. La segona parada és el Limo Restaurant, on Margot Rayme, propietària, vol consolidar el local com un referent de la cuina peruana a Lleida, amb una proposta que uneix producte fresc, tradició i tècnica. La tercera visita ens porta a l'Eat the World, on Alfonso Medina, copropietari, ofereix un viatge gastronòmic amb sabors d'arreu del món reunits en un sol lloc. Plats elaborats amb dedicació i servits en un espai que desprèn caràcter i personalitat. Finalment, el recorregut acaba al Tremola, on Iván Ruiz, copropietari, aposta per hamburgueses i milaneses casolanes, amb la voluntat de fer créixer el concepte i portar-lo més enllà de Lleida. Quatre restaurants, quatre estils i un únic repte: demostrar que la seva especialitat és insuperable. En joc hi ha el reconeixement, l'honor davant la competència i els 5.000 euros del premi. Qui aconseguirà convèncer rivals i jurat per alçar el títol de millor restaurant d'especialitat de Lleida? La resposta, en aquest nou episodi de 'Joc de cartes'.</desc>
+    <length units="minutes">01:22:59</length>
   </programme>
-  <programme start="20261216083319 +0000" channel="tv3" stop="20261216092642 +0000">
-    <title lang="ca">Katalonski</title>
-    <sub-title lang="ca">Roma</sub-title>
-    <desc lang="ca">El Halldor visita Roma, una ciutat de pel·lícula, per conèixer gent com Alessandra Febo: a la seva classe de primària el nens no canten 'Sol solet', precisament; de nit, ella balla tango per enfortir la relació amb el seu marit; pujarà a la l'escúter del periodista Adriano Petrucci per anar a recollir la seva filla, i assistirà a un divertit dinar familiar; Giulia di Filipo li ensenyarà a fer i revelar fotos digitals; es llançarà a la piscina per fer natació sincronitzada amb Erica Castorani i en Halldor l'ajudarà a muntar una coreografia; i el professor Paolo Vitti li farà de guia i el colarà a un lloc molt exclusiu: el Colosseu.</desc>
-    <length units="minutes">00:53:23</length>
+  <programme start="20261216210222 +0000" channel="tv3" stop="20261216213402 +0000">
+    <title lang="ca">Jet lag</title>
+    <sub-title lang="ca">Tot per la tele</sub-title>
+    <desc lang="ca">La tele del pis s'espatlla però no hi ha prou diners per comprar-ne una de nova. Les noies, el Mario i l'Andreu decideixen simular un robatori al pis i així cobrar l'assegurança i comprar teles planes per a tots. Per la seva banda, la Diana té un nòvio mag que curiosament només sembla que vegi ella. Serà imaginari?</desc>
+    <length units="minutes">00:31:40</length>
   </programme>
-  <programme start="20261216092642 +0000" channel="tv3" stop="20261216095229 +0000">
-    <title lang="ca">Viure als Pirineus</title>
-    <sub-title lang="ca">Un arqueòleg dels Pirineus (Primavera - Estiu)</sub-title>
-    <desc lang="ca">Pèir Cóts és un arqueòleg historiador que s'ha passat al món de la hostaleria. És un canvi d'activitat radical i s'adona que és molt més absorbent del que es pensava. El dia a dia del negoci el porta a les feines bàsiques de planxar, fer llits, netejar i també a la gestió o la comptabilitat.En Pèir està orgullós de la seva casa rural, la casa Helipa al petit poble d'Arró, i sovint explica als clients que va utilitzar la seva experiència com a arqueòleg per restaurar-la, ja que estava abandonada des de feia 50 anys.Però en Pèir no s'acontenta fent només d'hostaler, sinó que ho aprofita per convertir-se també en un divulgador de la vida als Pirineus i de la història de la Vall d'Aran. Molt lligat a la recuperació del patrimoni aranès, ha participat en múltiples treballs de preservació de la llengua aranesa i del patrimoni arqueològic.En Pèir combina el dia a dia entre l'arqueologia i la seva pròpia història familiar i, malgrat la crisi econòmica o les diferents polítiques de restauració patrimonial, continua amb passió el camí que s'ha marcat.</desc>
-    <length units="minutes">00:25:47</length>
+  <programme start="20261216213402 +0000" channel="tv3" stop="20261216220316 +0000">
+    <title lang="ca">Jet lag</title>
+    <sub-title lang="ca">Absències</sub-title>
+    <desc lang="ca">La Mariona és tot el dia a fora per la feina i el Mario i la Carla decideixen sortir una nit junts. La nit que surten es produeix una estranya química entre els dos que els farà ballar el cap de mala manera. La Sílvia, farta de viure al camp, decideix tornar a Barcelona i fa padrina l'Esther, que s'obsessiona volent trobar un palmó per a la seva fillola fora d'època.</desc>
+    <length units="minutes">00:29:14</length>
   </programme>
-  <programme start="20261216085412 +0000" channel="tv3" stop="20261216135412 +0000">
+  <programme start="20261216183000 +0000" channel="tv3" stop="20261216214505 +0000">
     <title lang="ca">Capella ardent del president Maragall</title>
-    <sub-title lang="ca">4262</sub-title>
-    <length units="minutes">05:00:00</length>
+    <sub-title lang="ca">4265</sub-title>
+    <length units="minutes">03:15:05</length>
   </programme>
-  <programme start="20261216080006 +0000" channel="tvi" stop="20261216103000 +0000">
-    <title lang="ca">Matins</title>
-    <sub-title lang="ca">4734</sub-title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="minutes">02:29:54</length>
+  <programme start="20261216195500 +0000" channel="tv3" stop="20261216215955 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">- FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
+    <desc lang="ca">Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
+    <length units="minutes">02:04:55</length>
   </programme>
-  <programme start="20261216103000 +0000" channel="tvi" stop="20261216135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1871</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <programme start="20261216204604 +0000" channel="tvi" stop="20261216220136 +0000">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Em dic Violeta</sub-title>
+    <desc lang="ca">'Em dic Violeta' (2019), una producció de THE MEDIAPRO STUDIO i POLAR STAR FILMS amb la col·laboració de DKISS, MOVISTAR+ i TELEVISIÓ DE CATALUNYAVioleta porta una vida normal en una família acomodada, amb uns pares afectuosos i amb tot el que el cor d'una noia de 11 anys podria desitjar. Però no sempre va ser la bonica nena que és avui: va néixer nen. Als 6 anys va desconcertar als seus pares (les famoses estrelles de cinema adult Nacho Vidal i Franceska Jaimes) en dir-los que volia dir-se i vestir-se com una nena. Ells, després del xoc inicial, van decidir acompanyar-la en el llarg i difícil camí que la portarà, algun dia, a convertir-se en dona.L'Alan no va tenir aquesta sort: tot i que la seva família li donava suport, la seva història va acabar en una tragèdia que va sacsejar el seu institut i la seva ciutat. Centrada sobretot en aquestes dues famílies, aquesta pel·lícula profundament emotiva mostra que hem avançat molt com a societat en acceptar els nens trans, però que encara queda molt camí per recórrer.Direcció: David Fernández de Castro i Marc ParramonGuió: David Fernández de CastroRealització: Marc ParramonProductors: Carles Brugueras i Joan ÚbedaProductor executiu TVC: Jodri AmbròsProductor delegat TVC: Daniel BareaDirectora fotografia: Anna MolinsMuntatge: Xavi ViñasDirectora de producció: Marieke van den Bersselaar i Pilar RazquínMúsica: Odil BrightLingüista: Núria ValldeperasGrafisme: Clara Pons</desc>
+    <length units="minutes">01:15:32</length>
   </programme>
-  <programme start="20261216090000 +0000" channel="324" stop="20261216120000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11974</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">03:00:00</length>
+  <programme start="20261216220136 +0000" channel="tvi" stop="20261216225137 +0000">
+    <title lang="ca">Gran Nord</title>
+    <sub-title lang="ca">La línia</sub-title>
+    <desc lang="ca">Arriba el temps de la sega de l'herba dels prats. I com cada any, tornen les disputes entre l'Ermengol i el Cullera -un habitant de la comarca amb molt mala fama- pel repartiment de l'herba del prat de la línia. L'Anna i el Pep proven de posar-hi pau, però la situació es complica de tal manera que no tindran més remei que recórrer a les solucions particulars del 'Llibre de privilegis'.</desc>
+    <length units="minutes">00:50:01</length>
   </programme>
-  <programme start="20261216120000 +0000" channel="324" stop="20261216135500 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11975</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261216200000 +0000" channel="324" stop="20261216220500 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7419</sub-title>
+    <length units="minutes">02:05:00</length>
+  </programme>
+  <programme start="20261216220500 +0000" channel="324" stop="20261217000000 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2219</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
     <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261216083525 +0000" channel="esport3" stop="20261216093257 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Post Reial Saragossa-FC Barcelona / Copa / Setzens</sub-title>
-    <desc lang="ca">L'anàlisi i les reaccions dels protagonistes d'aquesta eliminatòria a la Copa corresponent als setzens de final.</desc>
-    <length units="minutes">00:57:32</length>
+  <programme start="20261216195610 +0000" channel="esport3" stop="20261216215251 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Telekom Bonn-Asisa Joventut / Champions League / J5</sub-title>
+    <desc lang="ca">La Penya lidera el grup amb una victòria més que el conjunt alemany i, si torna a guanyar-lo com a Badalona (76-74), es classificaria directament per a la següent fase.</desc>
+    <length units="minutes">01:56:41</length>
   </programme>
-  <programme start="20261216093257 +0000" channel="esport3" stop="20261216100705 +0000">
-    <title lang="ca">Aire Lliure</title>
-    <sub-title lang="ca">Triquell</sub-title>
-    <desc lang="ca">L'escenari de gravació de l'últim 'Aire lliure' d'aquest estiu serà l'aeròdrom d'Empuriabrava, on l'atleta Núria Picas convida el cantant Cesc Triquell a fer un salt amb paracaigudes i un vol espectacular en el túnel del vent. Després d'una intensíssima jornada de gravació, Triquell posarà punt i final a la temporada d''Aire lliure', interpretant 'Under Pressure', de Queen.</desc>
-    <length units="minutes">00:34:08</length>
+  <programme start="20261216215251 +0000" channel="esport3" stop="20261216230000 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
+    <desc lang="ca">Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
+    <length units="minutes">01:07:09</length>
   </programme>
-  <programme start="20261216090503 +0000" channel="sx3" stop="20261216092911 +0000">
-    <title lang="ca">Les Tres Bessones</title>
-    <sub-title lang="ca">Les Tres Bessones i Tristany i Isolda</sub-title>
-    <desc lang="ca">El rei Marc de Cornualles ha encarregat una missió a en Tristany: anar a Irlanda a buscar la Isolda, la futura reina. Les Bessones l'hi acompanyaran… Després de moltes peripècies, elles aconseguiran desfer l'encanteri que ha fet que en Tritany i la Isolda s'enamorin. I així ella es casarà amb el rei i en Tristany amb la seva estimada Erica.</desc>
-    <length units="minutes">00:24:08</length>
+  <programme start="20261216212301 +0000" channel="sx3" stop="20261216214043 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">L'orgull d'un home! L'últim atac d'en Bellamy!</sub-title>
+    <desc lang="ca">La vida d'en Law perilla en mans d'en Doflamingo i d'en Trebol, en Ruffy continua lluitant contra en Bellamy, que lluita per mantenir el seu honor fins i tot després que el Doflamingo l'hagi alliberat. Mentrestant, en Gladius està a punt de fer explotar el terra on estan en Cavendish i en Bartolomeo!</desc>
+    <length units="minutes">00:17:42</length>
   </programme>
-  <programme start="20261216092911 +0000" channel="sx3" stop="20261216095005 +0000">
-    <title lang="ca">Les Tres Bessones</title>
-    <sub-title lang="ca">L'Aladí i la llàntia meravellosa</sub-title>
-    <desc lang="ca">Les tres bessones ajuden l'Aladí a conquistar el cor de la princesa Jasmine. Evidentment, necessitaran la col·laboració del geni de la llàntia meravellosa, però, com que aquest és tan mandrós i gandul, per ell suposarà un gran esforç acomplir els desitjos d'Aladí.</desc>
-    <length units="minutes">00:20:54</length>
+  <programme start="20261216214043 +0000" channel="sx3" stop="20261216215727 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Una etapa turbulenta! En Hakuba contra en Dellinger!</sub-title>
+    <desc lang="ca">Mentre la Robin i la resta continuen lluitant contra en Gladius, l'oficial Dellinger apareix i la batalla fa un gir! Quan sembla que no poden evitar la derrota, en Cavendish s'adorm i apareix en Hakuba, que inicia una batalla ben ràpida!</desc>
+    <length units="minutes">00:16:44</length>
   </programme>
 </tv>
