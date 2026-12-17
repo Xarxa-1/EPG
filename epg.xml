@@ -1,90 +1,87 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261217040000 +0000" channel="tv3" stop="20261217050000 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Mario Cobo</sub-title>
-    <desc lang="ca">Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
-    <length units="minutes">01:00:00</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261217105031 +0000" channel="tv3" stop="20261217135500 +0000">
+    <title lang="ca">Tot es mou</title>
+    <sub-title lang="ca">1872</sub-title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="minutes">03:04:29</length>
   </programme>
-  <programme start="20261217050000 +0000" channel="tv3" stop="20261217060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Giulia Valle</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261217135500 +0000" channel="tv3" stop="20261217143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7098</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261217042623 +0000" channel="tv3" stop="20261217051334 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El ratolí d'ordinador</sub-title>
-    <desc lang="ca">Aquest capítol de 'La Renaixença' el dediquem al ratolí d'ordinador. És dels objectes més joves que segurament hem fet, perquè va néixer el 1963. L'Arnau i la Laia ho han aprofitat per parlar de música electrònica catalana, no us ho podeu perdre. Parlem amb la Violant Bonet, restauradora i conservadora d'art. Ha treballat restaurant llocs tan emblemàtics i importants com la Portalada del monestir de Santa Maria de Ripoll o el Pantocràtor de Sant Climent de Taüll. I sortim a passejar el gos per l'engany del capità Köpenick, el 1906.</desc>
-    <length units="minutes">00:47:11</length>
+  <programme start="20261217124221 +0000" channel="tv3" stop="20261217131435 +0000">
+    <title lang="ca">Il·luminats</title>
+    <sub-title lang="ca">Una nit a l'escola amb Pilarín Bayés</sub-title>
+    <desc lang="ca">'La infantesa és la pàtria i la resta de la vida estem exiliats', diu la dibuixant Pilarín Bayés. Potser per això, com qui torna a casa, Jordi Lara convida la Pilarín a fer realitat un conte improbable: assaltar la seva escola de nit i d'amagat. Però quan són dins, la dibuixant no se'n pot estar, com quan era menuda, de guixar les parets.</desc>
+    <length units="minutes">00:32:14</length>
   </programme>
-  <programme start="20261217051334 +0000" channel="tv3" stop="20261217053337 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Joan Colomo</sub-title>
-    <desc lang="ca">Component de bandes com Zeidun, The Unfinished Sympathy o La Célula Durmiente, Joan Colomo fa més d'una dècada que signa discos sota el seu nom i desplega un cançoner pop-rock que sona crític i tendre al mateix temps. Al llarg d'un grapat de discos, el músic de Sant Celoni ha cantat a l'amistat, a l'amor, a la natura, però també a la lenta degradació del nostre planeta i al caos i sense sentit actual en què vivim.  Joan Colomo, veu i guitarra Guille Caballero, teclats i veus Pau Albà, bateria i veus Xavi Garcia, baix i veus Mau Boada, banjo i guitarra  'Tot és molt difícil' 'Salvem el planeta!' 'Extinció final' 'Màgic' 'Filles d'internet' 'Brossa nova espacial' 'El xiprer'  Localització: Enregistrat als peus del Montnegre, a Sant Celoni Data: 21 de gener del 2025</desc>
-    <length units="minutes">00:20:03</length>
+  <programme start="20261217131435 +0000" channel="tv3" stop="20261217134252 +0000">
+    <title lang="ca">Patrimonis</title>
+    <sub-title lang="ca">Rituals (La Patum)</sub-title>
+    <desc lang="ca">A 'Patrimonis' ens endinsem en els rituals com a accions simbòliques que creen comunitat, donen sentit i identitat. La Patum esdevé un gran exemple de ritualitat i ens permet reflexionar sobre el sentit i el valor dels rituals en la societat d'avui. Ens en parlen l'antropòleg visual Roger Canals; Rosa Maria Castillo, fotògrafa; l'àliga Moi Segado; Queralt Casellas, membre dels Nans Vells; Estanis i Roger Trivinyo, dels turcs i cavallets; el cap de colla dels plens, Joan Sala; el saltador de plens Josep Cuberas, i Jaume Capdevila, KAP, ninotaire, que ens ho il·lustra i Llibert Fortuny, que ens hi posa la música.</desc>
+    <length units="minutes">00:28:17</length>
   </programme>
-  <programme start="20261217040000 +0000" channel="tvi" stop="20261217050000 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Mario Cobo</sub-title>
-    <desc lang="ca">Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261217105032 +0000" channel="tvi" stop="20261217135500 +0000">
+    <title lang="ca">Tot es mou</title>
+    <sub-title lang="ca">1872</sub-title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="minutes">03:04:28</length>
   </programme>
-  <programme start="20261217050000 +0000" channel="tvi" stop="20261217060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Giulia Valle</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261217135500 +0000" channel="tvi" stop="20261217143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7098</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261217010000 +0000" channel="324" stop="20261217060000 +0000">
+  <programme start="20261217120000 +0000" channel="324" stop="20261217135500 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11981</sub-title>
+    <sub-title lang="ca">11984</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261217060000 +0000" channel="324" stop="20261217080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11982</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261217135500 +0000" channel="324" stop="20261217143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7098</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261217042527 +0000" channel="esport3" stop="20261217060117 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
-    <desc lang="ca">Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
-    <length units="minutes">01:35:50</length>
+  <programme start="20261217130000 +0000" channel="esport3" stop="20261217140102 +0000">
+    <title lang="ca">Esport Club</title>
+    <sub-title lang="ca">3308</sub-title>
+    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
+    <length units="minutes">01:01:02</length>
   </programme>
-  <programme start="20261217060117 +0000" channel="esport3" stop="20261217062655 +0000">
-    <title lang="ca">Espòiler</title>
-    <sub-title lang="ca">El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
-    <desc lang="ca">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
-    <length units="minutes">00:25:38</length>
+  <programme start="20261217140102 +0000" channel="esport3" stop="20261217150349 +0000">
+    <title lang="ca">Esport Club</title>
+    <sub-title lang="ca">3308</sub-title>
+    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
+    <length units="minutes">01:02:47</length>
   </programme>
-  <programme start="20261217044236 +0000" channel="sx3" stop="20261217045406 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">En Martís mana</sub-title>
-    <desc lang="ca">En Pinxo cedeix el seu lloc de cap de la colla a en Martís per anar a buscar nous a una noguera que n'és plena a vessar i evitar que els gats del poble se les quedin totes. Pel camí, en Martís s'haurà de guanyar el respecte de la Guineta i en Timbal, que en un principi se'l prenen a broma.</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261217124206 +0000" channel="sx3" stop="20261217130440 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Cristalls de serp cascavell</sub-title>
+    <desc lang="ca">Després d'un aterratge d'emergència al desert de Sonora amb la Nau Tortuga, la Koki ha descobert que els cristalls de tel·luri, essencials per al funcionament de la nau, s'estan esgotant. En Martin i en Chris tenen la missió de buscar un substitut del tel·luri. I si no troben res aviat, s'hauran acabat les aventures amb els poders animals dels Germans Kratt!</desc>
+    <length units="minutes">00:22:34</length>
   </programme>
-  <programme start="20261217045406 +0000" channel="sx3" stop="20261217050535 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">Malalt de mentida</sub-title>
-    <desc lang="ca">La família Teixó-Guineu està recollint les provisions per a l'hivern i ha de carretejar un munt de caixes. En Pinxo, quan veu que la Trufa agafa tos i l'Edmond l'envia al llit, decideix fer-se passar per malalt per ficar-se al llit i no haver de treballar. En vista de l'èxit que té, tots els seus germans intenten fer el mateix.</desc>
-    <length units="minutes">00:11:29</length>
+  <programme start="20261217130440 +0000" channel="sx3" stop="20261217132706 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">La veritat de fa disset anys. La jugada de l’alfil</sub-title>
+    <desc lang="ca">En aquest episodi descobrirem que, en realitat, el superintendent Kuroda va anar als Estats Units disset anys enrere en una missió secreta per reunir-se amb l'Amanda Hughes, que tenia informació sobre els Homes de Negre. Sabrem què va passar la nit que l'Amanda i en Koji Haneda van morir a les seves habitacions respectives i coneixerem més bé els orígens de la guardaespatlles de l'Amanda, l'enigmàtica Rachel Asaka.</desc>
+    <length units="minutes">00:22:26</length>
   </programme>
 </tv>
