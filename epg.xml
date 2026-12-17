@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261217173446 +0000" channel="tv3" stop="20261217190842 +0000">
-    <title lang="ca">La Selva</title>
-    <sub-title lang="ca">471</sub-title>
-    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
-    <length units="minutes">01:33:56</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261217220716 +0000" channel="tv3" stop="20261217224826 +0000">
+    <title lang="ca">Polònia</title>
+    <sub-title lang="ca">Pasqual Maragall i Queco Novell s'acomiaden, a 'Polònia'</sub-title>
+    <desc lang="ca">Pasqual Maragall s'acomiada de 'Polònia' i del seu alter ego durant més de vint anys, Queco Novell. Personatge i actor posen punt final a la seva etapa al programa amb un sentit homenatge mutu. El comiat d'en Queco compta amb la participació de Toni Soler i Manel Lucas, i l'aparició de Bruno Oro i Mireia Portas.Al cel, Francesc Macià (Queco Novell) i Lluís Companys (David Marcé) esperen l'arribada de Maragall amb una festa sorpresa inspirada en els Jocs del 92.A la Terra, concretament a Catalunya, Carles Puigdemont (Queco Novell) encara no s'ha posat al dia de tot el que ha canviat al país durant el seu exili. Miriam Nogueras (Alba Florejachs) i Jordi Turull (Xavi Espinosa) intenten que el president els parli dels plans de futur a ritme de 'La tofa ha tornat', inspirada en 'The boys are back in town', de Thin Lizzy.A Madrid, Alberto Núñez Feijóo (David Marcé) pretén dessanchitzar La Moncloa de qualsevol resta del govern de Pedro Sánchez (Pep Plaza), mentre Santiago Abascal (Noé Blancafort), Jorge Buxadé (Xavi Espinosa) i José María Figaredo (Ivan Labanda) es disposen a canviar el nom de la llei de memòria històrica.I també, Jorge Fernández Díaz (Cesc Casanovas) torna al programa amb l'àngel Marcelo per intentar demostrar que no és culpable i no entrarà a la presó.</desc>
+    <length units="minutes">00:41:10</length>
   </programme>
-  <programme start="20261217190842 +0000" channel="tv3" stop="20261217201500 +0000">
-    <title lang="ca">Atrapa'm si pots</title>
-    <sub-title lang="ca">1015</sub-title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="minutes">01:06:18</length>
+  <programme start="20261217224826 +0000" channel="tv3" stop="20261217230701 +0000">
+    <title lang="ca">Crackòvia</title>
+    <sub-title lang="ca">Florentino es lesiona i Cubarsí és 'l'estrella d'Estanyol'</sub-title>
+    <desc lang="ca">El Barça masculí ha recuperat el seu bon estat de forma. Tothom està molt animat… tret de Pau Cubarsí (Jaume Ibars), que viu una contradicció. És un crac del futbol mundial, és el Golden Boy… però, malgrat tot, continua sent un noi de poble normal i corrent. L'estrella d'Estanyol canta les seves penes al ritme d''Englishman in New York', de Sting.Mentrestant, el Reial Madrid ha patit una baixa important: Florentino Pérez (Jordi Rios) s'ha trencat el tendó d'Aquil·les. Mentre el president passa l'estona a l'hospital espiant els veïns per la finestra, descobreix un fet escandalós: un àrbitre amb una samarreta del Barça! José Mourinho (Xavi Espinosa) i ell surten a investigar-ho.En aquest programa també veiem Manolo González (Cesc Casanovas) presentant el ninot d'acció que ho petarà aquest Nadal, el He-Manolo; analitzem l'actualitat blaugrana amb un Gerard Martín (Magí Coma) que no pot parar de somriure; obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà (Ona Vinyamata); presenciem com Aitana Bonmatí (Laura Llobet) dona lliçons d'autoritat a Pere Romeu i veiem l'intent de Josep Pedrerol (Carlos Latre) i Tomás Roncero de ser paritaris i 'aliades' parlant de futbol femení a 'Periodismo'.Per acabar, al cel, Johan Cruyff decideix que, ara que té tota l'eternitat davant, és el moment ideal per començar a aprendre català. La mala notícia és que el seu professor és… Josep Lluís Núñez.</desc>
+    <length units="minutes">00:18:35</length>
   </programme>
-  <programme start="20261217182204 +0000" channel="tv3" stop="20261217191021 +0000">
-    <title lang="ca">This Is Art</title>
-    <sub-title lang="ca">- Dolor</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:48:17</length>
+  <programme start="20261217220813 +0000" channel="tv3" stop="20261217225925 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El diapasó</sub-title>
+    <desc lang="ca">Els guionistes d'aquest programa dediquem un munt d'hores a buscar informació dels objectes, i de vegades ens passa que al programa es parla de tot, menys del que hem trobat. Però mentre faci riure i ens paguin, a nosaltres ja ens va bé. Parlem, doncs, del diapasó. Ens visita en Jordi San Andrés, un jove enginyer de Fórmula 1 que ha arribat a treballar amb aquell pilot que té el cap tan gros, l'Alonso. Pel que fa al gos, el portem a la guerra més curta de la història. Mitja horeta = cinc-cents morts. Gens malament.</desc>
+    <length units="minutes">00:51:12</length>
   </programme>
-  <programme start="20261217191021 +0000" channel="tv3" stop="20261217193659 +0000">
-    <title lang="ca">Artistes</title>
-    <sub-title lang="ca">José Corbacho</sub-title>
-    <desc lang="ca">Convidar a un programa com Artistes l'actor Jose Corbacho és sinònim de passar-nos-ho bé. L'històric membre de La Cubana no te pèls a la llengua... i els nostres artistes tampoc! Aparentment és un joc, però hi ha moltes complicitats en la seva intervenció. Portem Jose Corbacho a la Filmoteca de Catalunya, i juntament amb els nostres artistes parlarem de cinema, de teatre, de fotografia, tindrem una conversa desacomplexada mentre li fem una caricatura i fins i tot comprovarem que la dansa no és, precisament, un dels seus forts. En qualsevol cas descobrirem tot allò que l'art fa per nosaltres.</desc>
-    <length units="minutes">00:26:38</length>
+  <programme start="20261217225925 +0000" channel="tv3" stop="20261217234011 +0000">
+    <title lang="ca">Nervi</title>
+    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
+    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
+    <length units="minutes">00:40:46</length>
   </programme>
-  <programme start="20261217173446 +0000" channel="tvi" stop="20261217190842 +0000">
-    <title lang="ca">La Selva</title>
-    <sub-title lang="ca">471</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:33:56</length>
+  <programme start="20261217220716 +0000" channel="tvi" stop="20261217224824 +0000">
+    <title lang="ca">Polònia</title>
+    <sub-title lang="ca">Pasqual Maragall i Queco Novell s'acomiaden, a 'Polònia'</sub-title>
+    <desc lang="ca">Pasqual Maragall s'acomiada de 'Polònia' i del seu alter ego durant més de vint anys, Queco Novell. Personatge i actor posen punt final a la seva etapa al programa amb un sentit homenatge mutu. El comiat d'en Queco compta amb la participació de Toni Soler i Manel Lucas, i l'aparició de Bruno Oro i Mireia Portas.Al cel, Francesc Macià (Queco Novell) i Lluís Companys (David Marcé) esperen l'arribada de Maragall amb una festa sorpresa inspirada en els Jocs del 92.A la Terra, concretament a Catalunya, Carles Puigdemont (Queco Novell) encara no s'ha posat al dia de tot el que ha canviat al país durant el seu exili. Miriam Nogueras (Alba Florejachs) i Jordi Turull (Xavi Espinosa) intenten que el president els parli dels plans de futur a ritme de 'La tofa ha tornat', inspirada en 'The boys are back in town', de Thin Lizzy.A Madrid, Alberto Núñez Feijóo (David Marcé) pretén dessanchitzar La Moncloa de qualsevol resta del govern de Pedro Sánchez (Pep Plaza), mentre Santiago Abascal (Noé Blancafort), Jorge Buxadé (Xavi Espinosa) i José María Figaredo (Ivan Labanda) es disposen a canviar el nom de la llei de memòria històrica.I també, Jorge Fernández Díaz (Cesc Casanovas) torna al programa amb l'àngel Marcelo per intentar demostrar que no és culpable i no entrarà a la presó.</desc>
+    <length units="minutes">00:41:08</length>
   </programme>
-  <programme start="20261217190842 +0000" channel="tvi" stop="20261217201500 +0000">
-    <title lang="ca">Atrapa'm si pots</title>
-    <sub-title lang="ca">1015</sub-title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="minutes">01:06:18</length>
+  <programme start="20261217224824 +0000" channel="tvi" stop="20261217230659 +0000">
+    <title lang="ca">Crackòvia</title>
+    <sub-title lang="ca">Florentino es lesiona i Cubarsí és 'l'estrella d'Estanyol'</sub-title>
+    <desc lang="ca">El Barça masculí ha recuperat el seu bon estat de forma. Tothom està molt animat… tret de Pau Cubarsí (Jaume Ibars), que viu una contradicció. És un crac del futbol mundial, és el Golden Boy… però, malgrat tot, continua sent un noi de poble normal i corrent. L'estrella d'Estanyol canta les seves penes al ritme d''Englishman in New York', de Sting.Mentrestant, el Reial Madrid ha patit una baixa important: Florentino Pérez (Jordi Rios) s'ha trencat el tendó d'Aquil·les. Mentre el president passa l'estona a l'hospital espiant els veïns per la finestra, descobreix un fet escandalós: un àrbitre amb una samarreta del Barça! José Mourinho (Xavi Espinosa) i ell surten a investigar-ho.En aquest programa també veiem Manolo González (Cesc Casanovas) presentant el ninot d'acció que ho petarà aquest Nadal, el He-Manolo; analitzem l'actualitat blaugrana amb un Gerard Martín (Magí Coma) que no pot parar de somriure; obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà (Ona Vinyamata); presenciem com Aitana Bonmatí (Laura Llobet) dona lliçons d'autoritat a Pere Romeu i veiem l'intent de Josep Pedrerol (Carlos Latre) i Tomás Roncero de ser paritaris i 'aliades' parlant de futbol femení a 'Periodismo'.Per acabar, al cel, Johan Cruyff decideix que, ara que té tota l'eternitat davant, és el moment ideal per començar a aprendre català. La mala notícia és que el seu professor és… Josep Lluís Núñez.</desc>
+    <length units="minutes">00:18:35</length>
   </programme>
-  <programme start="20261217183000 +0000" channel="324" stop="20261217200000 +0000">
+  <programme start="20261217220500 +0000" channel="324" stop="20261218000000 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2219</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="minutes">01:55:00</length>
+  </programme>
+  <programme start="20261218000000 +0000" channel="324" stop="20261218003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11987</sub-title>
+    <sub-title lang="ca">11989</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261217200000 +0000" channel="324" stop="20261217210000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11988</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261217220658 +0000" channel="esport3" stop="20261217230000 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Dani Sánchez - Min-jun Han / PBA Tour</sub-title>
+    <desc lang="ca">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
+    <length units="minutes">00:53:02</length>
   </programme>
-  <programme start="20261217175727 +0000" channel="esport3" stop="20261217190000 +0000">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">La Copa, derrota del Barça a Múnic i tertúlia</sub-title>
-    <desc lang="ca">Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes</desc>
-    <length units="minutes">01:02:33</length>
+  <programme start="20261217230000 +0000" channel="esport3" stop="20261218003054 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
+    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
+    <length units="minutes">01:30:54</length>
   </programme>
-  <programme start="20261217190000 +0000" channel="esport3" stop="20261217203043 +0000">
-    <title lang="ca">Tot Costa</title>
-    <sub-title lang="ca">Naufragi a Múnic</sub-title>
-    <desc lang="ca">El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
-    <length units="minutes">01:30:43</length>
+  <programme start="20261217222249 +0000" channel="sx3" stop="20261217224010 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">La veritat de fa disset anys. Gambit de dama.</sub-title>
+    <desc lang="ca">En Conan aconsegueix interpretar el missatge que l'Amanda Hughes va deixar a la seva habitació abans de morir i, amb el superintendent Kuroda, arriben a una conclusió sobre la veritable identitat de la senyoreta Wakasa. Llavors, en Conan s'adona que els Homes de Negre la tenen localitzada i que ella creu que ha arribat el moment de contraatacar. Arribarà a temps d'evitar la tragèdia?</desc>
+    <length units="minutes">00:17:21</length>
   </programme>
-  <programme start="20261217183509 +0000" channel="sx3" stop="20261217184609 +0000">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">A les ordres, barrufet!</sub-title>
-    <desc lang="ca">En absència del Gran Barrufet, l'Ulleres es queda de responsable del poble i vol posar tothom a treballar. Com que els barrufets no li fan cas, busca una poció al llibre d'encanteris del Gran Barrufet perquè l'obeeixin. Quan n'envia tres a collir nabius al bosc, l'ogre Bocagrossa els captura i, com que s'han tornat submisos, estan disposats a deixar-se menjar. L'Ulleres els haurà d'anar a rescatar per evitar una desgràcia.</desc>
-    <length units="minutes">00:11:00</length>
-  </programme>
-  <programme start="20261217184609 +0000" channel="sx3" stop="20261217185831 +0000">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">Barrufeu a la càmera!</sub-title>
-    <desc lang="ca">El Pintor vol pintar uns quadres per commemorar l'aniversari del poble, però els barrufets que li fan de models no s'estan quiets i abandona el projecte. Per ajudar-lo, l'Inventor li fa un aparell amb què pot capturar instantànies de tot aquell a qui enfoca. El problema és que els barrufets queden petrificats i no saben com revertir els efectes de la màquina. Casualment descobreixen que la clau la té el Bebè Barrufet.</desc>
-    <length units="minutes">00:12:22</length>
+  <programme start="20261217224010 +0000" channel="sx3" stop="20261217230200 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">El llibre de comptabilitat d’anguiles d’en Genta</sub-title>
+    <desc lang="ca">En Genta ha anat al restaurant d'anguila Ginpachi per ajudar el xef a repartir les comandes. Però, mentre és fora, algú apunyala el xef i se l'emporten a l'hospital. En Genta, acompanyat de la Lliga de Detectius Júnior, faran mans i mànigues per trobar el culpable.</desc>
+    <length units="minutes">00:21:50</length>
   </programme>
 </tv>
