@@ -1,87 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261217105031 +0000" channel="tv3" stop="20261217135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1872</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:04:29</length>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <programme start="20261217173446 +0000" channel="tv3" stop="20261217190842 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">471</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:33:56</length>
   </programme>
-  <programme start="20261217135500 +0000" channel="tv3" stop="20261217143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7098</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261217190842 +0000" channel="tv3" stop="20261217201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1015</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:06:18</length>
   </programme>
-  <programme start="20261217124221 +0000" channel="tv3" stop="20261217131435 +0000">
-    <title lang="ca">Il·luminats</title>
-    <sub-title lang="ca">Una nit a l'escola amb Pilarín Bayés</sub-title>
-    <desc lang="ca">'La infantesa és la pàtria i la resta de la vida estem exiliats', diu la dibuixant Pilarín Bayés. Potser per això, com qui torna a casa, Jordi Lara convida la Pilarín a fer realitat un conte improbable: assaltar la seva escola de nit i d'amagat. Però quan són dins, la dibuixant no se'n pot estar, com quan era menuda, de guixar les parets.</desc>
-    <length units="minutes">00:32:14</length>
+  <programme start="20261217182204 +0000" channel="tv3" stop="20261217191021 +0000">
+    <title lang="ca">This Is Art</title>
+    <sub-title lang="ca">- Dolor</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:48:17</length>
   </programme>
-  <programme start="20261217131435 +0000" channel="tv3" stop="20261217134252 +0000">
-    <title lang="ca">Patrimonis</title>
-    <sub-title lang="ca">Rituals (La Patum)</sub-title>
-    <desc lang="ca">A 'Patrimonis' ens endinsem en els rituals com a accions simbòliques que creen comunitat, donen sentit i identitat. La Patum esdevé un gran exemple de ritualitat i ens permet reflexionar sobre el sentit i el valor dels rituals en la societat d'avui. Ens en parlen l'antropòleg visual Roger Canals; Rosa Maria Castillo, fotògrafa; l'àliga Moi Segado; Queralt Casellas, membre dels Nans Vells; Estanis i Roger Trivinyo, dels turcs i cavallets; el cap de colla dels plens, Joan Sala; el saltador de plens Josep Cuberas, i Jaume Capdevila, KAP, ninotaire, que ens ho il·lustra i Llibert Fortuny, que ens hi posa la música.</desc>
-    <length units="minutes">00:28:17</length>
+  <programme start="20261217191021 +0000" channel="tv3" stop="20261217193659 +0000">
+    <title lang="ca">Artistes</title>
+    <sub-title lang="ca">José Corbacho</sub-title>
+    <desc lang="ca">Convidar a un programa com Artistes l'actor Jose Corbacho és sinònim de passar-nos-ho bé. L'històric membre de La Cubana no te pèls a la llengua... i els nostres artistes tampoc! Aparentment és un joc, però hi ha moltes complicitats en la seva intervenció. Portem Jose Corbacho a la Filmoteca de Catalunya, i juntament amb els nostres artistes parlarem de cinema, de teatre, de fotografia, tindrem una conversa desacomplexada mentre li fem una caricatura i fins i tot comprovarem que la dansa no és, precisament, un dels seus forts. En qualsevol cas descobrirem tot allò que l'art fa per nosaltres.</desc>
+    <length units="minutes">00:26:38</length>
   </programme>
-  <programme start="20261217105032 +0000" channel="tvi" stop="20261217135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1872</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:04:28</length>
+  <programme start="20261217173446 +0000" channel="tvi" stop="20261217190842 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">471</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:33:56</length>
   </programme>
-  <programme start="20261217135500 +0000" channel="tvi" stop="20261217143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7098</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261217190842 +0000" channel="tvi" stop="20261217201500 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1015</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:06:18</length>
   </programme>
-  <programme start="20261217120000 +0000" channel="324" stop="20261217135500 +0000">
+  <programme start="20261217183000 +0000" channel="324" stop="20261217200000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11984</sub-title>
+    <sub-title lang="ca">11987</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:55:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261217135500 +0000" channel="324" stop="20261217143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7098</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261217200000 +0000" channel="324" stop="20261217210000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11988</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261217130000 +0000" channel="esport3" stop="20261217140102 +0000">
+  <programme start="20261217175727 +0000" channel="esport3" stop="20261217190000 +0000">
     <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">3308</sub-title>
-    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
-    <length units="minutes">01:01:02</length>
+    <sub-title lang="ca">La Copa, derrota del Barça a Múnic i tertúlia</sub-title>
+    <desc lang="ca">Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes</desc>
+    <length units="minutes">01:02:33</length>
   </programme>
-  <programme start="20261217140102 +0000" channel="esport3" stop="20261217150349 +0000">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">3308</sub-title>
-    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
-    <length units="minutes">01:02:47</length>
+  <programme start="20261217190000 +0000" channel="esport3" stop="20261217203043 +0000">
+    <title lang="ca">Tot Costa</title>
+    <sub-title lang="ca">Naufragi a Múnic</sub-title>
+    <desc lang="ca">El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
+    <length units="minutes">01:30:43</length>
   </programme>
-  <programme start="20261217124206 +0000" channel="sx3" stop="20261217130440 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Cristalls de serp cascavell</sub-title>
-    <desc lang="ca">Després d'un aterratge d'emergència al desert de Sonora amb la Nau Tortuga, la Koki ha descobert que els cristalls de tel·luri, essencials per al funcionament de la nau, s'estan esgotant. En Martin i en Chris tenen la missió de buscar un substitut del tel·luri. I si no troben res aviat, s'hauran acabat les aventures amb els poders animals dels Germans Kratt!</desc>
-    <length units="minutes">00:22:34</length>
+  <programme start="20261217183509 +0000" channel="sx3" stop="20261217184609 +0000">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">A les ordres, barrufet!</sub-title>
+    <desc lang="ca">En absència del Gran Barrufet, l'Ulleres es queda de responsable del poble i vol posar tothom a treballar. Com que els barrufets no li fan cas, busca una poció al llibre d'encanteris del Gran Barrufet perquè l'obeeixin. Quan n'envia tres a collir nabius al bosc, l'ogre Bocagrossa els captura i, com que s'han tornat submisos, estan disposats a deixar-se menjar. L'Ulleres els haurà d'anar a rescatar per evitar una desgràcia.</desc>
+    <length units="minutes">00:11:00</length>
   </programme>
-  <programme start="20261217130440 +0000" channel="sx3" stop="20261217132706 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">La veritat de fa disset anys. La jugada de l’alfil</sub-title>
-    <desc lang="ca">En aquest episodi descobrirem que, en realitat, el superintendent Kuroda va anar als Estats Units disset anys enrere en una missió secreta per reunir-se amb l'Amanda Hughes, que tenia informació sobre els Homes de Negre. Sabrem què va passar la nit que l'Amanda i en Koji Haneda van morir a les seves habitacions respectives i coneixerem més bé els orígens de la guardaespatlles de l'Amanda, l'enigmàtica Rachel Asaka.</desc>
-    <length units="minutes">00:22:26</length>
+  <programme start="20261217184609 +0000" channel="sx3" stop="20261217185831 +0000">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">Barrufeu a la càmera!</sub-title>
+    <desc lang="ca">El Pintor vol pintar uns quadres per commemorar l'aniversari del poble, però els barrufets que li fan de models no s'estan quiets i abandona el projecte. Per ajudar-lo, l'Inventor li fa un aparell amb què pot capturar instantànies de tot aquell a qui enfoca. El problema és que els barrufets queden petrificats i no saben com revertir els efectes de la màquina. Casualment descobreixen que la clau la té el Bebè Barrufet.</desc>
+    <length units="minutes">00:12:22</length>
   </programme>
 </tv>
