@@ -3,98 +3,88 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261216205000 +0000" channel="tv3" stop="20261216230232 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Bayern de Múnic-FC Barcelona / Champions League / J6</sub-title>
-    <desc lang="ca">Última jornada amb la primera posició a la fase de Lliga en joc. Les blaugranes són líders amb 2 punts més que les bavareses, i empatades amb el Lió.</desc>
-    <length units="minutes">02:12:32</length>
+  <programme start="20261217040000 +0000" channel="tv3" stop="20261217050000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Mario Cobo</sub-title>
+    <desc lang="ca">Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261216230232 +0000" channel="tv3" stop="20261217002531 +0000">
-    <title lang="ca">Joc de cartes</title>
-    <sub-title lang="ca">El millor restaurant d'especialitat de Lleida</sub-title>
-    <desc lang="ca">Aquesta setmana, 'Joc de cartes' fa parada a Lleida per descobrir quin restaurant defensa millor la seva especialitat. Quatre establiments amb propostes molt diferents competiran per convèncer els seus rivals i el nostre presentador i xef  Marc Ribas, que també puntuarà els participants i que, amb el mig punt del Plat Estrella, podria capgirar el resultat final. El primer destí és l'Amoca, on el gerent, Joan Gómez, lidera un restaurant amb història, obert des del 1961, que combina sabors autèntics amb un estil modern i una carta que evoluciona sense perdre les arrels. La segona parada és el Limo Restaurant, on Margot Rayme, propietària, vol consolidar el local com un referent de la cuina peruana a Lleida, amb una proposta que uneix producte fresc, tradició i tècnica. La tercera visita ens porta a l'Eat the World, on Alfonso Medina, copropietari, ofereix un viatge gastronòmic amb sabors d'arreu del món reunits en un sol lloc. Plats elaborats amb dedicació i servits en un espai que desprèn caràcter i personalitat. Finalment, el recorregut acaba al Tremola, on Iván Ruiz, copropietari, aposta per hamburgueses i milaneses casolanes, amb la voluntat de fer créixer el concepte i portar-lo més enllà de Lleida. Quatre restaurants, quatre estils i un únic repte: demostrar que la seva especialitat és insuperable. En joc hi ha el reconeixement, l'honor davant la competència i els 5.000 euros del premi. Qui aconseguirà convèncer rivals i jurat per alçar el títol de millor restaurant d'especialitat de Lleida? La resposta, en aquest nou episodi de 'Joc de cartes'.</desc>
-    <length units="minutes">01:22:59</length>
+  <programme start="20261217050000 +0000" channel="tv3" stop="20261217060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Giulia Valle</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261216210222 +0000" channel="tv3" stop="20261216213402 +0000">
-    <title lang="ca">Jet lag</title>
-    <sub-title lang="ca">Tot per la tele</sub-title>
-    <desc lang="ca">La tele del pis s'espatlla però no hi ha prou diners per comprar-ne una de nova. Les noies, el Mario i l'Andreu decideixen simular un robatori al pis i així cobrar l'assegurança i comprar teles planes per a tots. Per la seva banda, la Diana té un nòvio mag que curiosament només sembla que vegi ella. Serà imaginari?</desc>
-    <length units="minutes">00:31:40</length>
+  <programme start="20261217042623 +0000" channel="tv3" stop="20261217051334 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El ratolí d'ordinador</sub-title>
+    <desc lang="ca">Aquest capítol de 'La Renaixença' el dediquem al ratolí d'ordinador. És dels objectes més joves que segurament hem fet, perquè va néixer el 1963. L'Arnau i la Laia ho han aprofitat per parlar de música electrònica catalana, no us ho podeu perdre. Parlem amb la Violant Bonet, restauradora i conservadora d'art. Ha treballat restaurant llocs tan emblemàtics i importants com la Portalada del monestir de Santa Maria de Ripoll o el Pantocràtor de Sant Climent de Taüll. I sortim a passejar el gos per l'engany del capità Köpenick, el 1906.</desc>
+    <length units="minutes">00:47:11</length>
   </programme>
-  <programme start="20261216213402 +0000" channel="tv3" stop="20261216220316 +0000">
-    <title lang="ca">Jet lag</title>
-    <sub-title lang="ca">Absències</sub-title>
-    <desc lang="ca">La Mariona és tot el dia a fora per la feina i el Mario i la Carla decideixen sortir una nit junts. La nit que surten es produeix una estranya química entre els dos que els farà ballar el cap de mala manera. La Sílvia, farta de viure al camp, decideix tornar a Barcelona i fa padrina l'Esther, que s'obsessiona volent trobar un palmó per a la seva fillola fora d'època.</desc>
-    <length units="minutes">00:29:14</length>
+  <programme start="20261217051334 +0000" channel="tv3" stop="20261217053337 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Joan Colomo</sub-title>
+    <desc lang="ca">Component de bandes com Zeidun, The Unfinished Sympathy o La Célula Durmiente, Joan Colomo fa més d'una dècada que signa discos sota el seu nom i desplega un cançoner pop-rock que sona crític i tendre al mateix temps. Al llarg d'un grapat de discos, el músic de Sant Celoni ha cantat a l'amistat, a l'amor, a la natura, però també a la lenta degradació del nostre planeta i al caos i sense sentit actual en què vivim.  Joan Colomo, veu i guitarra Guille Caballero, teclats i veus Pau Albà, bateria i veus Xavi Garcia, baix i veus Mau Boada, banjo i guitarra  'Tot és molt difícil' 'Salvem el planeta!' 'Extinció final' 'Màgic' 'Filles d'internet' 'Brossa nova espacial' 'El xiprer'  Localització: Enregistrat als peus del Montnegre, a Sant Celoni Data: 21 de gener del 2025</desc>
+    <length units="minutes">00:20:03</length>
   </programme>
-  <programme start="20261216183000 +0000" channel="tv3" stop="20261216214505 +0000">
-    <title lang="ca">Capella ardent del president Maragall</title>
-    <sub-title lang="ca">4265</sub-title>
-    <length units="minutes">03:15:05</length>
+  <programme start="20261217040000 +0000" channel="tvi" stop="20261217050000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Mario Cobo</sub-title>
+    <desc lang="ca">Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261216195500 +0000" channel="tv3" stop="20261216215955 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">- FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
-    <desc lang="ca">Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
-    <length units="minutes">02:04:55</length>
+  <programme start="20261217050000 +0000" channel="tvi" stop="20261217060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Giulia Valle</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261216204604 +0000" channel="tvi" stop="20261216220136 +0000">
-    <title lang="ca">Documental</title>
-    <sub-title lang="ca">Em dic Violeta</sub-title>
-    <desc lang="ca">'Em dic Violeta' (2019), una producció de THE MEDIAPRO STUDIO i POLAR STAR FILMS amb la col·laboració de DKISS, MOVISTAR+ i TELEVISIÓ DE CATALUNYAVioleta porta una vida normal en una família acomodada, amb uns pares afectuosos i amb tot el que el cor d'una noia de 11 anys podria desitjar. Però no sempre va ser la bonica nena que és avui: va néixer nen. Als 6 anys va desconcertar als seus pares (les famoses estrelles de cinema adult Nacho Vidal i Franceska Jaimes) en dir-los que volia dir-se i vestir-se com una nena. Ells, després del xoc inicial, van decidir acompanyar-la en el llarg i difícil camí que la portarà, algun dia, a convertir-se en dona.L'Alan no va tenir aquesta sort: tot i que la seva família li donava suport, la seva història va acabar en una tragèdia que va sacsejar el seu institut i la seva ciutat. Centrada sobretot en aquestes dues famílies, aquesta pel·lícula profundament emotiva mostra que hem avançat molt com a societat en acceptar els nens trans, però que encara queda molt camí per recórrer.Direcció: David Fernández de Castro i Marc ParramonGuió: David Fernández de CastroRealització: Marc ParramonProductors: Carles Brugueras i Joan ÚbedaProductor executiu TVC: Jodri AmbròsProductor delegat TVC: Daniel BareaDirectora fotografia: Anna MolinsMuntatge: Xavi ViñasDirectora de producció: Marieke van den Bersselaar i Pilar RazquínMúsica: Odil BrightLingüista: Núria ValldeperasGrafisme: Clara Pons</desc>
-    <length units="minutes">01:15:32</length>
+  <programme start="20261217010000 +0000" channel="324" stop="20261217060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11981</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261216220136 +0000" channel="tvi" stop="20261216225137 +0000">
-    <title lang="ca">Gran Nord</title>
-    <sub-title lang="ca">La línia</sub-title>
-    <desc lang="ca">Arriba el temps de la sega de l'herba dels prats. I com cada any, tornen les disputes entre l'Ermengol i el Cullera -un habitant de la comarca amb molt mala fama- pel repartiment de l'herba del prat de la línia. L'Anna i el Pep proven de posar-hi pau, però la situació es complica de tal manera que no tindran més remei que recórrer a les solucions particulars del 'Llibre de privilegis'.</desc>
-    <length units="minutes">00:50:01</length>
+  <programme start="20261217060000 +0000" channel="324" stop="20261217080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11982</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261216200000 +0000" channel="324" stop="20261216220500 +0000">
-    <title lang="ca">Telenotícies vespre</title>
-    <sub-title lang="ca">7419</sub-title>
-    <length units="minutes">02:05:00</length>
-  </programme>
-  <programme start="20261216220500 +0000" channel="324" stop="20261217000000 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2219</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">01:55:00</length>
-  </programme>
-  <programme start="20261216195610 +0000" channel="esport3" stop="20261216215251 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Telekom Bonn-Asisa Joventut / Champions League / J5</sub-title>
-    <desc lang="ca">La Penya lidera el grup amb una victòria més que el conjunt alemany i, si torna a guanyar-lo com a Badalona (76-74), es classificaria directament per a la següent fase.</desc>
-    <length units="minutes">01:56:41</length>
-  </programme>
-  <programme start="20261216215251 +0000" channel="esport3" stop="20261216230000 +0000">
+  <programme start="20261217042527 +0000" channel="esport3" stop="20261217060117 +0000">
     <title lang="ca">Bàsquet</title>
     <sub-title lang="ca">FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9</sub-title>
     <desc lang="ca">Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.</desc>
-    <length units="minutes">01:07:09</length>
+    <length units="minutes">01:35:50</length>
   </programme>
-  <programme start="20261216212301 +0000" channel="sx3" stop="20261216214043 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">L'orgull d'un home! L'últim atac d'en Bellamy!</sub-title>
-    <desc lang="ca">La vida d'en Law perilla en mans d'en Doflamingo i d'en Trebol, en Ruffy continua lluitant contra en Bellamy, que lluita per mantenir el seu honor fins i tot després que el Doflamingo l'hagi alliberat. Mentrestant, en Gladius està a punt de fer explotar el terra on estan en Cavendish i en Bartolomeo!</desc>
-    <length units="minutes">00:17:42</length>
+  <programme start="20261217060117 +0000" channel="esport3" stop="20261217062655 +0000">
+    <title lang="ca">Espòiler</title>
+    <sub-title lang="ca">El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
+    <desc lang="ca">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
+    <length units="minutes">00:25:38</length>
   </programme>
-  <programme start="20261216214043 +0000" channel="sx3" stop="20261216215727 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Una etapa turbulenta! En Hakuba contra en Dellinger!</sub-title>
-    <desc lang="ca">Mentre la Robin i la resta continuen lluitant contra en Gladius, l'oficial Dellinger apareix i la batalla fa un gir! Quan sembla que no poden evitar la derrota, en Cavendish s'adorm i apareix en Hakuba, que inicia una batalla ben ràpida!</desc>
-    <length units="minutes">00:16:44</length>
+  <programme start="20261217044236 +0000" channel="sx3" stop="20261217045406 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">En Martís mana</sub-title>
+    <desc lang="ca">En Pinxo cedeix el seu lloc de cap de la colla a en Martís per anar a buscar nous a una noguera que n'és plena a vessar i evitar que els gats del poble se les quedin totes. Pel camí, en Martís s'haurà de guanyar el respecte de la Guineta i en Timbal, que en un principi se'l prenen a broma.</desc>
+    <length units="minutes">00:11:30</length>
+  </programme>
+  <programme start="20261217045406 +0000" channel="sx3" stop="20261217050535 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Malalt de mentida</sub-title>
+    <desc lang="ca">La família Teixó-Guineu està recollint les provisions per a l'hivern i ha de carretejar un munt de caixes. En Pinxo, quan veu que la Trufa agafa tos i l'Edmond l'envia al llit, decideix fer-se passar per malalt per ficar-se al llit i no haver de treballar. En vista de l'èxit que té, tots els seus germans intenten fer el mateix.</desc>
+    <length units="minutes">00:11:29</length>
   </programme>
 </tv>
