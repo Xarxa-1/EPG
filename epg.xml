@@ -1,13 +1,7 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
@@ -15,76 +9,84 @@
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261218023000 +0000" channel="tv3" stop="20261218040000 +0000">
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261218102956 +0000" channel="tv3" stop="20261218135500 +0000">
+    <title lang="ca">Tot es mou</title>
+    <sub-title lang="ca">1873</sub-title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="minutes">03:25:04</length>
+  </programme>
+  <programme start="20261218135500 +0000" channel="tv3" stop="20261218143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7099</sub-title>
+    <length units="minutes">00:35:00</length>
+  </programme>
+  <programme start="20261218122926 +0000" channel="tv3" stop="20261218130306 +0000">
+    <title lang="ca">Il·luminats</title>
+    <sub-title lang="ca">Una nit a les clavegueres amb Xavier Albertí</sub-title>
+    <desc lang="ca">Què passaria si l'art desaparegués de la faç de la Terra? Dos supervivents, el director teatral Xavier Albertí i l'escriptor Jordi Lara es refugien a les clavegueres de Barcelona amb un propòsit boig: fundar la República Subterrània de l'Art. Una nit llarga i màgica en què Albertí conversarà amb l'esperit de William Shakespeare i Lara reflexionarà sobre la declaració de civilització que suposa una vella sabata.</desc>
+    <length units="minutes">00:33:40</length>
+  </programme>
+  <programme start="20261218130306 +0000" channel="tv3" stop="20261218133212 +0000">
+    <title lang="ca">Patrimonis</title>
+    <sub-title lang="ca">Treball (de les colònies tèxtils al 22@)</sub-title>
+    <desc lang="ca">A 'Patrimonis' ens endinsem en l'emprenedoria i la modernització de la indústria, que són trets característics de la societat catalana. La capacitat de treball, l'esforç, la innovació... formen part del relat patrimonial d'un país on el treball ha esdevingut un gran motor social. En parlem amb la sociòloga i activista Iolanda Fresnillo; Albert Cañigueral, consultor i divulgador; el director del Museu Colònia Vidal, Jordi Vidal Pujol-Xicoy; Josep Maria Recasens, director d'Estratègia i Relacions Institucionals de SEAT; el CEO de l'startup Copernic, Xavier Creus, i Balago, que ens hi posa el videoart.</desc>
+    <length units="minutes">00:29:06</length>
+  </programme>
+  <programme start="20261218100154 +0000" channel="tv3" stop="20261218160149 +0000">
+    <title lang="ca">Ple del Parlament</title>
+    <sub-title lang="ca">4251</sub-title>
+    <length units="minutes">05:59:55</length>
+  </programme>
+  <programme start="20261218102956 +0000" channel="tvi" stop="20261218135500 +0000">
+    <title lang="ca">Tot es mou</title>
+    <sub-title lang="ca">1873</sub-title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="minutes">03:25:04</length>
+  </programme>
+  <programme start="20261218135500 +0000" channel="tvi" stop="20261218143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7099</sub-title>
+    <length units="minutes">00:35:00</length>
+  </programme>
+  <programme start="20261218120000 +0000" channel="324" stop="20261218135500 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11990</sub-title>
+    <sub-title lang="ca">11993</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261218040000 +0000" channel="tv3" stop="20261218050012 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
-    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
-    <length units="minutes">01:00:12</length>
+  <programme start="20261218135500 +0000" channel="324" stop="20261218143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7099</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261218035642 +0000" channel="tv3" stop="20261218044058 +0000">
-    <title lang="ca">Els habitants de la fi del món</title>
-    <sub-title lang="ca">Sri Lanka</sub-title>
-    <desc lang="ca">En Ben Fogle es dirigeix a la joia de l'oceà Índic, Sri Lanka, per conviure amb en Naveen i l'Anke, que han instal·lat la seva llar a les terres altes del país. Allà, descobrirà per què van canviar una de les ciutats del món per una existència autosuficient a quilòmetres de la civilització. Aprendrà els problemes que van tenir per establir-se a la seva nova vida, i veurà si volen trencar del tot els seus vincles amb el món exterior per apropar-se més a la natura.Els amfitrions d'en Ben s'han establert a les silencioses ruïnes d'una plantació de te. Les cabines de vidre, que són del tot autosuficients, ofereixen als viatgers que 's'allunyen del circuit turístic' un lloc únic per dormir. En Ben hi arregla una canonada trencada, construeix parets amb fems de vaca, baixa a la ciutat a carregar provisions i s'uneix a una petita empresa que sustenta la comunitat local. També descobreix que, tot i els anys complicats, els seus amfitrions ara aprofiten aquest nou equilibri entre la vida laboral i la vida personal que els aporta calma i satisfacció.</desc>
-    <length units="minutes">00:44:16</length>
+  <programme start="20261218112309 +0000" channel="esport3" stop="20261218125500 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
+    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
+    <length units="minutes">01:31:51</length>
   </programme>
-  <programme start="20261218044058 +0000" channel="tv3" stop="20261218052834 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El diccionari</sub-title>
-    <desc lang="ca">Imagineu-vos una conversa entre Antoni Maria Alcover i Pompeu Fabra mirant-nos des del més enllà. Deuen estar enfadats o contents de com mantenim el seu llegat amb la llengua? Bé, millor no saber-ho. Dediquem aquest capítol de 'La Renaixença' al diccionari, que van començar els sumeris fa més de 4.000 anys. La cantant aranesa Alidé Sans passa pel nostre escó, posa a prova en Peyu i puja al nostre escenari per cantar-nos 'A la ruaa de Rore'. A 'Històries per passejar el gos', anem amb la Pili fins al 1816: l'any sense estiu.</desc>
-    <length units="minutes">00:47:36</length>
+  <programme start="20261218125500 +0000" channel="esport3" stop="20261218143124 +0000">
+    <title lang="ca">Esport Club</title>
+    <sub-title lang="ca">3309</sub-title>
+    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
+    <length units="minutes">01:36:24</length>
   </programme>
-  <programme start="20261218023000 +0000" channel="tvi" stop="20261218040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11990</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+  <programme start="20261218123508 +0000" channel="sx3" stop="20261218125752 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Els follets del desert</sub-title>
+    <desc lang="ca">La Koki i en Jimmy s'han quedat penjats al mig del desert de Sonora, sense aigua, sense menjar, totalment incomunicats. Avui els tocarà confiar en l'Aviva i en els germans Kratt perquè els rescatin abans no sigui massa tard, però sobretot s'hauran de refiar de la vista i de l'oïda del mussolet dels saguaros, el mussol més petit del món, l'únic capaç de localitzar-los!</desc>
+    <length units="minutes">00:22:44</length>
   </programme>
-  <programme start="20261218040000 +0000" channel="tvi" stop="20261218050012 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
-    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
-    <length units="minutes">01:00:12</length>
-  </programme>
-  <programme start="20261218010000 +0000" channel="324" stop="20261218060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11990</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261218060000 +0000" channel="324" stop="20261218080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11991</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261218035742 +0000" channel="esport3" stop="20261218040910 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5600</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:11:28</length>
-  </programme>
-  <programme start="20261218040910 +0000" channel="esport3" stop="20261218050103 +0000">
-    <title lang="ca">Billar a 3 bandes</title>
-    <sub-title lang="ca">Dani Sánchez - Min-jun Han / PBA Tour</sub-title>
-    <desc lang="ca">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
-    <length units="minutes">00:51:53</length>
-  </programme>
-  <programme start="20261218035259 +0000" channel="sx3" stop="20261218041421 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Qilin</sub-title>
-    <desc lang="ca">La Marinette té una mare increïble. La Sabine té el do de crear harmonia al seu voltant d'una manera senzilla i serena. Cada dia fa servir aquest do per ajudar a créixer la seva filla despistada i pocatraça. I precisament per culpa d'una badada de la Marinette, acusen la Sabine d'haver comès un delicte. Ella prou que defensa la seva innocència, però no se la creu ningú. Un profund sentiment d'injustícia s'apodera d'ella i l'Esfinx Fosc l'akumatitza. Aquesta vegada serà Ladybug qui haurà d'ajudar la seva mare.</desc>
-    <length units="minutes">00:21:22</length>
-  </programme>
-  <programme start="20261218041421 +0000" channel="sx3" stop="20261218042616 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">Millors enemics</sub-title>
-    <desc lang="ca">En Pinxo i la Guineta agafen sense permís un joc de bitlles que ha fet en Timbal i se'n van a jugar, però aviat el joc cau en mans dels seus eterns enemics, en Gatmoix i en Gatmoll. Tot i la rivalitat entre la Guineta i en Pinxo per ser sempre el més astut i el més fort, hauran d'unir forces per recuperar el joc de bitlles.</desc>
-    <length units="minutes">00:11:55</length>
+  <programme start="20261218125752 +0000" channel="sx3" stop="20261218132017 +0000">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">El misteri de l’aula caníbal, primera part.</sub-title>
+    <desc lang="ca">Avui els pares dels alumnes de l'escola de primària Teitan van a visitar l'aula dels seus fills. Però just abans que comenci la visita es cala foc a la jardinera del pati. Ningú s'hi ha pogut acostar perquè tots els nens eren a dins de classe dinant. Quin truc deu haver fet servir el culpable per encendre el foc a distància?</desc>
+    <length units="minutes">00:22:25</length>
   </programme>
 </tv>
