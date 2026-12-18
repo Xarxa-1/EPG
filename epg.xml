@@ -1,13 +1,13 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
@@ -15,78 +15,76 @@
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261218102956 +0000" channel="tv3" stop="20261218135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1873</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:04</length>
+  <programme start="20261218174115 +0000" channel="tv3" stop="20261218190928 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">472</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:28:13</length>
   </programme>
-  <programme start="20261218135500 +0000" channel="tv3" stop="20261218143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7099</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261218190928 +0000" channel="tv3" stop="20261218201241 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1016</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:03:13</length>
   </programme>
-  <programme start="20261218122926 +0000" channel="tv3" stop="20261218130306 +0000">
-    <title lang="ca">Il·luminats</title>
-    <sub-title lang="ca">Una nit a les clavegueres amb Xavier Albertí</sub-title>
-    <desc lang="ca">Què passaria si l'art desaparegués de la faç de la Terra? Dos supervivents, el director teatral Xavier Albertí i l'escriptor Jordi Lara es refugien a les clavegueres de Barcelona amb un propòsit boig: fundar la República Subterrània de l'Art. Una nit llarga i màgica en què Albertí conversarà amb l'esperit de William Shakespeare i Lara reflexionarà sobre la declaració de civilització que suposa una vella sabata.</desc>
-    <length units="minutes">00:33:40</length>
+  <programme start="20261218170630 +0000" channel="tv3" stop="20261218175755 +0000">
+    <title lang="ca">This Is Art</title>
+    <sub-title lang="ca">Humor</sub-title>
+    <desc lang="ca">L'humor és una emoció capaç de canviar-nos la visió del món. Amb Ramon Gener viatjarem per una de les obres clau de la literatura universal que ha sabut reflectir més bé aquesta màxima: 'El Quixot'. La famosa novel·la de Cervantes ens servirà per descobrir com, moltes vegades, l'art se serveix de l'humor per explicar-nos el perquè de les coses. El nostre viatge arrencarà a la Manxa, terra de l''ingenioso hidalgo'. Acompanyat del seu Rocinante particular, Ramon Gener comprovarà, juntament amb els veïns d'El Toboso, que Sancho i el Quixot estan més vius que mai. L'escriptor Eduardo Mendoza ens ajudarà a reafirmar allò que el Quixot és un dels llibres que ha sabut reflectir millor l'humor. Mendoza, fan incondicional de la novel·la, ens descobrirà la facilitat amb què Cervantes va saber encarnar aquesta emoció tan present en l'art en la grandesa de dos personatges com el Quixot i Sancho Panza. Comprovarem que l'humor té moltes formes: Duchamp i la seva versió de la 'Gioconda' ens ensenyaran que pot ser un remei efectiu per apropar-nos a l'art sense por, mentre que Magritte o Cristina de Middel van recórrer a l'humor absurd per trencar motlles. Veurem com Haydn el va saber disfressar en la seva música i va aconseguir convertir la ironia en una arma subtil contra el poder. Al final del nostre viatge, tornarem a les peripècies de l''ingenioso hidalgo', a la seva capacitat per no deixar indiferent ningú que hagi tingut la novel·la a les mans alguna vegada. L'obra de Cervantes encarna com cap altra el poder de l'humor per anar més enllà del somriure. Les aventures del Quixot ens faran descobrir una emoció que ens convidarà a qüestionar i mirar d'una altra manera el món que ens envolta.</desc>
+    <length units="minutes">00:51:25</length>
   </programme>
-  <programme start="20261218130306 +0000" channel="tv3" stop="20261218133212 +0000">
-    <title lang="ca">Patrimonis</title>
-    <sub-title lang="ca">Treball (de les colònies tèxtils al 22@)</sub-title>
-    <desc lang="ca">A 'Patrimonis' ens endinsem en l'emprenedoria i la modernització de la indústria, que són trets característics de la societat catalana. La capacitat de treball, l'esforç, la innovació... formen part del relat patrimonial d'un país on el treball ha esdevingut un gran motor social. En parlem amb la sociòloga i activista Iolanda Fresnillo; Albert Cañigueral, consultor i divulgador; el director del Museu Colònia Vidal, Jordi Vidal Pujol-Xicoy; Josep Maria Recasens, director d'Estratègia i Relacions Institucionals de SEAT; el CEO de l'startup Copernic, Xavier Creus, i Balago, que ens hi posa el videoart.</desc>
-    <length units="minutes">00:29:06</length>
+  <programme start="20261218175755 +0000" channel="tv3" stop="20261218182354 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Xile. Els tresors del desert d'Atacama</sub-title>
+    <desc lang="ca">El desert d'Atacama és una de les regions més àrides del planeta, però la combinació d'aigua i volcans ha proporcionat a la gent els recursos necessaris per viure i prosperar en aquest territori inhòspit des de fa milers d'anys. Els habitants de la regió viuen en harmonia amb aquesta terra viva i demostren un respecte profund per l'entorn. D'altra banda, també exploten els tresors que s'amaguen al subsol d'aquest desert volcànic.Página 1 de 1</desc>
+    <length units="minutes">00:25:59</length>
   </programme>
-  <programme start="20261218100154 +0000" channel="tv3" stop="20261218160149 +0000">
-    <title lang="ca">Ple del Parlament</title>
-    <sub-title lang="ca">4251</sub-title>
-    <length units="minutes">05:59:55</length>
+  <programme start="20261218174115 +0000" channel="tvi" stop="20261218190928 +0000">
+    <title lang="ca">La Selva</title>
+    <sub-title lang="ca">472</sub-title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="minutes">01:28:13</length>
   </programme>
-  <programme start="20261218102956 +0000" channel="tvi" stop="20261218135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1873</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:04</length>
+  <programme start="20261218190928 +0000" channel="tvi" stop="20261218201241 +0000">
+    <title lang="ca">Atrapa'm si pots</title>
+    <sub-title lang="ca">1016</sub-title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="minutes">01:03:13</length>
   </programme>
-  <programme start="20261218135500 +0000" channel="tvi" stop="20261218143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7099</sub-title>
-    <length units="minutes">00:35:00</length>
-  </programme>
-  <programme start="20261218120000 +0000" channel="324" stop="20261218135500 +0000">
+  <programme start="20261218170000 +0000" channel="324" stop="20261218183000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11993</sub-title>
+    <sub-title lang="ca">11995</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:55:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261218135500 +0000" channel="324" stop="20261218143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7099</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261218183000 +0000" channel="324" stop="20261218200000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11996</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261218112309 +0000" channel="esport3" stop="20261218125500 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
-    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
-    <length units="minutes">01:31:51</length>
+  <programme start="20261218174410 +0000" channel="esport3" stop="20261218181012 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Eder Sarabia / Prèvia València-Espanyol / J17</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="minutes">00:26:02</length>
   </programme>
-  <programme start="20261218125500 +0000" channel="esport3" stop="20261218143124 +0000">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">3309</sub-title>
-    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
-    <length units="minutes">01:36:24</length>
+  <programme start="20261218181012 +0000" channel="esport3" stop="20261218182835 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">- Hansi Flick / Prèvia Barça-R. Societat / J17</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:18:23</length>
   </programme>
-  <programme start="20261218123508 +0000" channel="sx3" stop="20261218125752 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Els follets del desert</sub-title>
-    <desc lang="ca">La Koki i en Jimmy s'han quedat penjats al mig del desert de Sonora, sense aigua, sense menjar, totalment incomunicats. Avui els tocarà confiar en l'Aviva i en els germans Kratt perquè els rescatin abans no sigui massa tard, però sobretot s'hauran de refiar de la vista i de l'oïda del mussolet dels saguaros, el mussol més petit del món, l'únic capaç de localitzar-los!</desc>
-    <length units="minutes">00:22:44</length>
+  <programme start="20261218175305 +0000" channel="sx3" stop="20261218180407 +0000">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">Les aventures de la Patrulla fent de cangur</sub-title>
+    <desc lang="ca">L'alcaldessa truca a la Patrulla Peluda perquè ajudi els seus nebots a baixar d'un arbre i de passada els facin de cangur.</desc>
+    <length units="minutes">00:11:02</length>
   </programme>
-  <programme start="20261218125752 +0000" channel="sx3" stop="20261218132017 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">El misteri de l’aula caníbal, primera part.</sub-title>
-    <desc lang="ca">Avui els pares dels alumnes de l'escola de primària Teitan van a visitar l'aula dels seus fills. Però just abans que comenci la visita es cala foc a la jardinera del pati. Ningú s'hi ha pogut acostar perquè tots els nens eren a dins de classe dinant. Quin truc deu haver fet servir el culpable per encendre el foc a distància?</desc>
-    <length units="minutes">00:22:25</length>
+  <programme start="20261218180407 +0000" channel="sx3" stop="20261218181534 +0000">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">Amor d'ogre, 1a part</sub-title>
+    <desc lang="ca">El Bocagrossa captura la Barrufeta al bosc i se n'enamora. La Barrufeta aconsegueix desempallegar-se'n, però l'ogre la segueix fins al poble i provoca el pànic entre els barrufets. Però quan el Bocagrossa defensa la Barrufeta i altres barrufets del Gargamel i l'Azrael, decideixen que es quedi al poble perquè els protegeixi de més perills. L'ogre, però, no en té prou i s'emporta la Barrufeta a viure amb ell a casa seva.</desc>
+    <length units="minutes">00:11:27</length>
   </programme>
 </tv>
