@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
@@ -9,82 +9,82 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <programme start="20261217220716 +0000" channel="tv3" stop="20261217224826 +0000">
-    <title lang="ca">Polònia</title>
-    <sub-title lang="ca">Pasqual Maragall i Queco Novell s'acomiaden, a 'Polònia'</sub-title>
-    <desc lang="ca">Pasqual Maragall s'acomiada de 'Polònia' i del seu alter ego durant més de vint anys, Queco Novell. Personatge i actor posen punt final a la seva etapa al programa amb un sentit homenatge mutu. El comiat d'en Queco compta amb la participació de Toni Soler i Manel Lucas, i l'aparició de Bruno Oro i Mireia Portas.Al cel, Francesc Macià (Queco Novell) i Lluís Companys (David Marcé) esperen l'arribada de Maragall amb una festa sorpresa inspirada en els Jocs del 92.A la Terra, concretament a Catalunya, Carles Puigdemont (Queco Novell) encara no s'ha posat al dia de tot el que ha canviat al país durant el seu exili. Miriam Nogueras (Alba Florejachs) i Jordi Turull (Xavi Espinosa) intenten que el president els parli dels plans de futur a ritme de 'La tofa ha tornat', inspirada en 'The boys are back in town', de Thin Lizzy.A Madrid, Alberto Núñez Feijóo (David Marcé) pretén dessanchitzar La Moncloa de qualsevol resta del govern de Pedro Sánchez (Pep Plaza), mentre Santiago Abascal (Noé Blancafort), Jorge Buxadé (Xavi Espinosa) i José María Figaredo (Ivan Labanda) es disposen a canviar el nom de la llei de memòria històrica.I també, Jorge Fernández Díaz (Cesc Casanovas) torna al programa amb l'àngel Marcelo per intentar demostrar que no és culpable i no entrarà a la presó.</desc>
-    <length units="minutes">00:41:10</length>
-  </programme>
-  <programme start="20261217224826 +0000" channel="tv3" stop="20261217230701 +0000">
-    <title lang="ca">Crackòvia</title>
-    <sub-title lang="ca">Florentino es lesiona i Cubarsí és 'l'estrella d'Estanyol'</sub-title>
-    <desc lang="ca">El Barça masculí ha recuperat el seu bon estat de forma. Tothom està molt animat… tret de Pau Cubarsí (Jaume Ibars), que viu una contradicció. És un crac del futbol mundial, és el Golden Boy… però, malgrat tot, continua sent un noi de poble normal i corrent. L'estrella d'Estanyol canta les seves penes al ritme d''Englishman in New York', de Sting.Mentrestant, el Reial Madrid ha patit una baixa important: Florentino Pérez (Jordi Rios) s'ha trencat el tendó d'Aquil·les. Mentre el president passa l'estona a l'hospital espiant els veïns per la finestra, descobreix un fet escandalós: un àrbitre amb una samarreta del Barça! José Mourinho (Xavi Espinosa) i ell surten a investigar-ho.En aquest programa també veiem Manolo González (Cesc Casanovas) presentant el ninot d'acció que ho petarà aquest Nadal, el He-Manolo; analitzem l'actualitat blaugrana amb un Gerard Martín (Magí Coma) que no pot parar de somriure; obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà (Ona Vinyamata); presenciem com Aitana Bonmatí (Laura Llobet) dona lliçons d'autoritat a Pere Romeu i veiem l'intent de Josep Pedrerol (Carlos Latre) i Tomás Roncero de ser paritaris i 'aliades' parlant de futbol femení a 'Periodismo'.Per acabar, al cel, Johan Cruyff decideix que, ara que té tota l'eternitat davant, és el moment ideal per començar a aprendre català. La mala notícia és que el seu professor és… Josep Lluís Núñez.</desc>
-    <length units="minutes">00:18:35</length>
-  </programme>
-  <programme start="20261217220813 +0000" channel="tv3" stop="20261217225925 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El diapasó</sub-title>
-    <desc lang="ca">Els guionistes d'aquest programa dediquem un munt d'hores a buscar informació dels objectes, i de vegades ens passa que al programa es parla de tot, menys del que hem trobat. Però mentre faci riure i ens paguin, a nosaltres ja ens va bé. Parlem, doncs, del diapasó. Ens visita en Jordi San Andrés, un jove enginyer de Fórmula 1 que ha arribat a treballar amb aquell pilot que té el cap tan gros, l'Alonso. Pel que fa al gos, el portem a la guerra més curta de la història. Mitja horeta = cinc-cents morts. Gens malament.</desc>
-    <length units="minutes">00:51:12</length>
-  </programme>
-  <programme start="20261217225925 +0000" channel="tv3" stop="20261217234011 +0000">
-    <title lang="ca">Nervi</title>
-    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
-    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
-    <length units="minutes">00:40:46</length>
-  </programme>
-  <programme start="20261217220716 +0000" channel="tvi" stop="20261217224824 +0000">
-    <title lang="ca">Polònia</title>
-    <sub-title lang="ca">Pasqual Maragall i Queco Novell s'acomiaden, a 'Polònia'</sub-title>
-    <desc lang="ca">Pasqual Maragall s'acomiada de 'Polònia' i del seu alter ego durant més de vint anys, Queco Novell. Personatge i actor posen punt final a la seva etapa al programa amb un sentit homenatge mutu. El comiat d'en Queco compta amb la participació de Toni Soler i Manel Lucas, i l'aparició de Bruno Oro i Mireia Portas.Al cel, Francesc Macià (Queco Novell) i Lluís Companys (David Marcé) esperen l'arribada de Maragall amb una festa sorpresa inspirada en els Jocs del 92.A la Terra, concretament a Catalunya, Carles Puigdemont (Queco Novell) encara no s'ha posat al dia de tot el que ha canviat al país durant el seu exili. Miriam Nogueras (Alba Florejachs) i Jordi Turull (Xavi Espinosa) intenten que el president els parli dels plans de futur a ritme de 'La tofa ha tornat', inspirada en 'The boys are back in town', de Thin Lizzy.A Madrid, Alberto Núñez Feijóo (David Marcé) pretén dessanchitzar La Moncloa de qualsevol resta del govern de Pedro Sánchez (Pep Plaza), mentre Santiago Abascal (Noé Blancafort), Jorge Buxadé (Xavi Espinosa) i José María Figaredo (Ivan Labanda) es disposen a canviar el nom de la llei de memòria històrica.I també, Jorge Fernández Díaz (Cesc Casanovas) torna al programa amb l'àngel Marcelo per intentar demostrar que no és culpable i no entrarà a la presó.</desc>
-    <length units="minutes">00:41:08</length>
-  </programme>
-  <programme start="20261217224824 +0000" channel="tvi" stop="20261217230659 +0000">
-    <title lang="ca">Crackòvia</title>
-    <sub-title lang="ca">Florentino es lesiona i Cubarsí és 'l'estrella d'Estanyol'</sub-title>
-    <desc lang="ca">El Barça masculí ha recuperat el seu bon estat de forma. Tothom està molt animat… tret de Pau Cubarsí (Jaume Ibars), que viu una contradicció. És un crac del futbol mundial, és el Golden Boy… però, malgrat tot, continua sent un noi de poble normal i corrent. L'estrella d'Estanyol canta les seves penes al ritme d''Englishman in New York', de Sting.Mentrestant, el Reial Madrid ha patit una baixa important: Florentino Pérez (Jordi Rios) s'ha trencat el tendó d'Aquil·les. Mentre el president passa l'estona a l'hospital espiant els veïns per la finestra, descobreix un fet escandalós: un àrbitre amb una samarreta del Barça! José Mourinho (Xavi Espinosa) i ell surten a investigar-ho.En aquest programa també veiem Manolo González (Cesc Casanovas) presentant el ninot d'acció que ho petarà aquest Nadal, el He-Manolo; analitzem l'actualitat blaugrana amb un Gerard Martín (Magí Coma) que no pot parar de somriure; obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà (Ona Vinyamata); presenciem com Aitana Bonmatí (Laura Llobet) dona lliçons d'autoritat a Pere Romeu i veiem l'intent de Josep Pedrerol (Carlos Latre) i Tomás Roncero de ser paritaris i 'aliades' parlant de futbol femení a 'Periodismo'.Per acabar, al cel, Johan Cruyff decideix que, ara que té tota l'eternitat davant, és el moment ideal per començar a aprendre català. La mala notícia és que el seu professor és… Josep Lluís Núñez.</desc>
-    <length units="minutes">00:18:35</length>
-  </programme>
-  <programme start="20261217220500 +0000" channel="324" stop="20261218000000 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2219</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">01:55:00</length>
-  </programme>
-  <programme start="20261218000000 +0000" channel="324" stop="20261218003000 +0000">
+  <programme start="20261218023000 +0000" channel="tv3" stop="20261218040000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11989</sub-title>
+    <sub-title lang="ca">11990</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261217220658 +0000" channel="esport3" stop="20261217230000 +0000">
+  <programme start="20261218040000 +0000" channel="tv3" stop="20261218050012 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
+    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
+    <length units="minutes">01:00:12</length>
+  </programme>
+  <programme start="20261218035642 +0000" channel="tv3" stop="20261218044058 +0000">
+    <title lang="ca">Els habitants de la fi del món</title>
+    <sub-title lang="ca">Sri Lanka</sub-title>
+    <desc lang="ca">En Ben Fogle es dirigeix a la joia de l'oceà Índic, Sri Lanka, per conviure amb en Naveen i l'Anke, que han instal·lat la seva llar a les terres altes del país. Allà, descobrirà per què van canviar una de les ciutats del món per una existència autosuficient a quilòmetres de la civilització. Aprendrà els problemes que van tenir per establir-se a la seva nova vida, i veurà si volen trencar del tot els seus vincles amb el món exterior per apropar-se més a la natura.Els amfitrions d'en Ben s'han establert a les silencioses ruïnes d'una plantació de te. Les cabines de vidre, que són del tot autosuficients, ofereixen als viatgers que 's'allunyen del circuit turístic' un lloc únic per dormir. En Ben hi arregla una canonada trencada, construeix parets amb fems de vaca, baixa a la ciutat a carregar provisions i s'uneix a una petita empresa que sustenta la comunitat local. També descobreix que, tot i els anys complicats, els seus amfitrions ara aprofiten aquest nou equilibri entre la vida laboral i la vida personal que els aporta calma i satisfacció.</desc>
+    <length units="minutes">00:44:16</length>
+  </programme>
+  <programme start="20261218044058 +0000" channel="tv3" stop="20261218052834 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El diccionari</sub-title>
+    <desc lang="ca">Imagineu-vos una conversa entre Antoni Maria Alcover i Pompeu Fabra mirant-nos des del més enllà. Deuen estar enfadats o contents de com mantenim el seu llegat amb la llengua? Bé, millor no saber-ho. Dediquem aquest capítol de 'La Renaixença' al diccionari, que van començar els sumeris fa més de 4.000 anys. La cantant aranesa Alidé Sans passa pel nostre escó, posa a prova en Peyu i puja al nostre escenari per cantar-nos 'A la ruaa de Rore'. A 'Històries per passejar el gos', anem amb la Pili fins al 1816: l'any sense estiu.</desc>
+    <length units="minutes">00:47:36</length>
+  </programme>
+  <programme start="20261218023000 +0000" channel="tvi" stop="20261218040000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11990</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
+  </programme>
+  <programme start="20261218040000 +0000" channel="tvi" stop="20261218050012 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
+    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
+    <length units="minutes">01:00:12</length>
+  </programme>
+  <programme start="20261218010000 +0000" channel="324" stop="20261218060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11990</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261218060000 +0000" channel="324" stop="20261218080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11991</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261218035742 +0000" channel="esport3" stop="20261218040910 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5600</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:11:28</length>
+  </programme>
+  <programme start="20261218040910 +0000" channel="esport3" stop="20261218050103 +0000">
     <title lang="ca">Billar a 3 bandes</title>
     <sub-title lang="ca">Dani Sánchez - Min-jun Han / PBA Tour</sub-title>
     <desc lang="ca">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
-    <length units="minutes">00:53:02</length>
+    <length units="minutes">00:51:53</length>
   </programme>
-  <programme start="20261217230000 +0000" channel="esport3" stop="20261218003054 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
-    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
-    <length units="minutes">01:30:54</length>
+  <programme start="20261218035259 +0000" channel="sx3" stop="20261218041421 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Qilin</sub-title>
+    <desc lang="ca">La Marinette té una mare increïble. La Sabine té el do de crear harmonia al seu voltant d'una manera senzilla i serena. Cada dia fa servir aquest do per ajudar a créixer la seva filla despistada i pocatraça. I precisament per culpa d'una badada de la Marinette, acusen la Sabine d'haver comès un delicte. Ella prou que defensa la seva innocència, però no se la creu ningú. Un profund sentiment d'injustícia s'apodera d'ella i l'Esfinx Fosc l'akumatitza. Aquesta vegada serà Ladybug qui haurà d'ajudar la seva mare.</desc>
+    <length units="minutes">00:21:22</length>
   </programme>
-  <programme start="20261217222249 +0000" channel="sx3" stop="20261217224010 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">La veritat de fa disset anys. Gambit de dama.</sub-title>
-    <desc lang="ca">En Conan aconsegueix interpretar el missatge que l'Amanda Hughes va deixar a la seva habitació abans de morir i, amb el superintendent Kuroda, arriben a una conclusió sobre la veritable identitat de la senyoreta Wakasa. Llavors, en Conan s'adona que els Homes de Negre la tenen localitzada i que ella creu que ha arribat el moment de contraatacar. Arribarà a temps d'evitar la tragèdia?</desc>
-    <length units="minutes">00:17:21</length>
-  </programme>
-  <programme start="20261217224010 +0000" channel="sx3" stop="20261217230200 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">El llibre de comptabilitat d’anguiles d’en Genta</sub-title>
-    <desc lang="ca">En Genta ha anat al restaurant d'anguila Ginpachi per ajudar el xef a repartir les comandes. Però, mentre és fora, algú apunyala el xef i se l'emporten a l'hospital. En Genta, acompanyat de la Lliga de Detectius Júnior, faran mans i mànigues per trobar el culpable.</desc>
-    <length units="minutes">00:21:50</length>
+  <programme start="20261218041421 +0000" channel="sx3" stop="20261218042616 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Millors enemics</sub-title>
+    <desc lang="ca">En Pinxo i la Guineta agafen sense permís un joc de bitlles que ha fet en Timbal i se'n van a jugar, però aviat el joc cau en mans dels seus eterns enemics, en Gatmoix i en Gatmoll. Tot i la rivalitat entre la Guineta i en Pinxo per ser sempre el més astut i el més fort, hauran d'unir forces per recuperar el joc de bitlles.</desc>
+    <length units="minutes">00:11:55</length>
   </programme>
 </tv>
