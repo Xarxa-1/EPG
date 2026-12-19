@@ -3,88 +3,87 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <programme start="20261219033000 +0000" channel="tv3" stop="20261219050000 +0000">
+  <programme start="20261219115151 +0000" channel="tv3" stop="20261219130928 +0000">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor restaurant d'especialitat de Lleida</sub-title>
+    <desc lang="ca">Aquesta setmana, 'Joc de cartes' fa parada a Lleida per descobrir quin restaurant defensa millor la seva especialitat. Quatre establiments amb propostes molt diferents competiran per convèncer els seus rivals i el nostre presentador i xef  Marc Ribas, que també puntuarà els participants i que, amb el mig punt del Plat Estrella, podria capgirar el resultat final. El primer destí és l'Amoca, on el gerent, Joan Gómez, lidera un restaurant amb història, obert des del 1961, que combina sabors autèntics amb un estil modern i una carta que evoluciona sense perdre les arrels. La segona parada és el Limo Restaurant, on Margot Rayme, propietària, vol consolidar el local com un referent de la cuina peruana a Lleida, amb una proposta que uneix producte fresc, tradició i tècnica. La tercera visita ens porta a l'Eat the World, on Alfonso Medina, copropietari, ofereix un viatge gastronòmic amb sabors d'arreu del món reunits en un sol lloc. Plats elaborats amb dedicació i servits en un espai que desprèn caràcter i personalitat. Finalment, el recorregut acaba al Tremola, on Iván Ruiz, copropietari, aposta per hamburgueses i milaneses casolanes, amb la voluntat de fer créixer el concepte i portar-lo més enllà de Lleida. Quatre restaurants, quatre estils i un únic repte: demostrar que la seva especialitat és insuperable. En joc hi ha el reconeixement, l'honor davant la competència i els 5.000 euros del premi. Qui aconseguirà convèncer rivals i jurat per alçar el títol de millor restaurant d'especialitat de Lleida? La resposta, en aquest nou episodi de 'Joc de cartes'.</desc>
+    <length units="minutes">01:17:37</length>
+  </programme>
+  <programme start="20261219130928 +0000" channel="tv3" stop="20261219134840 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">El Barça goleja a la Lliga i a la Copa</sub-title>
+    <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <length units="minutes">00:39:12</length>
+  </programme>
+  <programme start="20261219115823 +0000" channel="tv3" stop="20261219122536 +0000">
+    <title lang="ca">Artistes</title>
+    <sub-title lang="ca">Gisela</sub-title>
+    <desc lang="ca">La Gisela és una magnífica cantant que compartirà a Artistes el seu punt de vista de l'art i la música. Farà un duet musical que ens farà volar, però també amb els nostres artistes aprendrem coses del pintor valencià Joaquim Sorolla, intentarem pintar com ell i tindrem de convidada una descendent seva. Però, sobretot, veurem com ens ho podem passar bé compartint activitats artístiques amb la Gisela, des del cant fins a la pintura i la fotografia.</desc>
+    <length units="minutes">00:27:13</length>
+  </programme>
+  <programme start="20261219122536 +0000" channel="tv3" stop="20261219125844 +0000">
+    <title lang="ca">Animals arquitectes</title>
+    <sub-title lang="ca">Bjarke ingels</sub-title>
+    <desc lang="ca">Bjarke Ingels és un dels arquitectes més reconeguts mundialment. L'últim arquitecte estrella, el Messi de l'arquitectura. És capaç de materialitzar les idees més extraordinàries i els seus edificis són d'una gran espectacularitat, arriscats i simbòlics. Actualment, té oficines a tres continents i una d'elles l'acaba d'obrir a Barcelona, la ciutat que li va canviar la vida i que el va fer ser arquitecte. Amb ell, des de Copenhaguen, descobrim el fort lligam que té amb Catalunya.</desc>
+    <length units="minutes">00:33:08</length>
+  </programme>
+  <programme start="20261219115151 +0000" channel="tvi" stop="20261219125658 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11999</sub-title>
+    <sub-title lang="ca">12002</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">01:05:07</length>
   </programme>
-  <programme start="20261219050000 +0000" channel="tv3" stop="20261219060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Victor de Diego</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261219125658 +0000" channel="tvi" stop="20261219132423 +0000">
+    <title lang="ca">Viure als Pirineus</title>
+    <sub-title lang="ca">Una empresària dels Pirineus (Primavera - Estiu)</sub-title>
+    <desc lang="ca">Vanesa Freixa viu amb una obsessió, promoure persones que, fent de pagesos, siguin feliços fent aquesta feina. Ella aposta per l'agroecologia, un concepte cada vegada més estès, però que en el fons es tracta de tornar a la pagesia de tota la vida.La Vanesa està convençuda que aquest és el camí que la comarca del Pallars necessita per no morir com a lloc de vida. L'aventura personal de la Vanesa passa per l'Escola de Pastors i per fer realitat projectes enfocats al sector ramader.Però no n'hi ha prou de formar futurs ramaders i pagesos, també cal trobar-los terres per treballar, i la Vanesa malda per crear un Banc de Terres prenent com a model el que ja es fa a la cara Nord dels Pirineus, on també envia els alumnes en pràctiques. De fet, busquen una alternativa crítica als mètodes de producció actuals i el sistema econòmic que els engendra.</desc>
+    <length units="minutes">00:27:25</length>
   </programme>
-  <programme start="20261219031409 +0000" channel="tv3" stop="20261219035719 +0000">
-    <title lang="ca">Ben Fogle: Retorn a la fi del món</title>
-    <sub-title lang="ca">Tailàndia</sub-title>
-    <desc lang="ca">En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.</desc>
-    <length units="minutes">00:43:10</length>
-  </programme>
-  <programme start="20261219035719 +0000" channel="tv3" stop="20261219044359 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El globus aerostàtic</sub-title>
-    <desc lang="ca">Vic i Igualada podrien ser dues capitals del globus aerostàtic a Catalunya. Estem segurs que els viatges en globus és de les coses que has de fer un cop a la vida, però si això comporta llevar-se de matinada per no sé què dels vents, potser més d'un és baixa. Avui dediquem el capítol al globus aerostàtic. Ens visita en Toni Arbonés, un escalador català que ha obert més de 1.000 vies d'escalada arreu del món. Sortim a passejar en Patxi, un teckel de Barcelona, per la rebel·lió de Sobibor, el 1943.</desc>
-    <length units="minutes">00:46:40</length>
-  </programme>
-  <programme start="20261219033000 +0000" channel="tvi" stop="20261219050000 +0000">
+  <programme start="20261219120000 +0000" channel="324" stop="20261219143000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11999</sub-title>
+    <sub-title lang="ca">12002</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20261219050000 +0000" channel="tvi" stop="20261219060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Victor de Diego</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261219143000 +0000" channel="324" stop="20261219163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7424</sub-title>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261219010000 +0000" channel="324" stop="20261219060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11999</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+  <programme start="20261219120545 +0000" channel="esport3" stop="20261219122315 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Hansi Flick / Prèvia Barça-R. Societat / J17</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="minutes">00:17:30</length>
   </programme>
-  <programme start="20261219060000 +0000" channel="324" stop="20261219070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11999</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261219122315 +0000" channel="esport3" stop="20261219135839 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Europa-Madrid, regal de reis; Barça-Reial Societat, partit trampa; Fàbregas, Delmàs i Cazorla</sub-title>
+    <desc lang="ca">Míriam Riau condueix la tertúlia amb Carles Fité, Edgar Fornós, Laia Tudel i Juli Garcia. Analitzem l'enfrontament de Copa entre l'Europa i el Madrid amb el capità escapulat, Àlex Cano i el nostre analista i excapità de l'equip, Àlex Delmàs. També fem la prèvia del Barça-Reial Societat i acabem amb el 'Que n'aprenguin' de Xavi Cazorla.</desc>
+    <length units="minutes">01:35:24</length>
   </programme>
-  <programme start="20261219024215 +0000" channel="esport3" stop="20261219043830 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</sub-title>
-    <desc lang="ca">Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
-    <length units="minutes">01:56:15</length>
+  <programme start="20261219105728 +0000" channel="sx3" stop="20261219122538 +0000">
+    <title lang="ca">Arthur Christmas: Operació Regal</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">ARTHUR CHRISTMAS: OPERACIÓ REGAL 'Arthur Christmas'Direcció: Sarah Smith, Barry CookGuió: Peter Baynham, Sarah SmithProducció: Aardman, Sony Pictures, Sony Pictures AnimationAny: 2011Durada: 100País: Regne UnitMúsica: Harry Gregson-WilliamsFotografia: Jericca ClelandIntèrprets: AnimacióSanta Claus creu que és hora de jubilar-se i confia que el seu fill el substituirà. Però just aquest Nadal sorgeix un problema: un dels sis-cents infants a qui havien de visitar s'ha quedat sense regal.</desc>
+    <length units="minutes">01:28:10</length>
   </programme>
-  <programme start="20261219043830 +0000" channel="esport3" stop="20261219045500 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5601</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:16:30</length>
-  </programme>
-  <programme start="20261219033400 +0000" channel="sx3" stop="20261219035526 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Risc (L'últim atac de l'Esfinx Fosc - 1a part)</sub-title>
-    <desc lang="ca">Conscient que Ladybug sempre guanya gràcies a la seva prudència, l'Esfinx Fosc concep un pla diabòlic que inclou un supermalvat que té el poder d'empènyer totes les seves víctimes a córrer riscos. Quan la Marinette s'assabenta que l'Adrien ha de marxar de París durant unes quantes setmanes amb la Lila, la nova musa de la marca Agreste, està disposada a fer el que calgui per impedir-ho. Fins on serà capaç d'arribar? S'arriscarà a trair la seva identitat secreta per amor? I l'Adrien, s'arriscarà per fi a plantar cara al seu pare?</desc>
-    <length units="minutes">00:21:26</length>
-  </programme>
-  <programme start="20261219035526 +0000" channel="sx3" stop="20261219041704 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Rèplica (L'últim atac de l'Esfinx Fosc - 2a part)</sub-title>
-    <desc lang="ca">Sense sospitar que es troben sota la influència d'un akumatitzat molt perillós, Ladybug i el Gat Noir estan disposats a arriscar-se tant com calgui per tornar de seguida que puguin a la seva vida normal, on s'està a punt de capgirar el seu destí. Els nostres superherois subestimen un sentimonstre invulnerable, que a més es pensen que és l'únic enemic que tenen, i ells es van tornant cada vegada més vulnerables. I des de l'ombra, l'Esfinx Fosc espera que el seu últim pla surti bé i pugui aconseguir la seva primera victòria.</desc>
-    <length units="minutes">00:21:38</length>
+  <programme start="20261219122538 +0000" channel="sx3" stop="20261219123233 +0000">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Batgrizzy</sub-title>
+    <desc lang="ca">Els lèmmings proven de caçar un ratpenat per jugar a 'rodeo' i molesten en Grizzy, que està jugant al seu joc preferit amb el telèfon mòbil del guardabosc. Fins que el mòbil rep un cop, salta una alarma i comença a emetre el so d'un sonar de submarí i, quan el ratpenat el sent, es torna dòcil completament. En Grizzy els llança barranc avall, però a mig camí troben una cova plena de ratpenats.</desc>
+    <length units="minutes">00:06:55</length>
   </programme>
 </tv>
