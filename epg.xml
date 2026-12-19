@@ -3,88 +3,88 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261218220518 +0000" channel="tv3" stop="20261219000143 +0000">
-    <title lang="ca">La gran pel·lícula</title>
-    <sub-title lang="ca">Wolfgang (Extraordinari)</sub-title>
-    <desc lang="ca">Productora: Nostromo PicturesDirector: Javier Ruiz CalderaGuionistes: Laia Aguilar, Carmen Marfá, yago Alonso i Valentina VisoDirector de fotografia: Sergi Vilanova ClaudínCompositor música: Clara PeyaIntèrprets: Miki Esparbé (Carles), Jordi Catalán (Wolfgang), Àngels Gonyalons (Matilde), Anna Castillo (Mia), Berto Romero (Paco) i Nausicaa Bonnín (Ingrid)Wolfgang, un nen de 10 anys amb un coeficient intel·lectual de 152 i trastorn de l'espectre autista, es veu obligat a viure amb el seu pare, en Carles, a qui no ha vist mai, després de la mort sobtada de la seva mare. En Carles afronta el repte amb ganes i voluntat, però en Wolfgang no suporta el seu desordre ni la seva desorganització i el considera un 'sota cent' per la seva falta d'intel·lecte. Així que, d'amagat, en Wolfgang planeja aconseguir el seu somni: entrar a l'acadèmia de música Grimald de París, on va estudiar la seva mare, i convertir-se en el millor pianista del món. Quan en Carles el descobreix, ha de decidir entre la seva gran oportunitat com a actor o convertir-se en el pare que necessita un nen com en Wolfgang.</desc>
-    <length units="minutes">01:56:25</length>
-  </programme>
-  <programme start="20261219000143 +0000" channel="tv3" stop="20261219020637 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Licorice pizza</sub-title>
-    <desc lang="ca">LICORICE PIZZA Licorice PizzaDirecció: Paul Thomas AndersonGuió: Paul Thomas AndersonProducció: Ghoulardi Film Company, Bron Studios, Focus Features, Metro-Goldwyn-Mayer (MGM)Any: 2021Durada: 133País: Estats UnitsMúsica: Jonny GreenwoodFotografia: Paul Thomas Anderson, Michael BaumanIntèrprets: Alana Haim, Cooper Hoffman, Sean Penn, Bradley Cooper, Tom Waits, Ben Safdie, Joseph Cross, Skyler Gisondo, Mary Elizabeth Ellis, Ryan Heffington, Nate Mann, John Michael Higgins, Harriet Sansom Harris, Christine Ebersole, Emily Althaus, Danielle Haim, Este Haim, Maya Rudolph, Destry Allyn Spielberg, George DiCaprio, Iyana Halley, Ray Ray Chase, Emma Dumont, Jon BeaversLa Vall de San Fernando, 1973. L'Alana Kane, una noia de 25 anys atrapada en una feina que no li agrada, queda desconcertada quan en Gary Valentine, un actor adolescent ple d'energia i d'una maduresa sorprenent, es fixa en ella durant una sessió de fotos de l'institut i la convida a sopar. El que comença com una amistat improbable es converteix en una complicitat especial que els porta a embarcar-se en tota mena d'aventures i negocis temeraris mentre intenten trobar el seu lloc en un món canviant i caòtic. La pel·lícula explora la muntanya russa de les emocions que provoca un primer amor.</desc>
-    <length units="minutes">02:04:54</length>
-  </programme>
-  <programme start="20261218220825 +0000" channel="tv3" stop="20261218225910 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 16</sub-title>
-    <desc lang="ca">Tota persona mitjanament presumida, en arribar a certa edat, té al seu armariet un perfilador d'ulls, un penjador de la roba, i una dentadura postissa, que són tres dels quatre objectes del dia. El quart és el diapasó, que només tindrà en cas de ser una persona presumida, i a sobre, resulti ser músic. Com en Lluki Valverde, el convidat que músic ens visita. Els altres tres, l'Ignasi Taltavull, l'Ismael Porta, i Jordi San Andrés, no sabem si en tenen cap. Ja els hi preguntarem. O no.</desc>
-    <length units="minutes">00:50:45</length>
-  </programme>
-  <programme start="20261218225910 +0000" channel="tv3" stop="20261218232456 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Santorini. Un cataclisme llegendari</sub-title>
-    <desc lang="ca">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1</desc>
-    <length units="minutes">00:25:46</length>
-  </programme>
-  <programme start="20261218220048 +0000" channel="tvi" stop="20261218223211 +0000">
-    <title lang="ca">Després de tu</title>
-    <sub-title lang="ca">El ganivet</sub-title>
-    <desc lang="ca">CAP 1. EL GANIVETA la tardor, Pau ingresa a un psiquiàtric. Què ha passat al llarg de l'estiu, després de la confessió a Valentí, que l'ha portat fins esta situació límit?</desc>
-    <length units="minutes">00:31:23</length>
-  </programme>
-  <programme start="20261218223211 +0000" channel="tvi" stop="20261218235425 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">El cim</sub-title>
-    <desc lang="ca">LA CIMACoproducció d'Arcadia Motion Pictures, Aixerrota Films, LAZONA Producciones, Dorothy Films AIE en coproducció amb Noodles Production (França) i la participació d'EITB, Televisió de Catalunya y Movistar Plus+ i el suport del Govern Basc.Director: Ibon CormenzanaGuionista: Nerea CastroDirector fotografia: Albert PascualIntèrprets: Javier Rey, Patricia López Arnaiz, Kishan Adhikari, Blanca Apilanez, Kandido UrangaSINOPSI:El Mateo s'enfronta per primera vegada a la muntanya més perillosa del planeta, l'Annapurna, amb el repte d'arribar fins al cim i així complir una antiga promesa. En el seu ascens té un accident que el deixa inconscient i greument ferit. Hores més tard, és rescatat per l'Ione, una alpinista experimentada que està passant l'hivern en un refugi, sola i allunyada del món. Malgrat no entendre les raons que han portat al Mateo fins allà, l'Ione intentarà ajudar-lo a aconseguir la seva meta.LA CIMA narra el viatge emocional de l'Ione i el Mateo, una aventura que els ajudarà a reconnectar-se amb la vida i amb la naturalesa per a encarar el seu camí.</desc>
-    <length units="minutes">01:22:14</length>
-  </programme>
-  <programme start="20261218220500 +0000" channel="324" stop="20261218233000 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2220</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">01:25:00</length>
-  </programme>
-  <programme start="20261218233000 +0000" channel="324" stop="20261219003000 +0000">
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261219033000 +0000" channel="tv3" stop="20261219050000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">11998</sub-title>
+    <sub-title lang="ca">11999</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
+  </programme>
+  <programme start="20261219050000 +0000" channel="tv3" stop="20261219060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Victor de Diego</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261219031409 +0000" channel="tv3" stop="20261219035719 +0000">
+    <title lang="ca">Ben Fogle: Retorn a la fi del món</title>
+    <sub-title lang="ca">Tailàndia</sub-title>
+    <desc lang="ca">En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.</desc>
+    <length units="minutes">00:43:10</length>
+  </programme>
+  <programme start="20261219035719 +0000" channel="tv3" stop="20261219044359 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El globus aerostàtic</sub-title>
+    <desc lang="ca">Vic i Igualada podrien ser dues capitals del globus aerostàtic a Catalunya. Estem segurs que els viatges en globus és de les coses que has de fer un cop a la vida, però si això comporta llevar-se de matinada per no sé què dels vents, potser més d'un és baixa. Avui dediquem el capítol al globus aerostàtic. Ens visita en Toni Arbonés, un escalador català que ha obert més de 1.000 vies d'escalada arreu del món. Sortim a passejar en Patxi, un teckel de Barcelona, per la rebel·lió de Sobibor, el 1943.</desc>
+    <length units="minutes">00:46:40</length>
+  </programme>
+  <programme start="20261219033000 +0000" channel="tvi" stop="20261219050000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11999</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
+  </programme>
+  <programme start="20261219050000 +0000" channel="tvi" stop="20261219060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Victor de Diego</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261219010000 +0000" channel="324" stop="20261219060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11999</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261219060000 +0000" channel="324" stop="20261219070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">11999</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261218202500 +0000" channel="esport3" stop="20261218222440 +0000">
+  <programme start="20261219024215 +0000" channel="esport3" stop="20261219043830 +0000">
     <title lang="ca">Futbol</title>
     <sub-title lang="ca">FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</sub-title>
     <desc lang="ca">Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
-    <length units="minutes">01:59:40</length>
+    <length units="minutes">01:56:15</length>
   </programme>
-  <programme start="20261218222440 +0000" channel="esport3" stop="20261218230000 +0000">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">Sortejos de Copa i Champions, i tertúlia</sub-title>
-    <desc lang="ca">El sorteig dels vuitens de final de la Copa del Rei amb l'Europa i el Barça al bombo. El sorteig de la Champions femenina. Es dissenyarà el camí cap a la final de Varsòvia. A la tertúlia ens acompanyen Gemma Mallorca, David Sánchez i Nacho Peña.</desc>
-    <length units="minutes">00:35:20</length>
+  <programme start="20261219043830 +0000" channel="esport3" stop="20261219045500 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5601</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:16:30</length>
   </programme>
-  <programme start="20261218222151 +0000" channel="sx3" stop="20261218224006 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">El misteri de l’aula caníbal (segona part)</sub-title>
-    <desc lang="ca">Avui els pares dels alumnes de l'escola de primària Teitan van a visitar l'aula dels seus fills. Però just abans que comenci la visita es cala foc a la jardinera del pati. Tres alumnes tenen un motiu per haver provocat aquest foc. Quin truc deu haver fet servir el culpable per encendre el foc a distància?</desc>
-    <length units="minutes">00:18:15</length>
+  <programme start="20261219033400 +0000" channel="sx3" stop="20261219035526 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Risc (L'últim atac de l'Esfinx Fosc - 1a part)</sub-title>
+    <desc lang="ca">Conscient que Ladybug sempre guanya gràcies a la seva prudència, l'Esfinx Fosc concep un pla diabòlic que inclou un supermalvat que té el poder d'empènyer totes les seves víctimes a córrer riscos. Quan la Marinette s'assabenta que l'Adrien ha de marxar de París durant unes quantes setmanes amb la Lila, la nova musa de la marca Agreste, està disposada a fer el que calgui per impedir-ho. Fins on serà capaç d'arribar? S'arriscarà a trair la seva identitat secreta per amor? I l'Adrien, s'arriscarà per fi a plantar cara al seu pare?</desc>
+    <length units="minutes">00:21:26</length>
   </programme>
-  <programme start="20261218224006 +0000" channel="sx3" stop="20261218230244 +0000">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">La raó per la qual em vaig fer majordom (primera part)</sub-title>
-    <desc lang="ca">La Kazuha i en Heiji han agafat un tren bala per anar a Tòquio. La Momiji s'ho ha fet anar bé per seure al costat d'en Heiji. Durant el viatge, un dels viatgers amenaça en Iori, el majordom de la Momiji, de matar la seva mestressa si no fa el que li diu.</desc>
-    <length units="minutes">00:22:38</length>
+  <programme start="20261219035526 +0000" channel="sx3" stop="20261219041704 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Rèplica (L'últim atac de l'Esfinx Fosc - 2a part)</sub-title>
+    <desc lang="ca">Sense sospitar que es troben sota la influència d'un akumatitzat molt perillós, Ladybug i el Gat Noir estan disposats a arriscar-se tant com calgui per tornar de seguida que puguin a la seva vida normal, on s'està a punt de capgirar el seu destí. Els nostres superherois subestimen un sentimonstre invulnerable, que a més es pensen que és l'únic enemic que tenen, i ells es van tornant cada vegada més vulnerables. I des de l'ombra, l'Esfinx Fosc espera que el seu últim pla surti bé i pugui aconseguir la seva primera victòria.</desc>
+    <length units="minutes">00:21:38</length>
   </programme>
 </tv>
