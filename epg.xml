@@ -3,6 +3,9 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
@@ -12,79 +15,80 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <programme start="20261220023001 +0000" channel="tv3" stop="20261220040001 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12007</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+  <programme start="20261220114454 +0000" channel="tv3" stop="20261220141052 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Kids&amp;Us Manresa-FIATC Girona / Lliga / J13</sub-title>
+    <desc lang="ca">Els dos equips afronten el derbi amb una trajectòria capicua. Els del Bages (5 victòries i 7 derrotes) reben el conjunt gironí (7 victòries i 5 derrotes).</desc>
+    <length units="minutes">02:25:58</length>
   </programme>
-  <programme start="20261220040001 +0000" channel="tv3" stop="20261220050001 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Amadeu Casas</sub-title>
-    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261220032446 +0000" channel="tv3" stop="20261220041050 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 15</sub-title>
-    <desc lang="ca">Aquí us deixem un resum dels últims quatre capítols. Hem parlat de la medalla, del ratolí d'ordinador, del diccionari i del globus aerostàtic. I ens han visitat l'Anna Barrachina, actriu; la Violant Bonet, restauradora i conservadora d'art; l'Alidé Sans, cantautora aranesa; i en Toni Arbonés, escalador. Si us agrada el resum, aprofiteu per mirar els capítols sencers, que sempre hi ha més moments que mereixen ser vistos.</desc>
-    <length units="minutes">00:46:04</length>
-  </programme>
-  <programme start="20261220041050 +0000" channel="tv3" stop="20261220045723 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El paper de vàter</sub-title>
-    <desc lang="ca">Dediquem el segon capítol de 'La renaixença' al paper de vàter, un dels pocs objectes que segurament ens posen a tots al mateix nivell. Ens visita una 'sàvia per conèixer', la Marina Casanelles. És ensinistradora de gossos especialitzats en el rescat de persones, la detecció d'explosius, drogues... i ha decidit venir-nos a visitar amb en Ratatouille, un chihuahua que detecta marihuana. Acabem el programa amb una nova història per passejar el gos: avui sortim amb en Rumbo per la Barcelona del 1909, durant la Setmana Tràgica.</desc>
-    <length units="minutes">00:46:33</length>
-  </programme>
-  <programme start="20261220023001 +0000" channel="tvi" stop="20261220040001 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12007</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20261220040001 +0000" channel="tvi" stop="20261220050001 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Amadeu Casas</sub-title>
-    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261220010000 +0000" channel="324" stop="20261220060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12007</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261220060000 +0000" channel="324" stop="20261220070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12007</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261220024610 +0000" channel="esport3" stop="20261220040230 +0000">
-    <title lang="ca">Handbol</title>
-    <sub-title lang="ca">Barça-Ademar / Lliga Asobal / J14</sub-title>
-    <desc lang="ca">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
-    <length units="minutes">01:16:20</length>
-  </programme>
-  <programme start="20261220040230 +0000" channel="esport3" stop="20261220042138 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5602</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+  <programme start="20261220141052 +0000" channel="tv3" stop="20261220143000 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">El millor de la setmana</sub-title>
+    <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
     <length units="minutes">00:19:08</length>
   </programme>
-  <programme start="20261220033601 +0000" channel="sx3" stop="20261220034601 +0000">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">El gran esplaix del Zip</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, els amics van a un parc aquàtic! Després de banyar-se a la piscina gran, decideixen baixar pels tobogans, però el Zip es posa nerviós. El Plom decideix acompanyar-lo pel parc fins que arriben al tobogan més gran. S'atreviran a baixar-hi?</desc>
-    <length units="minutes">00:10:00</length>
+  <programme start="20261220115538 +0000" channel="tv3" stop="20261220122142 +0000">
+    <title lang="ca">Artistes</title>
+    <sub-title lang="ca">Laura Rosel</sub-title>
+    <desc lang="ca">En aquest capítol d'Artistes hem fet trobada amb la periodista Laura Rosel a Catalunya Ràdio.Descobrirem quines són les seves habilitats artístiques mentre pintem una rèplica del quadre 'La llibertat guiant el poble' d'Eugène Delacroix. L'obra serà el punt de partida per què la Laura faci una crida feminista. I també veurem com l'art és capaç de provocar canvis en un mateix i al món. Els nostres artistes també li faran retrats fotogràfics, caricatura, li dediquen una cançó i li fan un dibuix molt original del laberíntic edifici dels estudis de Catalunya Ràdio.</desc>
+    <length units="minutes">00:26:04</length>
   </programme>
-  <programme start="20261220034601 +0000" channel="sx3" stop="20261220035631 +0000">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">La ruta sobre pop-rodes</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, la colla d'amics fan una ruta amb bicicleta i patins. Però la Phoebe cau amb la seva bicicleta nova i després li fa por tornar-hi a pujar. Aconseguirà fer tota la ruta amb els seus amics?</desc>
-    <length units="minutes">00:10:30</length>
+  <programme start="20261220122142 +0000" channel="tv3" stop="20261220124957 +0000">
+    <title lang="ca">Animals arquitectes</title>
+    <sub-title lang="ca">Josep Bunyesc</sub-title>
+    <desc lang="ca">El lleidatà Josep Bunyesc és un arquitecte de natura i muntanya, el Kilian Jornet de l'arquitectura. Construeix els edificis més alts de Catalunya, a més de 2.000 m, i és l'ideòleg de les cases positives, construccions sostenibles que generen més energia que la que consumeixen. La seva arquitectura incorpora materials locals com la fusta, la palla o la pedra, i es caracteritza per un gran respecte per l'entorn.</desc>
+    <length units="minutes">00:28:15</length>
+  </programme>
+  <programme start="20261220114455 +0000" channel="tv3" stop="20261220135950 +0000">
+    <title lang="ca">Bàsquet Lliga Endesa ACB Masculina</title>
+    <sub-title lang="ca">- Kids&amp;Us Manresa-FIATC Girona / Lliga / J13</sub-title>
+    <desc lang="ca">Els dos equips afronten el derbi amb una trajectòria capicua. Els del Bages (5 victòries i 7 derrotes) reben el conjunt gironí (7 victòries i 5 derrotes).</desc>
+    <length units="minutes">02:14:55</length>
+  </programme>
+  <programme start="20261220120000 +0000" channel="tvi" stop="20261220143000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12010</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:30:00</length>
+  </programme>
+  <programme start="20261220143000 +0000" channel="tvi" stop="20261220153643 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7425</sub-title>
+    <length units="minutes">01:06:43</length>
+  </programme>
+  <programme start="20261220120000 +0000" channel="324" stop="20261220143000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12010</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:30:00</length>
+  </programme>
+  <programme start="20261220143000 +0000" channel="324" stop="20261220163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7425</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261220105320 +0000" channel="esport3" stop="20261220122500 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Post Barça-R. Societat / J17</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">01:31:40</length>
+  </programme>
+  <programme start="20261220122500 +0000" channel="esport3" stop="20261220141755 +0000">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Barça-Saragossa / Primera Divisió / J13</sub-title>
+    <desc lang="ca">La visita del cuer al Palau és una bona oportunitat perquè els blaugranes consolidin la segona posició a la taula. Els aragonesos només han sumat 1 punt de 36.</desc>
+    <length units="minutes">01:52:55</length>
+  </programme>
+  <programme start="20261220121410 +0000" channel="sx3" stop="20261220122040 +0000">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Pirates de xocolata</sub-title>
+    <desc lang="ca">Els armaris de la cabana estan desesperadament buits i en Grizzy està afamat. A través dels prismàtics, observa els Lèmmings molt contents mentre introdueixen tota mena de petits objectes metàl·lics a la ranura d'una... màquina expenedora de crema de xocolata?! En Grizzy decideix unir-s'hi per aconseguir entre tots la preuada xocolata. Si tan sols poguessin trobar algunes monedes per fer funcionar la màquina... O potser seria millor trobar el botí que indica el mapa del tresor que han desenterrat a la platja?</desc>
+    <length units="minutes">00:06:30</length>
+  </programme>
+  <programme start="20261220122040 +0000" channel="sx3" stop="20261220122710 +0000">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Objecte perdut</sub-title>
+    <desc lang="ca">Els Lèmmings fan servir totes les llaunes i pots que troben per construir un gran tobogan a la platja. En Grizzy, molest perquè no trobava les seves llaunes de peix per preparar-se el menjar, se les requisa als Lèmmings. Però mentre discuteixen, l'os perd la seva insígnia! En Grizzy i els Lèmmings ara es barallen per un valuós detector de metalls que cada un necessita per assolir el seu objectiu: construir un tobogan o recuperar la insígnia preuada.</desc>
+    <length units="minutes">00:06:30</length>
   </programme>
 </tv>
