@@ -1,90 +1,87 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261220154235 +0000" channel="tv3" stop="20261220173002 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">Nèmesi</sub-title>
-    <desc lang="ca">La comissària Hannah Zeiler encara no ha tornat de les vacances i el comissari Michael Oberländer ha de resoldre un nou cas d'assassinat juntament amb la comissària Luisa Hoffmann, acabada d'arribar, segons que sembla, de Viena.A la vora del llac de Constança, un agent forestal ha trobat el cadàver d'un jove sensesostre, Martin Kuschnik, amb senyals indubtables de mort violenta. Totes les sospites d'assassinat conflueixen en la persona de Robert Lambeck, director d'una clínica psiquiàtrica de la ciutat de Bregenz. Però el rerefons de la família Lambeck és molt envitricollat i farà les coses força difícils d'aclarir.</desc>
-    <length units="minutes">01:47:27</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261220210000 +0000" channel="tv3" stop="20261220220635 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7423</sub-title>
+    <length units="minutes">01:06:35</length>
   </programme>
-  <programme start="20261220173002 +0000" channel="tv3" stop="20261220191031 +0000">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- El malson</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:40:29</length>
+  <programme start="20261220220635 +0000" channel="tv3" stop="20261221042107 +0000">
+    <title lang="ca">Vèrtex</title>
+    <sub-title lang="ca">10</sub-title>
+    <desc lang="ca">Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
+    <length units="minutes">06:14:32</length>
   </programme>
-  <programme start="20261220170550 +0000" channel="tv3" stop="20261220184019 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Fènix 11*23</sub-title>
-    <desc lang="ca">Fènix 11*23Productores: Benecé Produccions SL i Arriska en producció associada amb Televisió de Catalunya, 2012Directors: Joel Joan i Sergi LaraGuionistes: Albert Plans i Hèctor HernándezDirector de fotografia: Elisabet RourichCompositor música: Roger JuliàIntèrprets: Nil Cardoner (Èric), Rosa Gàmiz (Rosa Mari), Alex Casanovas (Ferran), Pau Poch (Àdam), Lluis Villanueva (Emilio), Adrià Garcia (Pau), Mireia Vilapuig (Mireia), Roberto Martinez (Cardeñosa), Ana Garcia (fiscal), Oriol Blasco (Eduard) i Anna Paniagua (Rosario)A la tardor de l'any 2004, l'Èric Bertran, un nen de 14 anys, crea una web inspirada en Harry Potter i l'Orde del Fènix per defensar la llengua catalana.Una nit, trenta guàrdies civils de la brigada antiterrorista de Madrid, irrompen a casa seva i l'acusen de terrorista informàtic. El seu crim; enviar un mail a uns supermercats demanant l'etiquetatge en català.</desc>
-    <length units="minutes">01:34:29</length>
+  <programme start="20261220213150 +0000" channel="tv3" stop="20261220220117 +0000">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Arribarem a centenaris?</sub-title>
+    <desc lang="ca">Un equip d'investigadors de la Universitat de Lleida, l'IRB Lleida i la Universitat de València ha comparat els greixos del plasma sanguini d'una trentena de persones centenàries amb la d'octogenaris i d'adults joves sans. I ha descobert que la longevitat extrema en humans també s'associa a una major resistència a l'oxidació. Els famosos radicals lliures són extremadament reactius, tant que acaben fent petites, però constants, lesions cel·lulars. I la cèl·lula envelleix. Es pot retardar el procés? La metionina ens és fonamental per viure, però si n'hi ha massa, es dispara la fabricació de radicals lliures. Què és? En quins aliments es troba? I si vivim cada cop més, quants centenaris hi haurà a Catalunya d'aquí a pocs anys?</desc>
+    <length units="minutes">00:29:27</length>
   </programme>
-  <programme start="20261220184019 +0000" channel="tv3" stop="20261220190633 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
-    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
-    <length units="minutes">00:26:14</length>
+  <programme start="20261220220117 +0000" channel="tv3" stop="20261220224914 +0000">
+    <title lang="ca">El Sàhara verd</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Amb l'ajuda de les tecnologies més modernes, científics de tots els àmbits investiguen els misteris del Sàhara verd, l'època en què el Sàhara era una sabana amb vegetació, animals i pobladors humans. Sobre el terreny, una expedició estudia les pintures rupestres de les parets de roca de l'altiplà de Tadjeline, al cor del desert. Des del laboratori, els científics són capaços de reconstruir ecosistemes a partir de l'anàlisi de sediments i de restes de pol·len. I amb l'ajuda de satèl·lits i radars, arriben a llegir paisatges enterrats sota la sorra.Página 1 de 1</desc>
+    <length units="minutes">00:47:57</length>
   </programme>
-  <programme start="20261220170442 +0000" channel="tvi" stop="20261220175825 +0000">
-    <title lang="ca">Temps de silenci</title>
-    <sub-title lang="ca">Eleccions</sub-title>
-    <desc lang="ca">Tot i la a tragèdia, la vida continua. S'acosten les primeres eleccions generals democràtiques. La implicació és generalitzada. El partit comunista ha estat legalitzat, Joan de Borbó abdica dels seus drets dinàstics... En Ramon, tot i el delicat estat de salut, serà candidat. A la família, les coses no van bé. En Jaume se sent cada cop més menystingut pel seu pare adoptiu. I en Ramon força la màquina... Alguns, com l'Albert, hi participaran d'una manera activa, sense haver-s'ho proposat: és el joc democràtic. Altres, com la Núria, ho viuran d'una manera molt agredolça: la policia no té pressa per resoldre segons quins assumptes...</desc>
-    <length units="minutes">00:53:43</length>
+  <programme start="20261220210000 +0000" channel="tvi" stop="20261220220635 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7423</sub-title>
+    <length units="minutes">01:06:35</length>
   </programme>
-  <programme start="20261220175825 +0000" channel="tvi" stop="20261220184838 +0000">
-    <title lang="ca">Temps de silenci</title>
-    <sub-title lang="ca">L'endemà</sub-title>
-    <desc lang="ca">La tragèdia ha unit la Isabel i la Núria, mentre el país celebra el retorn de la democràcia. A Catalunya, els resultats són molt diferents de la resta d'Espanya. Les coses comencen a canviar. Tot i que encara fan pinya, els franquistes perden suport en les instàncies de poder. La seva lluita comença a ser desesperada. Els qui els persegueixen estan en perill, encara...</desc>
-    <length units="minutes">00:50:13</length>
+  <programme start="20261220220635 +0000" channel="tvi" stop="20261221042107 +0000">
+    <title lang="ca">Vèrtex</title>
+    <sub-title lang="ca">10</sub-title>
+    <desc lang="ca">Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
+    <length units="minutes">06:14:32</length>
   </programme>
-  <programme start="20261220163000 +0000" channel="324" stop="20261220183000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12011</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261220210000 +0000" channel="324" stop="20261220230000 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7423</sub-title>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261220183000 +0000" channel="324" stop="20261220200000 +0000">
+  <programme start="20261220230000 +0000" channel="324" stop="20261221003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12012</sub-title>
+    <sub-title lang="ca">12014</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261220170308 +0000" channel="esport3" stop="20261220175500 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Calamocha CF-Barça Atlètic / Segona Federació / J16</sub-title>
-    <desc lang="ca">Els blaugranes, que tenen 30 punts i lluiten per l'ascens directe, visiten el camp del cuer. El conjunt aragonès només ha sumat 6 punts.</desc>
-    <length units="minutes">00:51:52</length>
+  <programme start="20261220215253 +0000" channel="esport3" stop="20261220225500 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Dani Sánchez - Min-jun Han / PBA Tour</sub-title>
+    <desc lang="ca">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
+    <length units="minutes">01:02:07</length>
   </programme>
-  <programme start="20261220175500 +0000" channel="esport3" stop="20261220185137 +0000">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">CE Europa-Gimnàstic de Tarragona / Primera Federació / J17</sub-title>
-    <desc lang="ca">Sumar és urgent per als dos equips, que es volen allunyar del descens. Els graciencs, que afronten el matx amb la injecció moral de la classificació a la Copa, tenen 19 punts. Els tarragonins, 17.</desc>
-    <length units="minutes">00:56:37</length>
+  <programme start="20261220225500 +0000" channel="esport3" stop="20261221003117 +0000">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Anàlisi de la jornada / J17 / Diumenge</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="minutes">01:36:17</length>
   </programme>
-  <programme start="20261220171826 +0000" channel="sx3" stop="20261220173935 +0000">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">Un antic rival</sub-title>
-    <desc lang="ca">El Tsubasa promet que es recuperarà de la lesió abans del torneig de França, que té lloc en dues setmanes. La selecció viatja fins a Alemanya, on es retroba amb el Wakabayashi, que serà el seu rival al partit amistós contra l'Hamburg.</desc>
-    <length units="minutes">00:21:09</length>
+  <programme start="20261220214110 +0000" channel="sx3" stop="20261220220120 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El misteri del rosa dels flamencs</sub-title>
+    <desc lang="ca">Quan l'Aviva fa el vestit de poder de flamenc, el color no funciona i el vestit surt del tot blanc. L'equip dels germans Kratt no entén per què. L'ADN és correcte, han seguit el procediment adequat... D'on ve el color rosa dels flamencs? Els nostres amics decideixen resoldre el misteri del rosa dels flamencs.</desc>
+    <length units="minutes">00:20:10</length>
   </programme>
-  <programme start="20261220173935 +0000" channel="sx3" stop="20261220180015 +0000">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">Guerrer professional</sub-title>
-    <desc lang="ca">El Japó té un desavantatge clar contra l'Hamburg i ràpidament encaixa dos gols. El Hyuga esclata de ràbia després que l'Schneider li prengui la pilota amb força, però el Wakabayashi li recorda que el futbol és un esport de combat.</desc>
-    <length units="minutes">00:20:40</length>
+  <programme start="20261220220120 +0000" channel="sx3" stop="20261220222129 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Taques al desert</sub-title>
+    <desc lang="ca">El Chris està enfeinat organitzant els discos de poder animal, quan reben una trucada del Manuel, un dels membres de l'equip dels germans Kratt que viu al desert de Sonora. Diu que ha vist un ocelot vora casa seva. Un ocelot al desert? És molt estrany, ja que aquests felins salvatges acostumen a viure a la selva. L'equip dels germans Kratt es proposa una nova missió animal: trobar un ocelot al desert.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
 </tv>
