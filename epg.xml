@@ -1,94 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261220114454 +0000" channel="tv3" stop="20261220141052 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Kids&amp;Us Manresa-FIATC Girona / Lliga / J13</sub-title>
-    <desc lang="ca">Els dos equips afronten el derbi amb una trajectòria capicua. Els del Bages (5 victòries i 7 derrotes) reben el conjunt gironí (7 victòries i 5 derrotes).</desc>
-    <length units="minutes">02:25:58</length>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261220154235 +0000" channel="tv3" stop="20261220173002 +0000">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">Nèmesi</sub-title>
+    <desc lang="ca">La comissària Hannah Zeiler encara no ha tornat de les vacances i el comissari Michael Oberländer ha de resoldre un nou cas d'assassinat juntament amb la comissària Luisa Hoffmann, acabada d'arribar, segons que sembla, de Viena.A la vora del llac de Constança, un agent forestal ha trobat el cadàver d'un jove sensesostre, Martin Kuschnik, amb senyals indubtables de mort violenta. Totes les sospites d'assassinat conflueixen en la persona de Robert Lambeck, director d'una clínica psiquiàtrica de la ciutat de Bregenz. Però el rerefons de la família Lambeck és molt envitricollat i farà les coses força difícils d'aclarir.</desc>
+    <length units="minutes">01:47:27</length>
   </programme>
-  <programme start="20261220141052 +0000" channel="tv3" stop="20261220143000 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">El millor de la setmana</sub-title>
-    <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
-    <length units="minutes">00:19:08</length>
+  <programme start="20261220173002 +0000" channel="tv3" stop="20261220191031 +0000">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">- El malson</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:40:29</length>
   </programme>
-  <programme start="20261220115538 +0000" channel="tv3" stop="20261220122142 +0000">
-    <title lang="ca">Artistes</title>
-    <sub-title lang="ca">Laura Rosel</sub-title>
-    <desc lang="ca">En aquest capítol d'Artistes hem fet trobada amb la periodista Laura Rosel a Catalunya Ràdio.Descobrirem quines són les seves habilitats artístiques mentre pintem una rèplica del quadre 'La llibertat guiant el poble' d'Eugène Delacroix. L'obra serà el punt de partida per què la Laura faci una crida feminista. I també veurem com l'art és capaç de provocar canvis en un mateix i al món. Els nostres artistes també li faran retrats fotogràfics, caricatura, li dediquen una cançó i li fan un dibuix molt original del laberíntic edifici dels estudis de Catalunya Ràdio.</desc>
-    <length units="minutes">00:26:04</length>
+  <programme start="20261220170550 +0000" channel="tv3" stop="20261220184019 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Fènix 11*23</sub-title>
+    <desc lang="ca">Fènix 11*23Productores: Benecé Produccions SL i Arriska en producció associada amb Televisió de Catalunya, 2012Directors: Joel Joan i Sergi LaraGuionistes: Albert Plans i Hèctor HernándezDirector de fotografia: Elisabet RourichCompositor música: Roger JuliàIntèrprets: Nil Cardoner (Èric), Rosa Gàmiz (Rosa Mari), Alex Casanovas (Ferran), Pau Poch (Àdam), Lluis Villanueva (Emilio), Adrià Garcia (Pau), Mireia Vilapuig (Mireia), Roberto Martinez (Cardeñosa), Ana Garcia (fiscal), Oriol Blasco (Eduard) i Anna Paniagua (Rosario)A la tardor de l'any 2004, l'Èric Bertran, un nen de 14 anys, crea una web inspirada en Harry Potter i l'Orde del Fènix per defensar la llengua catalana.Una nit, trenta guàrdies civils de la brigada antiterrorista de Madrid, irrompen a casa seva i l'acusen de terrorista informàtic. El seu crim; enviar un mail a uns supermercats demanant l'etiquetatge en català.</desc>
+    <length units="minutes">01:34:29</length>
   </programme>
-  <programme start="20261220122142 +0000" channel="tv3" stop="20261220124957 +0000">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">Josep Bunyesc</sub-title>
-    <desc lang="ca">El lleidatà Josep Bunyesc és un arquitecte de natura i muntanya, el Kilian Jornet de l'arquitectura. Construeix els edificis més alts de Catalunya, a més de 2.000 m, i és l'ideòleg de les cases positives, construccions sostenibles que generen més energia que la que consumeixen. La seva arquitectura incorpora materials locals com la fusta, la palla o la pedra, i es caracteritza per un gran respecte per l'entorn.</desc>
-    <length units="minutes">00:28:15</length>
+  <programme start="20261220184019 +0000" channel="tv3" stop="20261220190633 +0000">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
+    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
+    <length units="minutes">00:26:14</length>
   </programme>
-  <programme start="20261220114455 +0000" channel="tv3" stop="20261220135950 +0000">
-    <title lang="ca">Bàsquet Lliga Endesa ACB Masculina</title>
-    <sub-title lang="ca">- Kids&amp;Us Manresa-FIATC Girona / Lliga / J13</sub-title>
-    <desc lang="ca">Els dos equips afronten el derbi amb una trajectòria capicua. Els del Bages (5 victòries i 7 derrotes) reben el conjunt gironí (7 victòries i 5 derrotes).</desc>
-    <length units="minutes">02:14:55</length>
+  <programme start="20261220170442 +0000" channel="tvi" stop="20261220175825 +0000">
+    <title lang="ca">Temps de silenci</title>
+    <sub-title lang="ca">Eleccions</sub-title>
+    <desc lang="ca">Tot i la a tragèdia, la vida continua. S'acosten les primeres eleccions generals democràtiques. La implicació és generalitzada. El partit comunista ha estat legalitzat, Joan de Borbó abdica dels seus drets dinàstics... En Ramon, tot i el delicat estat de salut, serà candidat. A la família, les coses no van bé. En Jaume se sent cada cop més menystingut pel seu pare adoptiu. I en Ramon força la màquina... Alguns, com l'Albert, hi participaran d'una manera activa, sense haver-s'ho proposat: és el joc democràtic. Altres, com la Núria, ho viuran d'una manera molt agredolça: la policia no té pressa per resoldre segons quins assumptes...</desc>
+    <length units="minutes">00:53:43</length>
   </programme>
-  <programme start="20261220120000 +0000" channel="tvi" stop="20261220143000 +0000">
+  <programme start="20261220175825 +0000" channel="tvi" stop="20261220184838 +0000">
+    <title lang="ca">Temps de silenci</title>
+    <sub-title lang="ca">L'endemà</sub-title>
+    <desc lang="ca">La tragèdia ha unit la Isabel i la Núria, mentre el país celebra el retorn de la democràcia. A Catalunya, els resultats són molt diferents de la resta d'Espanya. Les coses comencen a canviar. Tot i que encara fan pinya, els franquistes perden suport en les instàncies de poder. La seva lluita comença a ser desesperada. Els qui els persegueixen estan en perill, encara...</desc>
+    <length units="minutes">00:50:13</length>
+  </programme>
+  <programme start="20261220163000 +0000" channel="324" stop="20261220183000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12010</sub-title>
+    <sub-title lang="ca">12011</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:00</length>
-  </programme>
-  <programme start="20261220143000 +0000" channel="tvi" stop="20261220153643 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7425</sub-title>
-    <length units="minutes">01:06:43</length>
-  </programme>
-  <programme start="20261220120000 +0000" channel="324" stop="20261220143000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12010</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:00</length>
-  </programme>
-  <programme start="20261220143000 +0000" channel="324" stop="20261220163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7425</sub-title>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261220105320 +0000" channel="esport3" stop="20261220122500 +0000">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Barça-R. Societat / J17</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="minutes">01:31:40</length>
+  <programme start="20261220183000 +0000" channel="324" stop="20261220200000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12012</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261220122500 +0000" channel="esport3" stop="20261220141755 +0000">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Barça-Saragossa / Primera Divisió / J13</sub-title>
-    <desc lang="ca">La visita del cuer al Palau és una bona oportunitat perquè els blaugranes consolidin la segona posició a la taula. Els aragonesos només han sumat 1 punt de 36.</desc>
-    <length units="minutes">01:52:55</length>
+  <programme start="20261220170308 +0000" channel="esport3" stop="20261220175500 +0000">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">Calamocha CF-Barça Atlètic / Segona Federació / J16</sub-title>
+    <desc lang="ca">Els blaugranes, que tenen 30 punts i lluiten per l'ascens directe, visiten el camp del cuer. El conjunt aragonès només ha sumat 6 punts.</desc>
+    <length units="minutes">00:51:52</length>
   </programme>
-  <programme start="20261220121410 +0000" channel="sx3" stop="20261220122040 +0000">
-    <title lang="ca">En Grizzy i els Lèmmings</title>
-    <sub-title lang="ca">Pirates de xocolata</sub-title>
-    <desc lang="ca">Els armaris de la cabana estan desesperadament buits i en Grizzy està afamat. A través dels prismàtics, observa els Lèmmings molt contents mentre introdueixen tota mena de petits objectes metàl·lics a la ranura d'una... màquina expenedora de crema de xocolata?! En Grizzy decideix unir-s'hi per aconseguir entre tots la preuada xocolata. Si tan sols poguessin trobar algunes monedes per fer funcionar la màquina... O potser seria millor trobar el botí que indica el mapa del tresor que han desenterrat a la platja?</desc>
-    <length units="minutes">00:06:30</length>
+  <programme start="20261220175500 +0000" channel="esport3" stop="20261220185137 +0000">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">CE Europa-Gimnàstic de Tarragona / Primera Federació / J17</sub-title>
+    <desc lang="ca">Sumar és urgent per als dos equips, que es volen allunyar del descens. Els graciencs, que afronten el matx amb la injecció moral de la classificació a la Copa, tenen 19 punts. Els tarragonins, 17.</desc>
+    <length units="minutes">00:56:37</length>
   </programme>
-  <programme start="20261220122040 +0000" channel="sx3" stop="20261220122710 +0000">
-    <title lang="ca">En Grizzy i els Lèmmings</title>
-    <sub-title lang="ca">Objecte perdut</sub-title>
-    <desc lang="ca">Els Lèmmings fan servir totes les llaunes i pots que troben per construir un gran tobogan a la platja. En Grizzy, molest perquè no trobava les seves llaunes de peix per preparar-se el menjar, se les requisa als Lèmmings. Però mentre discuteixen, l'os perd la seva insígnia! En Grizzy i els Lèmmings ara es barallen per un valuós detector de metalls que cada un necessita per assolir el seu objectiu: construir un tobogan o recuperar la insígnia preuada.</desc>
-    <length units="minutes">00:06:30</length>
+  <programme start="20261220171826 +0000" channel="sx3" stop="20261220173935 +0000">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">Un antic rival</sub-title>
+    <desc lang="ca">El Tsubasa promet que es recuperarà de la lesió abans del torneig de França, que té lloc en dues setmanes. La selecció viatja fins a Alemanya, on es retroba amb el Wakabayashi, que serà el seu rival al partit amistós contra l'Hamburg.</desc>
+    <length units="minutes">00:21:09</length>
+  </programme>
+  <programme start="20261220173935 +0000" channel="sx3" stop="20261220180015 +0000">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">Guerrer professional</sub-title>
+    <desc lang="ca">El Japó té un desavantatge clar contra l'Hamburg i ràpidament encaixa dos gols. El Hyuga esclata de ràbia després que l'Schneider li prengui la pilota amb força, però el Wakabayashi li recorda que el futbol és un esport de combat.</desc>
+    <length units="minutes">00:20:40</length>
   </programme>
 </tv>
