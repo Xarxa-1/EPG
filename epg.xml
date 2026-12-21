@@ -1,87 +1,89 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261221143000 +0000" channel="tv3" stop="20261221153011 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7426</sub-title>
-    <length units="minutes">01:00:11</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261222001514 +0000" channel="tv3" stop="20261222011139 +0000">
+    <title lang="ca">El Foraster</title>
+    <sub-title lang="ca">- La Pobla de Lillet</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:56:25</length>
   </programme>
-  <programme start="20261221153011 +0000" channel="tv3" stop="20261221155203 +0000">
-    <title lang="ca">Cuines</title>
-    <sub-title lang="ca">Suquet d'escamarlans</sub-title>
-    <desc lang="ca">Avui pugem a una barca, ens deixem portar pel ritme de les onades i, com els antics pescadors, fem servir uns fogons i preparem un homenatge al mar.Marc Ribas prepara un suquet d'escamarlans que ens transporta als orígens del plat de la manera més fina.</desc>
-    <length units="minutes">00:21:52</length>
+  <programme start="20261222011139 +0000" channel="tv3" stop="20261222045231 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2221</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="minutes">03:40:52</length>
   </programme>
-  <programme start="20261221140512 +0000" channel="tv3" stop="20261221145209 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La granada de mà</sub-title>
-    <desc lang="ca">Si actives una granada de mà, ets a temps de fer-te enrere i fer-la parar? Us traiem de dubtes, en cas que en tingueu (de dubtes). Avui dediquem el capítol a la granada de mà. Rebem la visita de la Yaya Bushcraft. Ha decidit acabar la seva vida en una cabana al mig del bosc, construïda amb les seves mans. En porta 4, diu que la cinquena serà la definitiva. Traiem a passejar en Sam pel magnifici d'Olaf Palmer, el 1986.</desc>
-    <length units="minutes">00:46:57</length>
+  <programme start="20261222002425 +0000" channel="tv3" stop="20261222015000 +0000">
+    <title lang="ca">Sobreviure a l'incendi. El documental de Zoo</title>
+    <sub-title lang="ca">1</sub-title>
+    <length units="minutes">01:25:35</length>
   </programme>
-  <programme start="20261221145209 +0000" channel="tv3" stop="20261221153930 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La perruca</sub-title>
-    <desc lang="ca">Fa anys portar perruca era sinònim de formar part de la classe alta, de l'aristocràcia. Avui, a Anglaterra, encara hi ha jutges i parlamentaris que en continuen portant. Els egipcis en feien servir per evitar polls i suor. No sabem si ho van aconseguir. Dediquem el capítol a la perruca. Ens visiten els membres de La Ludwig Band. Han tret nou disc, el comentem i els sentim a l'escenari de 'La Renaixença', amb l'Arnau Tordera i la Laia Glück. Anem amb en Lai fins a la primera perforació de petroli dels Estats Units, el 1859.</desc>
-    <length units="minutes">00:47:21</length>
+  <programme start="20261222015000 +0000" channel="tv3" stop="20261222035546 +0000">
+    <title lang="ca">Concert Zoo - Palau Sant Jordi 2022</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Concert del grup valencià Zoo al Palau Sant Jordi, celebrat el 10 de desembre de 2022 per posar punt i final a la gira de presentació del disc 'Llepolies'.En aquest final de gira, el grup de Gandia va reunir 15.000 persones en un concert memorable, omplint pràcticament el Palau Sant Jordi de Barcelona a ritme de la seva exitosa fórmula que mescla hip-hop, rap electrònic, rock i ska. Un èxit que ha fet que, cantant en català, s'hagin convertit en una banda musical de referència de la música urbana de tot l'estatZoo fa vibrar el públic recuperant els grans temes de la seva carrera musical amb alguns dels seus grans èxits com 'Tobogan', 'Ventiladors', 'Avant', 'Estiu' o 'Tir al ninot'.</desc>
+    <length units="minutes">02:05:46</length>
   </programme>
-  <programme start="20261221143000 +0000" channel="tvi" stop="20261221153011 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7426</sub-title>
-    <length units="minutes">01:00:11</length>
+  <programme start="20261222001514 +0000" channel="tvi" stop="20261222011139 +0000">
+    <title lang="ca">El Foraster</title>
+    <sub-title lang="ca">La Pobla de Lillet</sub-title>
+    <desc lang="ca">Al Berguedà en Quim visita la Pobla de Lillet, un indret travessat de punta a punta pel riu Llobregat. L'omnipresència del riu fa que sigui un dels pobles amb més ponts del país.  Tot just arribar, l'Ernest li farà saber a en Quim que aquí, com més pateix el foraster, més bé s'ho passa la gent. No serà l'únic que insistirà en aquest missatge: també ho comentaran la Chari, coneguda com 'l'alcaldessa mare' del poble, i la gent de la televisió local, que perseguirà en Quim per entrevistar-lo. Així les coses, en Quim haurà de decidir si accepta el repte de despenjar-se pel pont més emblemàtic de la Pobla.  A la Pobla de Lillet també hi viuen mossèn Gaspar, que s'apunta a qualsevol activitat del poble, i en Pere i en David, més coneguts com en Pelut i en Pelat, que trenquen amb tots els estereotips del pastor tradicional. La Colla dels Narans, una petita tribu de nens i nenes, tenen una cabana secreta i li descobriran a en Quim la història -no tan secreta- d'un primer petó.</desc>
+    <length units="minutes">00:56:25</length>
   </programme>
-  <programme start="20261221153011 +0000" channel="tvi" stop="20261221155203 +0000">
-    <title lang="ca">Cuines</title>
-    <sub-title lang="ca">Suquet d'escamarlans</sub-title>
-    <desc lang="ca">Avui pugem a una barca, ens deixem portar pel ritme de les onades i, com els antics pescadors, fem servir uns fogons i preparem un homenatge al mar.Marc Ribas prepara un suquet d'escamarlans que ens transporta als orígens del plat de la manera més fina.</desc>
-    <length units="minutes">00:21:52</length>
+  <programme start="20261222011139 +0000" channel="tvi" stop="20261222045231 +0000">
+    <title lang="ca">MÉS NIT</title>
+    <sub-title lang="ca">0</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">03:40:52</length>
   </programme>
-  <programme start="20261221143000 +0000" channel="324" stop="20261221153000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7426</sub-title>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261221153000 +0000" channel="324" stop="20261221160000 +0000">
-    <title lang="ca">3CatInfo en aranès</title>
-    <sub-title lang="ca">2605</sub-title>
-    <desc lang="ca">Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
+  <programme start="20261222003000 +0000" channel="324" stop="20261222010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12024</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261221143257 +0000" channel="esport3" stop="20261221145928 +0000">
-    <title lang="ca">Espòiler</title>
-    <sub-title lang="ca">El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
-    <desc lang="ca">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
-    <length units="minutes">00:26:31</length>
+  <programme start="20261222010000 +0000" channel="324" stop="20261222060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12024</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261221145928 +0000" channel="esport3" stop="20261221152538 +0000">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les illes Canàries. Els prodigis de l'enginy</sub-title>
-    <desc lang="ca">A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.</desc>
-    <length units="minutes">00:26:10</length>
+  <programme start="20261222004536 +0000" channel="esport3" stop="20261222021538 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">La ma negra; Mayola Academy i 'El Colegiado'</sub-title>
+    <desc lang="ca">Jordi Martí, Carles Fité, Aina Cerdà i Xavi Torres comenten les paraules de Mourinho sobre els arbitratges. En Marc Mayola posa la lupa en alguns aspectes tàctics del partit del Barça. En Joan Fàbregas repassa les jugades polèmiques de la jornada.</desc>
+    <length units="minutes">01:30:02</length>
   </programme>
-  <programme start="20261221142415 +0000" channel="sx3" stop="20261221144701 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Una batalla decisiva a l'aire! La nova tècnica especial d'en Zoro!</sub-title>
-    <desc lang="ca">Les vides del rei Riku, de l'Usopp i de tots els que estan a l'altiplà amb ells corren perill, però en Zoro aconsegueix treure forces per contrarestar l'atac imponent d'en Pica amb una tècnica ben poderosa. Mentrestant, el rei Riku reflexiona sobre què significa ser un bon rei.</desc>
-    <length units="minutes">00:22:46</length>
+  <programme start="20261222021538 +0000" channel="esport3" stop="20261222023043 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5604</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:15:05</length>
   </programme>
-  <programme start="20261221144701 +0000" channel="sx3" stop="20261221150439 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Adeu! El cop de comiat d'en Bellamy!</sub-title>
-    <desc lang="ca">En Zoro aconsegueix vèncer a l'oficial Pica, i ara només queda en Doflamingo i en Trébol. Mentre tothom confia en en Ruffy, en Bellamy continua lluitant contra ell, per fer honor al seu orgull.</desc>
-    <length units="minutes">00:17:38</length>
+  <programme start="20261222004810 +0000" channel="sx3" stop="20261222010940 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El vol dels pol·linitzadors</sub-title>
+    <desc lang="ca">En Chris ha fet servir el miniaturitzador per aconseguir unes imatges fantàstiques en primer pla del que fan les abelles a dins de les flors. La pega és que s'ha quedat enganxat amb una abella com si fos un gra de pol·len i ara no hi ha manera de trobar-lo! Benvingut al món de les plantes que fan servir els animals per pol·linitzar-se. Avui n'aprendrem un munt, de coses! I de ben a prop!</desc>
+    <length units="minutes">00:21:30</length>
+  </programme>
+  <programme start="20261222010940 +0000" channel="sx3" stop="20261222014459 +0000">
+    <title lang="ca">Doraemon: En Nobita i la reina emmascarada</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">En Nobita va d'excursió amb la seva classe al museu de la prehistòria. Mentre visiten l'exposició, a la Shizuka li crida l'atenció un collaret de pedres i en Nobita li promet que viatjaran a la prehistòria per conèixer la persona que el portava. Malauradament, la màquina del temps està espatllada i la Shizuka acaba viatjant tota sola a l'edat de pedra. En Nobita, en Doraemon, en Gegant i en Suneo hauran d'anar a rescatar-la.</desc>
+    <length units="minutes">00:35:19</length>
   </programme>
 </tv>
