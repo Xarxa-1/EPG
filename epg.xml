@@ -1,84 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261222135431 +0000" channel="tv3" stop="20261222143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7101</sub-title>
-    <length units="minutes">00:35:29</length>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261222233403 +0000" channel="tv3" stop="20261223003956 +0000">
+    <title lang="ca">Nits Sense ficció</title>
+    <sub-title lang="ca">- Duel a 8.000 metres</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:05:53</length>
   </programme>
-  <programme start="20261222143000 +0000" channel="tv3" stop="20261222152958 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7427</sub-title>
-    <length units="minutes">00:59:58</length>
+  <programme start="20261223003956 +0000" channel="tv3" stop="20261223033605 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2222</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="minutes">02:56:09</length>
   </programme>
-  <programme start="20261222134044 +0000" channel="tv3" stop="20261222141309 +0000">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">RCR</sub-title>
-    <desc lang="ca">Són els únics arquitectes catalans que han guanyat el Pritzker, el premi d'arquitectura més prestigiós del món. Per a ells, l'arquitectura és paisatge i natura. Pausa, inspiració, energia. Contemplació i introspecció. Fins i tot, art! Fan espais i instal·lacions que emocionen, que no et deixen indiferent. En moltes ocasions, més que edificis, semblen escultures. Hem tingut la sort i l'honor de xerrar amb en Ramon, la Carme i en Rafael d'una manera molt propera i d'entendre aquesta arquitectura que, des d'Olot i amb una gran sensibilitat, ha fet la volta al món.</desc>
-    <length units="minutes">00:32:25</length>
+  <programme start="20261222230157 +0000" channel="tv3" stop="20261223004208 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Barcelona, nit d'hivern</sub-title>
+    <desc lang="ca">BARCELONA NIT D'HIVERNProductores: Barcelona nit de Films, Playtime Movies, Sábado Películas i el Terrat de Produccions, 2015Director: Dani de la OrdenGuió: Eduard Sola, Daniel González i Eric NavarroDirector de fotografia: Ricard CanyellasMúsica: Joan DausàIntèrprets: David Bages (Francesc), Asunción Balaguer (Julia), Artur Busquets (Angel), Montserrat Carulla (Carme), Aina Clotet (Silvia), Andrea Compton (Lola), José Corbacho (Ernest), Laura de la Isla (Anna), Miki Esparbé (Carles), Abel Folk (Enric), Fanny Gautier (Dona francesa), David Guapo (Curro), Alexandra Jiménez (Alba), Antón Lofer (Sergio), Vicky Luengo (Olga), Roger Martín (Albert), Alex Maruny (Óscar), Alex Monner (Jordi), Jordi Pérez (Josep), Yolanda Ramos (Rosa), Fermí Reixach (Jaume), Alberto San Juan (Miguel), Bárbara Santa Cruz (Laura), Clara Segura (Fina), Cristian Valencia (Adrián), Tina Sainz (mare Laura), Mariano Venancio (Padre Laura) i Laura Yuste (Berta)Descobrirem noves històries protagonitzades per l'Adrián, un jove de trenta anys irresponsable, que organitza una festa esbojarrada per intentar recuperar la seva exnòvia; l'Oscar, de vint anys, que vol deixar-se estar de nòvies i només pensa a sortir de marxa; un rei Melcior temerari, que deixa atònits els nens i adults quan salta de la carrossa enmig de la cavalcada de Reis per seguir una misteriosa noia; la Carme, una àvia entranyable amb ganes de compartir amb la seva família el secret que porta amagat des de fa temps, i finalment, en Jaume, un avi rondinaire a qui la inesperada visita d'una jove francesa durà a recordar l'amor de la seva vida.</desc>
+    <length units="minutes">01:40:11</length>
   </programme>
-  <programme start="20261222141309 +0000" channel="tv3" stop="20261222150013 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La xuleta</sub-title>
-    <desc lang="ca">Qui digui que no s'ha fet mai una xuleta, menteix. La cosa és si no te la deixes a casa, o si ets prou valent per fer-la servir i que no et 'pillés' el professor. Segurament molts estaríem d'acord a fer un altar a la xuleta, perquè li devem molts aprovats d'assignatures que ja no recordem que vam fer. Ens visita l'Isidor Nuevo, el paleta que fa més anys que treballa a la Sagrada Família. S'ha buscat una bona feina, perquè no s'acabarà mai. Anem amb en Gealach al Diumenge Sagnant del 1972.</desc>
-    <length units="minutes">00:47:04</length>
+  <programme start="20261223004208 +0000" channel="tv3" stop="20261223022339 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">- Tren de nit a Lisboa</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:41:31</length>
   </programme>
-  <programme start="20261222135431 +0000" channel="tvi" stop="20261222143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7101</sub-title>
-    <length units="minutes">00:35:29</length>
+  <programme start="20261222233403 +0000" channel="tvi" stop="20261223003956 +0000">
+    <title lang="ca">Nits Sense ficció</title>
+    <sub-title lang="ca">Duel a 8.000 metres</sub-title>
+    <desc lang="ca">'Duel a 8.000 metres' una coproducció de NSN MEDIA PRODUCTIONS, RTVE, 3Cat i la Xarxa, amb el suport de l' ICEC, Generalitat de Catalunya, FEEC.L'any 2017, els alpinistes catalans Ferran Latorre i Òscar Cadiach arriben empatats a tretze dels catorze vuit mils del planeta. A Latorre li falta l'Everest; a Cadiach, el Broad Peak. Duel a 8000 metres reconstrueix la cursa per esdevenir el primer català a completar els catorze cims més alts de la Terra, una rivalitat marcada per la polèmica de l'oxigen i que és, alhora, el testimoni del nivell extraordinari de l'alpinisme català. Per sobre del duel, però, emergeix la història d'una germanor que cap cursa no pot trencar.Equip:Direcció: Raül Llimós i Àlvaro SanzGuió: Raül Llimós, Pau MitjansRealització: Àlvaro SanzProductor: Adriana Sabata i Oriol BoschProductor executiu 3Cat: David Bassa Cabanas i Silvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoDirector fotografia: Àlvaro SanzMuntatge: Aitor FustéDirectora de producció: Tatiana Iriarte SanllehíCap de producció: Lor Garcia BarrenaLingüista: Berta CreusGrafisme: Nuri Yebra© Copyright: La Xarxa de comunicació local, 3Cat, RTVE i Nsn Media - 2026</desc>
+    <length units="minutes">01:05:53</length>
   </programme>
-  <programme start="20261222143000 +0000" channel="tvi" stop="20261222152958 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7427</sub-title>
-    <length units="minutes">00:59:58</length>
+  <programme start="20261223003956 +0000" channel="tvi" stop="20261223033605 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2222</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="minutes">02:56:09</length>
   </programme>
-  <programme start="20261222135500 +0000" channel="324" stop="20261222143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7101</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261222220500 +0000" channel="324" stop="20261223000000 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2222</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261222143000 +0000" channel="324" stop="20261222153000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7427</sub-title>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261223000000 +0000" channel="324" stop="20261223003000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12032</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261222125011 +0000" channel="esport3" stop="20261222142126 +0000">
+  <programme start="20261222230000 +0000" channel="esport3" stop="20261223003142 +0000">
     <title lang="ca">Onze</title>
-    <sub-title lang="ca">La ma negra; Mayola Academy i 'El Colegiado'</sub-title>
-    <desc lang="ca">Jordi Martí, Carles Fité, Aina Cerdà i Xavi Torres comenten les paraules de Mourinho sobre els arbitratges. En Marc Mayola posa la lupa en alguns aspectes tàctics del partit del Barça. En Joan Fàbregas repassa les jugades polèmiques de la jornada.</desc>
-    <length units="minutes">01:31:15</length>
+    <sub-title lang="ca">Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'</sub-title>
+    <desc lang="ca">Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
+    <length units="minutes">01:31:42</length>
   </programme>
-  <programme start="20261222142126 +0000" channel="esport3" stop="20261222145636 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">1094</sub-title>
-    <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
-    <length units="minutes">00:35:10</length>
+  <programme start="20261223003142 +0000" channel="esport3" stop="20261223005030 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5605</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:18:48</length>
   </programme>
-  <programme start="20261222140552 +0000" channel="sx3" stop="20261222142822 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">L'arma de la tenacitat! El contraatac amb el Bisturí de raigs gamma!</sub-title>
-    <desc lang="ca">La Gàbia comença a tancar-se a poc a poc sobre Dressrosa i amenaça de destruir tot el regne i tothom que hi sigui dins! Mentrestant, en Doflamingo s'enfronta a en Ruffy en un duel definitiu, però llavors ocorre un gir inesperat!</desc>
-    <length units="minutes">00:22:30</length>
+  <programme start="20261222233100 +0000" channel="sx3" stop="20261222235245 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Bandits emmascarats</sub-title>
+    <desc lang="ca">Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!</desc>
+    <length units="minutes">00:21:45</length>
   </programme>
-  <programme start="20261222142822 +0000" channel="sx3" stop="20261222144609 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Un xoc entre hakis! En Ruffy contra en Doflamingo!</sub-title>
-    <desc lang="ca">L'atac d'en Law sembla definitiu, però el poder d'en Doflamingo és molt més gran del que preveien tant ell com en Ruffy. Quan en Doflamingo llança el seu contraatac contra en Law, en Ruffy l'atura amb un poder extraordinari!</desc>
-    <length units="minutes">00:17:47</length>
+  <programme start="20261222235245 +0000" channel="sx3" stop="20261223001344 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">L'efecte dragó</sub-title>
+    <desc lang="ca">Mentre en Martin i en Chris estudien el secret del dragó per caminar damunt d'una superfície tan fina com el vidre, en Zach ha aprofitat per robar-los el miniaturitzador i els ha tancat a tots dins d'un terrari. L'única manera que tenen de sortir-ne és fent servir l'efecte dragó, que fins i tot utilitzen les càrregues elèctriques per aferrar-se!</desc>
+    <length units="minutes">00:20:59</length>
   </programme>
 </tv>
