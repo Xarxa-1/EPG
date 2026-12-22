@@ -1,89 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <programme start="20261222050003 +0000" channel="tv3" stop="20261222060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Horacio Fumero</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">00:59:57</length>
+  <programme start="20261222135431 +0000" channel="tv3" stop="20261222143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7101</sub-title>
+    <length units="minutes">00:35:29</length>
   </programme>
-  <programme start="20261222060000 +0000" channel="tv3" stop="20261222080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12025</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261222143000 +0000" channel="tv3" stop="20261222152958 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7427</sub-title>
+    <length units="minutes">00:59:58</length>
   </programme>
-  <programme start="20261222052756 +0000" channel="tv3" stop="20261222055436 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Veus Flamenques</sub-title>
-    <desc lang="ca">Programa especial de Les Feres en què es presenten cinc veus emergents del flamenc que es fa ara mateix a Catalunya: Lidia Mora, Irene Ribas, Paula Domínguez, Ana Brenes i Cristina López ens mostren diferents maneres d'acostar-se a una música i un art que batega des del classicisme, la fusió o, fins i tot, les digressions lliures. Cinc 'cantaoras' que han modelat el seu talent a les aules del Taller de Músics, un dels dinamitzadors més presents del flamenc català.  'Guajira' Lidia Mora -veu Víctor Rosell, Ruselito – guitarra Andy Oh! -percussió 'Zambra' Irene Ribas -veuÓscar Soriano -guitarra 'Cada mes de abril' Paula Domínguez- piano i veu 'La del barquito en la mano (soleá)' Ana Brenes -veu Toni Abellán - guitarra 'Electrotonás' Cristina López -veu i electrònica Marc López - guitarra Localització: enregistrat al Taller de Músics, Barcelona Dia: 19 de desembre del 2024</desc>
-    <length units="minutes">00:26:40</length>
+  <programme start="20261222134044 +0000" channel="tv3" stop="20261222141309 +0000">
+    <title lang="ca">Animals arquitectes</title>
+    <sub-title lang="ca">RCR</sub-title>
+    <desc lang="ca">Són els únics arquitectes catalans que han guanyat el Pritzker, el premi d'arquitectura més prestigiós del món. Per a ells, l'arquitectura és paisatge i natura. Pausa, inspiració, energia. Contemplació i introspecció. Fins i tot, art! Fan espais i instal·lacions que emocionen, que no et deixen indiferent. En moltes ocasions, més que edificis, semblen escultures. Hem tingut la sort i l'honor de xerrar amb en Ramon, la Carme i en Rafael d'una manera molt propera i d'entendre aquesta arquitectura que, des d'Olot i amb una gran sensibilitat, ha fet la volta al món.</desc>
+    <length units="minutes">00:32:25</length>
   </programme>
-  <programme start="20261222055436 +0000" channel="tv3" stop="20261222060000 +0000">
-    <title lang="ca">Videoclips</title>
-    <sub-title lang="ca">0</sub-title>
-    <length units="minutes">00:05:24</length>
+  <programme start="20261222141309 +0000" channel="tv3" stop="20261222150013 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La xuleta</sub-title>
+    <desc lang="ca">Qui digui que no s'ha fet mai una xuleta, menteix. La cosa és si no te la deixes a casa, o si ets prou valent per fer-la servir i que no et 'pillés' el professor. Segurament molts estaríem d'acord a fer un altar a la xuleta, perquè li devem molts aprovats d'assignatures que ja no recordem que vam fer. Ens visita l'Isidor Nuevo, el paleta que fa més anys que treballa a la Sagrada Família. S'ha buscat una bona feina, perquè no s'acabarà mai. Anem amb en Gealach al Diumenge Sagnant del 1972.</desc>
+    <length units="minutes">00:47:04</length>
   </programme>
-  <programme start="20261222050003 +0000" channel="tvi" stop="20261222060000 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Horacio Fumero</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
-    <length units="minutes">00:59:57</length>
+  <programme start="20261222135431 +0000" channel="tvi" stop="20261222143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7101</sub-title>
+    <length units="minutes">00:35:29</length>
   </programme>
-  <programme start="20261222060000 +0000" channel="tvi" stop="20261222080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12025</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261222143000 +0000" channel="tvi" stop="20261222152958 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7427</sub-title>
+    <length units="minutes">00:59:58</length>
   </programme>
-  <programme start="20261222010000 +0000" channel="324" stop="20261222060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12024</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+  <programme start="20261222135500 +0000" channel="324" stop="20261222143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7101</sub-title>
+    <length units="minutes">00:35:00</length>
   </programme>
-  <programme start="20261222060000 +0000" channel="324" stop="20261222080000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12025</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261222143000 +0000" channel="324" stop="20261222153000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7427</sub-title>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261222052842 +0000" channel="esport3" stop="20261222061244 +0000">
+  <programme start="20261222125011 +0000" channel="esport3" stop="20261222142126 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">La ma negra; Mayola Academy i 'El Colegiado'</sub-title>
+    <desc lang="ca">Jordi Martí, Carles Fité, Aina Cerdà i Xavi Torres comenten les paraules de Mourinho sobre els arbitratges. En Marc Mayola posa la lupa en alguns aspectes tàctics del partit del Barça. En Joan Fàbregas repassa les jugades polèmiques de la jornada.</desc>
+    <length units="minutes">01:31:15</length>
+  </programme>
+  <programme start="20261222142126 +0000" channel="esport3" stop="20261222145636 +0000">
     <title lang="ca">Zona zàping</title>
     <sub-title lang="ca">1094</sub-title>
     <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
-    <length units="minutes">00:44:02</length>
+    <length units="minutes">00:35:10</length>
   </programme>
-  <programme start="20261222061244 +0000" channel="esport3" stop="20261222064638 +0000">
-    <title lang="ca">La frontal</title>
-    <sub-title lang="ca">El creixement exponencial del CE Vallmoll</sub-title>
-    <desc lang="ca">Fundat el 1967, després de gairebé 60 anys el club de l'Alt Camp gaudeix d'un estat de salut immillorable amb 21 equips federats i al voltant de 250 llicències sense comptar els més petits de la casa. La perla del club, el seu futbol formatiu. Arran del canvi de sorra a gespa artificial i del treball conjunt amb l'Ajuntament de Vallmoll, en 5 anys han passat de tenir 10 nens en una pista de futbol sala a 18 equips base. Durant el programa, Carles Fité entrevista el president del CE Vallmoll, Tomás De La Torre; el coordinador general, Saül Garcia; i el coordinador de Futbol 7, Albert Martínez. I a més a més, els resums dels partits del cap de setmana.</desc>
-    <length units="minutes">00:33:54</length>
+  <programme start="20261222140552 +0000" channel="sx3" stop="20261222142822 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">L'arma de la tenacitat! El contraatac amb el Bisturí de raigs gamma!</sub-title>
+    <desc lang="ca">La Gàbia comença a tancar-se a poc a poc sobre Dressrosa i amenaça de destruir tot el regne i tothom que hi sigui dins! Mentrestant, en Doflamingo s'enfronta a en Ruffy en un duel definitiu, però llavors ocorre un gir inesperat!</desc>
+    <length units="minutes">00:22:30</length>
   </programme>
-  <programme start="20261222053938 +0000" channel="sx3" stop="20261222054205 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">L’aneguet feliç</sub-title>
-    <desc lang="ca">Un aneguet petit i eixerit viu al llac. Canta, balla i és molt feliç amb els seus amics.</desc>
-    <length units="minutes">00:02:27</length>
-  </programme>
-  <programme start="20261222054205 +0000" channel="sx3" stop="20261222054415 +0000">
-    <title lang="ca">Looloo Kids (cançons)</title>
-    <sub-title lang="ca">La Maria té un xaiet</sub-title>
-    <desc lang="ca">La Maria té un xaiet que la segueix a tot arreu.</desc>
-    <length units="minutes">00:02:10</length>
+  <programme start="20261222142822 +0000" channel="sx3" stop="20261222144609 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Un xoc entre hakis! En Ruffy contra en Doflamingo!</sub-title>
+    <desc lang="ca">L'atac d'en Law sembla definitiu, però el poder d'en Doflamingo és molt més gran del que preveien tant ell com en Ruffy. Quan en Doflamingo llança el seu contraatac contra en Law, en Ruffy l'atura amb un poder extraordinari!</desc>
+    <length units="minutes">00:17:47</length>
   </programme>
 </tv>
