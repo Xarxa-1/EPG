@@ -1,92 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261223103000 +0000" channel="tv3" stop="20261223135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1876</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261223220745 +0000" channel="tv3" stop="20261223233250 +0000">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor concursant amb caràcter de Barcelona</sub-title>
+    <desc lang="ca">Hi ha concursants que han deixat empremta i, en aquesta ocasió, tornen cares conegudes del Joc de Cartes que no ha coincidit entre ells: els quatre concursants amb més caràcter de Barcelona. Quatre restauradors que no es mosseguen la llengua i que defensaran el seu projecte amb la mateixa passió amb què porten els seus negocis. Els participants són la Maria Espín, de El Brau, a Sant Cugat del Vallès; l'Omar del Bar Omar i el Sergi Larregola, del Casa Blanca, a Barcelona ciutat; i el Dani de la Masia Can Guitart Vell, a Cervelló. Quatre establiments amb identitats molt diferents que hauran de superar les visites dels seus competidors i les valoracions del presentador. Les puntuacions, les crítiques i les diferents maneres d'entendre la restauració faran aflorar discrepàncies, rivalitats i algun moment de màxima tensió. Només un dels quatre concursants demostrarà que té el caràcter més fort i s'endurà la victòria del programa.</desc>
+    <length units="minutes">01:25:05</length>
   </programme>
-  <programme start="20261223135500 +0000" channel="tv3" stop="20261223143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7102</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261223233250 +0000" channel="tv3" stop="20261224004946 +0000">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">- El Millor Restaurant d'especialitat de Barcelona</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:16:56</length>
   </programme>
-  <programme start="20261223132322 +0000" channel="tv3" stop="20261223135832 +0000">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">Carme Pinós</sub-title>
-    <desc lang="ca">Premi Nacional d'Arquitectura i durant molts anys a l'ombra del seu exmarit, l'Enric Miralles, un dels millors arquitectes que hem tingut mai.  La Carme Pinós és una dona que ha obert camí. Va muntar el seu estudi en solitari quan les dones encara eren una excepció en el món de l'arquitectura. Concretament, el 1991, el mateix any en què jo vaig néixer! La seva és una història de superació. És una au fènix. Durant anys va ser oblidada. Ara, després de molts obstacles i molta perseverança, s'ha convertit en una de les nostres arquitectes més reconegudes internacionalment. Defensa que l'arquitectura és allò que dona dignitat a les persones. Un art i, alhora, una gran responsabilitat. Li interessa el paisatge, la natura i els materials que envelleixen (i per tant embelleixen amb el temps) i no els que es deterioren. Per a ella, ser arquitecta és una manera de formar part del món, la seva vida personal i professional són indiferenciables. Amb les seves paraules 'l'arquitectura no és feina, és viure.'  Creiem que és un capítol emocionant perquè la Carme es va obrir en canal i va vessar tot el que ha patit (sense llepar-se les ferides) per arribar a on ha arribat. També ha explicat coses que mai abans havia compartit. Per tot això, ens sentim molt orgulloses de donar-li aquest espai.</desc>
-    <length units="minutes">00:35:10</length>
+  <programme start="20261223225839 +0000" channel="tv3" stop="20261223235358 +0000">
+    <title lang="ca">Serrat, el noi del Poble-sec</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.</desc>
+    <length units="minutes">00:55:19</length>
   </programme>
-  <programme start="20261223135832 +0000" channel="tv3" stop="20261223142621 +0000">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">Mesura</sub-title>
-    <desc lang="ca">En aquest episodi, de l'estudi d'arquitectes Mesura, descobrim obres arquitectòniques que destaquen pels materials de km0, la sostenibilitat i la recuperació de l'artesania i les tradicions constructives catalanes.</desc>
-    <length units="minutes">00:27:49</length>
+  <programme start="20261223235358 +0000" channel="tv3" stop="20261224020950 +0000">
+    <title lang="ca">Joan Manuel Serrat. 'El vici de cantar'</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Després d'una extensa gira que l'ha dut a fer més de 70 actuacions arreu del món, Joan Manuel Serrat, 'el noi del Poble-sec', ha posat punt final a la seva carrera. El cantautor ha dit adeu als escenaris amb un concert al Palau Sant Jordi. Amb aquest recital, Serrat s'ha acomiadat després de gairebé 60 anys de carrera artística.</desc>
+    <length units="minutes">02:15:52</length>
   </programme>
-  <programme start="20261223100000 +0000" channel="tv3" stop="20261223135955 +0000">
-    <title lang="ca">Sessió de constitució de les Corts Generals</title>
-    <sub-title lang="ca">4271</sub-title>
-    <length units="minutes">03:59:55</length>
+  <programme start="20261223225103 +0000" channel="tvi" stop="20261223233633 +0000">
+    <title lang="ca">El suplent</title>
+    <sub-title lang="ca">Carme Ruscalleda</sub-title>
+    <desc lang="ca">De jove, la cuinera Carme Ruscalleda tenia una il·lusió, que era ser artista, però quan ho va dir a casa la notícia va caure com una bomba.Amb aquesta i altres confessions arrencarà la classe que els ha preparat la Carme a un grup d'alumnes del batxillerat artístic de l'escola Massana de Barcelona. Els alumnes, que esperaven una filmació amb el seu professor de filosofia, es veuran sorpresos per la visita de la millor cuinera del món.La xef s'apartarà del temari de filosofia per parlar-los de poesia, del seu estimat Maresme i, sobretot, del coratge de viure i treballar des de l'honestedat.Els joves alumnes es veuran estimulats pel seu testimoni quan estan a punt de tancar la seva la seva etapa d'institut i començar les seves carreres artístiques.</desc>
+    <length units="minutes">00:45:30</length>
   </programme>
-  <programme start="20261223103035 +0000" channel="tvi" stop="20261223135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1876</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:24:25</length>
+  <programme start="20261223233633 +0000" channel="tvi" stop="20261224003433 +0000">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Mura, un poble de cine</sub-title>
+    <desc lang="ca">Mura, un petit poble ubicat en una vall a uns 50 km de Barcelona, resisteix el pas del temps i conserva la màgia que li donen les muntanyes, les seves parets medievals i la seva petita riera. Tots aquests aspectes fan de Mura un valiosíssim plató cinematogràfic i, en els darrers anys, moltes productores han decidit rodar als seus carrers. El Marc i la Sara, dos adolescents enamorats del cinema, a partir d'un treball de recerca de l'institut, decideixen investigar sobre Mura i la relació dels seus habitants amb el món del cinema. Rodatges professionals, cineastes amateurs, animacions, projeccionistes de carrer, se'ns van descobrint a través de la mirada encuriosida d'ambdós nois.</desc>
+    <length units="minutes">00:58:00</length>
   </programme>
-  <programme start="20261223135500 +0000" channel="tvi" stop="20261223143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7102</sub-title>
-    <length units="minutes">00:35:00</length>
-  </programme>
-  <programme start="20261223120000 +0000" channel="324" stop="20261223135500 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12036</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261223220500 +0000" channel="324" stop="20261224000000 +0000">
+    <title lang="ca">Mésnit</title>
+    <sub-title lang="ca">2223</sub-title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
     <length units="minutes">01:55:00</length>
   </programme>
-  <programme start="20261223135500 +0000" channel="324" stop="20261223143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7102</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261224000000 +0000" channel="324" stop="20261224003000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12041</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261223131038 +0000" channel="esport3" stop="20261223143140 +0000">
+  <programme start="20261223230000 +0000" channel="esport3" stop="20261224003050 +0000">
     <title lang="ca">Onze</title>
-    <sub-title lang="ca">Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'</sub-title>
-    <desc lang="ca">Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
-    <length units="minutes">01:21:02</length>
+    <sub-title lang="ca">Lucho contesta Mou; 'El colegiado' i 'El consultori'</sub-title>
+    <desc lang="ca">Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.</desc>
+    <length units="minutes">01:30:50</length>
   </programme>
-  <programme start="20261223143140 +0000" channel="esport3" stop="20261223150534 +0000">
-    <title lang="ca">La frontal</title>
-    <sub-title lang="ca">El creixement exponencial del CE Vallmoll</sub-title>
-    <desc lang="ca">Fundat el 1967, després de gairebé 60 anys el club de l'Alt Camp gaudeix d'un estat de salut immillorable amb 21 equips federats i al voltant de 250 llicències sense comptar els més petits de la casa. La perla del club, el seu futbol formatiu. Arran del canvi de sorra a gespa artificial i del treball conjunt amb l'Ajuntament de Vallmoll, en 5 anys han passat de tenir 10 nens en una pista de futbol sala a 18 equips base. Durant el programa, Carles Fité entrevista el president del CE Vallmoll, Tomás De La Torre; el coordinador general, Saül Garcia; i el coordinador de Futbol 7, Albert Martínez. I a més a més, els resums dels partits del cap de setmana.</desc>
-    <length units="minutes">00:33:54</length>
+  <programme start="20261224003050 +0000" channel="esport3" stop="20261224004926 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5606</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:18:36</length>
   </programme>
-  <programme start="20261223121934 +0000" channel="sx3" stop="20261223140141 +0000">
+  <programme start="20261223215725 +0000" channel="sx3" stop="20261223233701 +0000">
     <title lang="ca">El detectiu Conan: el fantasma de Baker Street</title>
     <sub-title lang="ca">El detectiu Conan: El fantasma de Baker Street</sub-title>
     <desc lang="ca">EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
-    <length units="minutes">01:42:07</length>
+    <length units="minutes">01:39:36</length>
   </programme>
-  <programme start="20261223140141 +0000" channel="sx3" stop="20261223142428 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Esclata la ràbia! M'ho carregaré tot a les espatlles!</sub-title>
-    <desc lang="ca">En Cavendish ha de prendre una decisió difícil quan en Law, greument ferit, li suplica que el deixi enrere. Mentrestant, en Ruffy comprova que tant el Gear Second i el Gear Third no li serviran per vèncer a en Doflamingo, i decideix utilitzar una tècnica definitiva!</desc>
-    <length units="minutes">00:22:47</length>
+  <programme start="20261223233701 +0000" channel="sx3" stop="20261223235846 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Un ratpenat als brownies</sub-title>
+    <desc lang="ca">El ratpenat que ha aparegut als famosos brownies d'en Jimmy Z ha servit a en Martin i a en Chris per demostrar als seus companys que són uns animalons inofensius. Fins i tot se n'aniran a fer un vol nocturn amb ell, amb els Vestits de Poder Animal, esclar! Però atenció, perquè s'acosta una tempesta amb llamps i trons! Com s'ho faran per refugiar-se'n?!</desc>
+    <length units="minutes">00:21:45</length>
   </programme>
 </tv>
