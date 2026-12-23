@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261222233403 +0000" channel="tv3" stop="20261223003956 +0000">
-    <title lang="ca">Nits Sense ficció</title>
-    <sub-title lang="ca">- Duel a 8.000 metres</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:05:53</length>
+  <programme start="20261223040000 +0000" channel="tv3" stop="20261223050000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Augie Burr</sub-title>
+    <desc lang="ca">Aquest jove cantant barceloní, amb esforç i tenacitat, s'ha fet un lloc dins l'escena del blues i el rock'n'roll a casa nostra. Agustí Burriel es mou amb solvència dins del doo-wop i el rhythm'n'blues vocal. Ho ha fet amb formacions com els Big Jamboree o els Velvet Candles. L'acompanyen Blas Picón a la bateria, Juanma Rodríguez al contrabaix, Enma Fernández al piano, Mario Cobo a la guitarra i Big Dani Pérez al saxo tenor.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261223003956 +0000" channel="tv3" stop="20261223033605 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2222</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">02:56:09</length>
+  <programme start="20261223050000 +0000" channel="tv3" stop="20261223060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Amador/Medeiros/Galiana</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261222230157 +0000" channel="tv3" stop="20261223004208 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Barcelona, nit d'hivern</sub-title>
-    <desc lang="ca">BARCELONA NIT D'HIVERNProductores: Barcelona nit de Films, Playtime Movies, Sábado Películas i el Terrat de Produccions, 2015Director: Dani de la OrdenGuió: Eduard Sola, Daniel González i Eric NavarroDirector de fotografia: Ricard CanyellasMúsica: Joan DausàIntèrprets: David Bages (Francesc), Asunción Balaguer (Julia), Artur Busquets (Angel), Montserrat Carulla (Carme), Aina Clotet (Silvia), Andrea Compton (Lola), José Corbacho (Ernest), Laura de la Isla (Anna), Miki Esparbé (Carles), Abel Folk (Enric), Fanny Gautier (Dona francesa), David Guapo (Curro), Alexandra Jiménez (Alba), Antón Lofer (Sergio), Vicky Luengo (Olga), Roger Martín (Albert), Alex Maruny (Óscar), Alex Monner (Jordi), Jordi Pérez (Josep), Yolanda Ramos (Rosa), Fermí Reixach (Jaume), Alberto San Juan (Miguel), Bárbara Santa Cruz (Laura), Clara Segura (Fina), Cristian Valencia (Adrián), Tina Sainz (mare Laura), Mariano Venancio (Padre Laura) i Laura Yuste (Berta)Descobrirem noves històries protagonitzades per l'Adrián, un jove de trenta anys irresponsable, que organitza una festa esbojarrada per intentar recuperar la seva exnòvia; l'Oscar, de vint anys, que vol deixar-se estar de nòvies i només pensa a sortir de marxa; un rei Melcior temerari, que deixa atònits els nens i adults quan salta de la carrossa enmig de la cavalcada de Reis per seguir una misteriosa noia; la Carme, una àvia entranyable amb ganes de compartir amb la seva família el secret que porta amagat des de fa temps, i finalment, en Jaume, un avi rondinaire a qui la inesperada visita d'una jove francesa durà a recordar l'amor de la seva vida.</desc>
-    <length units="minutes">01:40:11</length>
+  <programme start="20261223044606 +0000" channel="tv3" stop="20261223051744 +0000">
+    <title lang="ca">Manicòmics</title>
+    <sub-title lang="ca">El català amb Òscar Andreu</sub-title>
+    <desc lang="ca">L'Òscar i l'Ignasi visiten Catalunya en Miniatura per analitzar la situació actual del català. Parlen amb gent que ha decidit començar a estudiar català i coneixen un dels grups de moda de la música catalana: els Flashy Ice Cream.</desc>
+    <length units="minutes">00:31:38</length>
   </programme>
-  <programme start="20261223004208 +0000" channel="tv3" stop="20261223022339 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">- Tren de nit a Lisboa</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:41:31</length>
+  <programme start="20261223051744 +0000" channel="tv3" stop="20261223053322 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Ginestà</sub-title>
+    <desc lang="ca">Els germans Pau i Júlia Serrasolsas porten quatre discos abordant l'amor dins del format d'una cançó pop. La seva trajectòria ascendent ha evolucionat de manera natural de la introspecció i l'enamorament inicial fins a la ruptura sentimental. Però com queda reflectit en el disc 'Vida meva' el retrat de l'amor després de l'amor també es pot traduir en vitalitat, pinzellades d'electrònica i ganes de colar-se a la pista de ball.  Júlia Serrasolsas – veu Pau Serrasolsas – veu i guitarra Andrea Puig – guitarres Gerard Sala – teclats Cesc Valverde – bateria  'Sota el focus' 'Espia de veritat' 'Un piset amb tu' 'El destí'  Localització: Gravat al mercat de Sant Andreu, Barcelona Data: Dissabte, 18 de maig del 2024</desc>
+    <length units="minutes">00:15:38</length>
   </programme>
-  <programme start="20261222233403 +0000" channel="tvi" stop="20261223003956 +0000">
-    <title lang="ca">Nits Sense ficció</title>
-    <sub-title lang="ca">Duel a 8.000 metres</sub-title>
-    <desc lang="ca">'Duel a 8.000 metres' una coproducció de NSN MEDIA PRODUCTIONS, RTVE, 3Cat i la Xarxa, amb el suport de l' ICEC, Generalitat de Catalunya, FEEC.L'any 2017, els alpinistes catalans Ferran Latorre i Òscar Cadiach arriben empatats a tretze dels catorze vuit mils del planeta. A Latorre li falta l'Everest; a Cadiach, el Broad Peak. Duel a 8000 metres reconstrueix la cursa per esdevenir el primer català a completar els catorze cims més alts de la Terra, una rivalitat marcada per la polèmica de l'oxigen i que és, alhora, el testimoni del nivell extraordinari de l'alpinisme català. Per sobre del duel, però, emergeix la història d'una germanor que cap cursa no pot trencar.Equip:Direcció: Raül Llimós i Àlvaro SanzGuió: Raül Llimós, Pau MitjansRealització: Àlvaro SanzProductor: Adriana Sabata i Oriol BoschProductor executiu 3Cat: David Bassa Cabanas i Silvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoDirector fotografia: Àlvaro SanzMuntatge: Aitor FustéDirectora de producció: Tatiana Iriarte SanllehíCap de producció: Lor Garcia BarrenaLingüista: Berta CreusGrafisme: Nuri Yebra© Copyright: La Xarxa de comunicació local, 3Cat, RTVE i Nsn Media - 2026</desc>
-    <length units="minutes">01:05:53</length>
+  <programme start="20261223040000 +0000" channel="tvi" stop="20261223050000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Augie Burr</sub-title>
+    <desc lang="ca">Aquest jove cantant barceloní, amb esforç i tenacitat, s'ha fet un lloc dins l'escena del blues i el rock'n'roll a casa nostra. Agustí Burriel es mou amb solvència dins del doo-wop i el rhythm'n'blues vocal. Ho ha fet amb formacions com els Big Jamboree o els Velvet Candles. L'acompanyen Blas Picón a la bateria, Juanma Rodríguez al contrabaix, Enma Fernández al piano, Mario Cobo a la guitarra i Big Dani Pérez al saxo tenor.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261223003956 +0000" channel="tvi" stop="20261223033605 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2222</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">02:56:09</length>
+  <programme start="20261223050000 +0000" channel="tvi" stop="20261223060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Amador/Medeiros/Galiana</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261222220500 +0000" channel="324" stop="20261223000000 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2222</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">01:55:00</length>
-  </programme>
-  <programme start="20261223000000 +0000" channel="324" stop="20261223003000 +0000">
+  <programme start="20261223010000 +0000" channel="324" stop="20261223060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12032</sub-title>
+    <sub-title lang="ca">12033</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261222230000 +0000" channel="esport3" stop="20261223003142 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'</sub-title>
-    <desc lang="ca">Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.</desc>
-    <length units="minutes">01:31:42</length>
+  <programme start="20261223060000 +0000" channel="324" stop="20261223080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12034</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261223003142 +0000" channel="esport3" stop="20261223005030 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5605</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:18:48</length>
+  <programme start="20261223044233 +0000" channel="esport3" stop="20261223062429 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">- Patrioti Levice-FIATC Girona / Fiba Europe Cup / J10</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:41:56</length>
   </programme>
-  <programme start="20261222233100 +0000" channel="sx3" stop="20261222235245 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Bandits emmascarats</sub-title>
-    <desc lang="ca">Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!</desc>
-    <length units="minutes">00:21:45</length>
+  <programme start="20261223062429 +0000" channel="esport3" stop="20261223065728 +0000">
+    <title lang="ca">La frontal</title>
+    <sub-title lang="ca">El creixement exponencial del CE Vallmoll</sub-title>
+    <desc lang="ca">Fundat el 1967, després de gairebé 60 anys el club de l'Alt Camp gaudeix d'un estat de salut immillorable amb 21 equips federats i al voltant de 250 llicències sense comptar els més petits de la casa. La perla del club, el seu futbol formatiu. Arran del canvi de sorra a gespa artificial i del treball conjunt amb l'Ajuntament de Vallmoll, en 5 anys han passat de tenir 10 nens en una pista de futbol sala a 18 equips base. Durant el programa, Carles Fité entrevista el president del CE Vallmoll, Tomás De La Torre; el coordinador general, Saül Garcia; i el coordinador de Futbol 7, Albert Martínez. I a més a més, els resums dels partits del cap de setmana.</desc>
+    <length units="minutes">00:32:59</length>
   </programme>
-  <programme start="20261222235245 +0000" channel="sx3" stop="20261223001344 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">L'efecte dragó</sub-title>
-    <desc lang="ca">Mentre en Martin i en Chris estudien el secret del dragó per caminar damunt d'una superfície tan fina com el vidre, en Zach ha aprofitat per robar-los el miniaturitzador i els ha tancat a tots dins d'un terrari. L'única manera que tenen de sortir-ne és fent servir l'efecte dragó, que fins i tot utilitzen les càrregues elèctriques per aferrar-se!</desc>
-    <length units="minutes">00:20:59</length>
+  <programme start="20261223045146 +0000" channel="sx3" stop="20261223050316 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La promesa d'en Basile</sub-title>
+    <desc lang="ca">Per completar l'herbari d'en Casimir, demà, la Guineta, els bessons i la Castina li han de portar una fulla que tingui alguna cosa especial. En Basile li promet a la seva filla que al matí l'anirà a buscar al cau i tots dos buscaran la fulla més maca del bosc. Però després, en Pinxo li recorda a la Guineta totes les vegades que en Basile s'ha oblidat de les seves promeses.</desc>
+    <length units="minutes">00:11:30</length>
+  </programme>
+  <programme start="20261223050316 +0000" channel="sx3" stop="20261223051445 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Esperit d'equip</sub-title>
+    <desc lang="ca">Cada any la canalla del bosc competeix al campionat entre caus, uns jocs en què han de superar una sèrie de proves. Però només hi pot haver un representant per cada cau, i això crea un conflicte a la família Teixó-Guineu, ja que tant sí com no hi volen participar els dos grans, en Pinxo i la Guineta, un teixó i una guineu.</desc>
+    <length units="minutes">00:11:29</length>
   </programme>
 </tv>
