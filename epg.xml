@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261223220745 +0000" channel="tv3" stop="20261223233250 +0000">
-    <title lang="ca">Joc de cartes</title>
-    <sub-title lang="ca">El millor concursant amb caràcter de Barcelona</sub-title>
-    <desc lang="ca">Hi ha concursants que han deixat empremta i, en aquesta ocasió, tornen cares conegudes del Joc de Cartes que no ha coincidit entre ells: els quatre concursants amb més caràcter de Barcelona. Quatre restauradors que no es mosseguen la llengua i que defensaran el seu projecte amb la mateixa passió amb què porten els seus negocis. Els participants són la Maria Espín, de El Brau, a Sant Cugat del Vallès; l'Omar del Bar Omar i el Sergi Larregola, del Casa Blanca, a Barcelona ciutat; i el Dani de la Masia Can Guitart Vell, a Cervelló. Quatre establiments amb identitats molt diferents que hauran de superar les visites dels seus competidors i les valoracions del presentador. Les puntuacions, les crítiques i les diferents maneres d'entendre la restauració faran aflorar discrepàncies, rivalitats i algun moment de màxima tensió. Només un dels quatre concursants demostrarà que té el caràcter més fort i s'endurà la victòria del programa.</desc>
-    <length units="minutes">01:25:05</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <programme start="20261224040000 +0000" channel="tv3" stop="20261224050039 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Dani Nel·lo</sub-title>
+    <desc lang="ca">Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
+    <length units="minutes">01:00:39</length>
   </programme>
-  <programme start="20261223233250 +0000" channel="tv3" stop="20261224004946 +0000">
-    <title lang="ca">Joc de cartes</title>
-    <sub-title lang="ca">- El Millor Restaurant d'especialitat de Barcelona</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:16:56</length>
+  <programme start="20261224050039 +0000" channel="tv3" stop="20261224060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Benavent/Bonell</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">00:59:21</length>
   </programme>
-  <programme start="20261223225839 +0000" channel="tv3" stop="20261223235358 +0000">
-    <title lang="ca">Serrat, el noi del Poble-sec</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.</desc>
-    <length units="minutes">00:55:19</length>
+  <programme start="20261224041617 +0000" channel="tv3" stop="20261224050242 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La llanterna</sub-title>
+    <desc lang="ca">Recordeu el dia de l'apagada general? Hi havia dues opcions: tenir una espelma o una llanterna. Quantes vegades heu anat a les fosques perquè us feia mandra canviar les piles de la llanterna? Un dia parlarem de l'espelma, però aquest capítol el dediquem a la llanterna. Ens visita l'Àlex Auger, un savi per conèixer però molt boig, perquè practica 'wingsuit': salt amb vestit d'ales. Un home ocell, per entendre'ns. I boig, molt boig. A 'Històries per passejar el gos' anem al 1770, a la massacre de Boston, amb la Coco, que viu allà mateix.</desc>
+    <length units="minutes">00:46:25</length>
   </programme>
-  <programme start="20261223235358 +0000" channel="tv3" stop="20261224020950 +0000">
-    <title lang="ca">Joan Manuel Serrat. 'El vici de cantar'</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Després d'una extensa gira que l'ha dut a fer més de 70 actuacions arreu del món, Joan Manuel Serrat, 'el noi del Poble-sec', ha posat punt final a la seva carrera. El cantautor ha dit adeu als escenaris amb un concert al Palau Sant Jordi. Amb aquest recital, Serrat s'ha acomiadat després de gairebé 60 anys de carrera artística.</desc>
-    <length units="minutes">02:15:52</length>
+  <programme start="20261224050242 +0000" channel="tv3" stop="20261224053425 +0000">
+    <title lang="ca">Manicòmics</title>
+    <sub-title lang="ca">Res en concret amb Andrés Fajngold</sub-title>
+    <desc lang="ca">L'Andrés convida l'Ignasi a parlar de tot i de res mentre estenen roba. Visiten el Santuari de Puiggraciós i les monges que hi viuen per conèixer el seu estil de vida. Per acabar, l'Ignasi proposa a l'Andrés un pla ple d'adrenalina.</desc>
+    <length units="minutes">00:31:43</length>
   </programme>
-  <programme start="20261223225103 +0000" channel="tvi" stop="20261223233633 +0000">
-    <title lang="ca">El suplent</title>
-    <sub-title lang="ca">Carme Ruscalleda</sub-title>
-    <desc lang="ca">De jove, la cuinera Carme Ruscalleda tenia una il·lusió, que era ser artista, però quan ho va dir a casa la notícia va caure com una bomba.Amb aquesta i altres confessions arrencarà la classe que els ha preparat la Carme a un grup d'alumnes del batxillerat artístic de l'escola Massana de Barcelona. Els alumnes, que esperaven una filmació amb el seu professor de filosofia, es veuran sorpresos per la visita de la millor cuinera del món.La xef s'apartarà del temari de filosofia per parlar-los de poesia, del seu estimat Maresme i, sobretot, del coratge de viure i treballar des de l'honestedat.Els joves alumnes es veuran estimulats pel seu testimoni quan estan a punt de tancar la seva la seva etapa d'institut i començar les seves carreres artístiques.</desc>
-    <length units="minutes">00:45:30</length>
+  <programme start="20261224040000 +0000" channel="tvi" stop="20261224050039 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Dani Nel·lo</sub-title>
+    <desc lang="ca">Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
+    <length units="minutes">01:00:39</length>
   </programme>
-  <programme start="20261223233633 +0000" channel="tvi" stop="20261224003433 +0000">
-    <title lang="ca">Documental</title>
-    <sub-title lang="ca">Mura, un poble de cine</sub-title>
-    <desc lang="ca">Mura, un petit poble ubicat en una vall a uns 50 km de Barcelona, resisteix el pas del temps i conserva la màgia que li donen les muntanyes, les seves parets medievals i la seva petita riera. Tots aquests aspectes fan de Mura un valiosíssim plató cinematogràfic i, en els darrers anys, moltes productores han decidit rodar als seus carrers. El Marc i la Sara, dos adolescents enamorats del cinema, a partir d'un treball de recerca de l'institut, decideixen investigar sobre Mura i la relació dels seus habitants amb el món del cinema. Rodatges professionals, cineastes amateurs, animacions, projeccionistes de carrer, se'ns van descobrint a través de la mirada encuriosida d'ambdós nois.</desc>
-    <length units="minutes">00:58:00</length>
+  <programme start="20261224050039 +0000" channel="tvi" stop="20261224060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Benavent/Bonell</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">00:59:21</length>
   </programme>
-  <programme start="20261223220500 +0000" channel="324" stop="20261224000000 +0000">
-    <title lang="ca">Mésnit</title>
-    <sub-title lang="ca">2223</sub-title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="minutes">01:55:00</length>
-  </programme>
-  <programme start="20261224000000 +0000" channel="324" stop="20261224003000 +0000">
+  <programme start="20261224010000 +0000" channel="324" stop="20261224060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12041</sub-title>
+    <sub-title lang="ca">12042</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261223230000 +0000" channel="esport3" stop="20261224003050 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Lucho contesta Mou; 'El colegiado' i 'El consultori'</sub-title>
-    <desc lang="ca">Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.</desc>
-    <length units="minutes">01:30:50</length>
+  <programme start="20261224060000 +0000" channel="324" stop="20261224080000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12043</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261224003050 +0000" channel="esport3" stop="20261224004926 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5606</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:18:36</length>
+  <programme start="20261224040439 +0000" channel="esport3" stop="20261224054535 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Cadí La Seu-Spar Girona / Lliga / J14</sub-title>
+    <desc lang="ca">Els dos equips catalans de la màxima categoria femenina del bàsquet estatal estan empatats a la classificació amb 6 victòries i 7 derrotes.</desc>
+    <length units="minutes">01:40:56</length>
   </programme>
-  <programme start="20261223215725 +0000" channel="sx3" stop="20261223233701 +0000">
-    <title lang="ca">El detectiu Conan: el fantasma de Baker Street</title>
-    <sub-title lang="ca">El detectiu Conan: El fantasma de Baker Street</sub-title>
-    <desc lang="ca">EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?</desc>
-    <length units="minutes">01:39:36</length>
+  <programme start="20261224054535 +0000" channel="esport3" stop="20261224061940 +0000">
+    <title lang="ca">Pitch&amp;Cat</title>
+    <sub-title lang="ca">El pitch&amp;putt davant del repte del canvi climàtic</sub-title>
+    <desc lang="ca">Els forts aiguats de principis d'octubre van posar a prova els camps de Pitch &amp; Putt de Sant Cebrià i Vallromanes amb importants destrosses a les instal·lacions. A través dels testimonis dels seus responsables, descobrim com van afrontar els treballs de recuperació i els reptes que planteja el canvi climàtic per garantir el futur i la sostenibilitat d'aquestes instal·lacions esportives.</desc>
+    <length units="minutes">00:34:05</length>
   </programme>
-  <programme start="20261223233701 +0000" channel="sx3" stop="20261223235846 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Un ratpenat als brownies</sub-title>
-    <desc lang="ca">El ratpenat que ha aparegut als famosos brownies d'en Jimmy Z ha servit a en Martin i a en Chris per demostrar als seus companys que són uns animalons inofensius. Fins i tot se n'aniran a fer un vol nocturn amb ell, amb els Vestits de Poder Animal, esclar! Però atenció, perquè s'acosta una tempesta amb llamps i trons! Com s'ho faran per refugiar-se'n?!</desc>
-    <length units="minutes">00:21:45</length>
+  <programme start="20261224044843 +0000" channel="sx3" stop="20261224050013 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Una caminada amb en Basile</sub-title>
+    <desc lang="ca">En Pinxo, la Guineta i pare d'ella, en Basile, van a fer una caminada pel bosc. En Basile els promet que els ensenyarà una gran sorpresa. I en Pinxo comença a fer volar coloms, fins al punt que s'imagina coses impossibles de fer. Tot i així es queda bocabadat davant de la sorpresa que els ha preparat en Basile.</desc>
+    <length units="minutes">00:11:30</length>
+  </programme>
+  <programme start="20261224050013 +0000" channel="sx3" stop="20261224051143 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Una nit fora de casa</sub-title>
+    <desc lang="ca">En Martís convida en Pinxo a dormir a casa seva per veure la nit de les llumetes, però abans en Pinxo ha de demanar permís al seu pare. Normalment aquestes coses les demana a la Marguerite, però justament avui ella no és a casa i l'Edmond està de molt mal humor, perquè ha trobat unes lleixes de casa plenes de corcs.</desc>
+    <length units="minutes">00:11:30</length>
   </programme>
 </tv>
