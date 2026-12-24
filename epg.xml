@@ -1,87 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261224103000 +0000" channel="tv3" stop="20261224135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1877</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:25:00</length>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261224220810 +0000" channel="tv3" stop="20261224235034 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Cor de rock</sub-title>
+    <desc lang="ca">COR DE ROCK 'Choeur de rockers'Direcció: Luc Bricault, Ida TecherGuió: Julie Manoukian, Ida Techer, Nemo LenoProducció: Les Films Du Premier, France 3 Cinéma, Orange Cinéma Séries, France TV, Pictanovo, Région Hauts-de-FranceAny: 2022Durada: 91País: FrançaMúsica: Mateï BratescotFotografia: Patrick BlossierIntèrprets: Mathilde Seigner, Bernard Le Coq, Anne Benoît, Andrea Ferréol, Brigitte Roüan, Myriam Boyer, Armelle Deutsch, Guillaume Marquet, Patrick Rocca, Yan Gorodetzky, Cédric Le Maoût, Samir Arab, Kelyan Kezbari, Guillaume Zeller, Benoît Julliard, Roxane Barazzuol, Nicolas Wanczycki, Zoé Garcia, Louis Berthélémy, Annette Lowcay, Denis Duval, Sarah Afchain, François Godart, Chloé Simoneau, Nathalie Manceau, Yves Marmion, Jocelyne Aubert, Francine Cambier, Annie Cordonnier, José DeswarteL'Alex, una cantant amb poca fortuna a la seva carrera, accepta una peculiar feina: assajar cançons infantils amb un grup de persones jubilades. Descobreix que només somien una cosa: cantar rock.</desc>
+    <length units="minutes">01:42:24</length>
   </programme>
-  <programme start="20261224135500 +0000" channel="tv3" stop="20261224143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7103</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261224235034 +0000" channel="tv3" stop="20261225012923 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">- Bessons, però no gaire</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:38:49</length>
   </programme>
-  <programme start="20261224133516 +0000" channel="tv3" stop="20261224140116 +0000">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">Eva Franch</sub-title>
-    <desc lang="ca">En aquest capítol conclusiu que planteja si cal construir més o no i de quina manera podem créixer en un context d'emergència climàtica.  Com sabeu, soc una arquitecta que va decidir no construir. I és que l'arquitectura va molt més enllà de dissenyar i construir edificis. L'arquitectura és cultura, pensament. Reflexionar, experimentar. Donar resposta als reptes de present i futur. Formo part d'una generació d'arquitectes que en acabar la carrera va topar de front amb els efectes de la bombolla immobiliària i l'especulació. I amb els deliris de l'arquitectura de l'espectacle i els arquitectes estrella, que feien edificis faraònics, fora de lloc i de pressupost, sense tenir en compte les necessitats reals de la gent. Per sort, som moltíssims els que no hem volgut formar part d'això. És francament esperançador veure com molts joves arquitectes estan apostant per una arquitectura més conscient i innovadora, amb les persones i el planeta al centre, com hem comprovat a Animals arquitectes.  'En el meu cas, no construeixo per ètica -perquè no volia construir de qualsevol manera- i perquè m'apassiona la vessant cultural de l'arquitectura. La teoria, la investigació i la divulgació. I evidentment no soc l'única!'L'Eva Franch és una arquitecta, comissària i professora de renom internacional que, venint del Delta de l'Ebre, ha acabat dirigint centres de prestigi com l'AA de Londres, Storefront for Art and Architecture a Nova York o el Festival Model Barcelona. Amb ella, assegudes enmig d'unes muscleres, parlem de totes aquestes qüestions, del nostre territori i del futur que ens agradaria imaginar. Amb la voluntat de transmetre que l'arquitectura no és només els edificis que veiem pel carrer; és ciutat, societat, natura, cultura. Una manera més d'entendre i canviar el món.</desc>
-    <length units="minutes">00:26:00</length>
+  <programme start="20261224230537 +0000" channel="tv3" stop="20261224233440 +0000">
+    <title lang="ca">Plats bruts</title>
+    <sub-title lang="ca">Tinc un dia normal</sub-title>
+    <desc lang="ca">El Lopes i el David es troben que les famílies respectives tenen plans per celebrar el Nadal que no els inclouen a ells. Decideixen que passaran de les festes i que faran que el Nadal sigui un dia normal. Per la seva part, el Ramon i la Mercedes juguen al mateix número de loteria. L'Emma té una feina de missatgeria per repartir regals de Nadal, però, com que es posa malalta, demana a la Carbonell que la substitueixi.Actors convidats: Pau Miró i Glòria Casas</desc>
+    <length units="minutes">00:29:03</length>
   </programme>
-  <programme start="20261224140116 +0000" channel="tv3" stop="20261224144822 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La xixa</sub-title>
-    <desc lang="ca">El capítol d'avui el dediquem a la xixa. No ens pregunteu el motiu. Sempre està bé dedicar capítols a nínxols de mercat per on tots hem passat en algun moment de la nostra vida (sovint per voler semblar més interessants del que realment som). Xerrem i gaudim d'un dels cantautors més importants del país: Lluís Llach. I puja a l'escenari de 'La Renaixença' per cantar-nos un dels seus temes amb Arnau Tordera i Laia Glück. Sortim a passejar amb la IA per la cacera del lleopard de Panar, l'any 1918 a l'Índia.</desc>
-    <length units="minutes">00:47:06</length>
+  <programme start="20261224233440 +0000" channel="tv3" stop="20261225012454 +0000">
+    <title lang="ca">Missa del gall</title>
+    <sub-title lang="ca">Missa del Gall 2026</sub-title>
+    <desc lang="ca">Poble apassionat per fer el bé, missatgers del Déu que ens estima, reconeguem la nostra dignitat de cristians, mentre esperem que es manifesti plenament en nosaltres la glòria de Jesucrist. I que el nostre cant, en la santa i plàcida nit i al llarg de la vida, glorifiqui Déu. Que aporti, també, als homes, estimats pel Senyor i redimits per Jesucrist, la pau que conscientment o sense saber-ho anhelen.</desc>
+    <length units="minutes">01:50:14</length>
   </programme>
-  <programme start="20261224103003 +0000" channel="tvi" stop="20261224135500 +0000">
-    <title lang="ca">Tot es mou</title>
-    <sub-title lang="ca">1877</sub-title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="minutes">03:24:57</length>
+  <programme start="20261224220415 +0000" channel="tvi" stop="20261224232007 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Cantant pels terrats</sub-title>
+    <desc lang="ca">CANTANDO EN LAS AZOTEASProductora: Inicia FilmsAmb la participació de l'ICAA, l'ICEC, TV3 i la col·laboració de l'Institut Ramon LlullDirecció: Enric RibesGuió: Xenia PuiggrósDirecció fotografia: Anna Franquesa SolanoIntèrprets: Eduardo Rondón (Gilda Love) i Chloe Romero (Chloe)SinopsiGilda Love / Eduardo (95) és l'últim transformista del barri xinès de Barcelona que sobreviu amb una petita pensió mentre continua actuant als escenaris.Les seves prioritats es veuran alterades amb l'arribada de la Chloe (2) i de la seva mare, la Hanna (25) amb les quals tindrà l'oportunitat de formar la família que mai ha tingut.</desc>
+    <length units="minutes">01:15:52</length>
   </programme>
-  <programme start="20261224135500 +0000" channel="tvi" stop="20261224143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7103</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261224232007 +0000" channel="tvi" stop="20261225005237 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Al costat de casa</sub-title>
+    <desc lang="ca">AL COSTAT DE CASAProductores: Bausan Films, SL i Afrodita Audiovisual, 2015Director: Eduard CortésGuió: Eduard Cortés i Piti EspañolDirector de fotografia: David OmedesMúsica: Sílvia Pérez CruzIntèrprets: Sílvia Pérez Cruz (Sonia), Lluís Homar (Tomás), Adriana Ozores (Mercedes), Iván Massagué (Dani), Manuel Morón (Martín), Ivan Benet (Jaime), Oriol Vila (Pablo), Montserrat Morillo (Lucia), Anna Barrachina (Ana) , Asunción Planas (Patty), Marta Domingo (Laura), Pepo Blasco (sense sostre) i Victoria Pagès (Directora)La Sonia és una jove de 30 anys que, després de perdre la feina, no pot fer front al pagament de la hipoteca, per la qual cosa és desnonada. Sense sostre i amb una filla de deu anys, es veu obligada a tornar a casa dels pares. La crisi, la frustració i el sentiment de fracàs fan que la vida familiar estigui plena de tensions. La situació arribarà al límit quan el banc li continuï reclamant a la Sonia bona part del deute, amenaçant-la d'embargar el pis dels seus pares si no la paga, perquè li van avalar la hipoteca.</desc>
+    <length units="minutes">01:32:30</length>
   </programme>
-  <programme start="20261224120000 +0000" channel="324" stop="20261224135500 +0000">
+  <programme start="20261224230000 +0000" channel="324" stop="20261225003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12045</sub-title>
+    <sub-title lang="ca">12050</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:55:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261224135500 +0000" channel="324" stop="20261224143000 +0000">
-    <title lang="ca">Telenotícies comarques</title>
-    <sub-title lang="ca">7103</sub-title>
-    <length units="minutes">00:35:00</length>
+  <programme start="20261225003000 +0000" channel="324" stop="20261225010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12051</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261224125937 +0000" channel="esport3" stop="20261224142857 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Lucho contesta Mou; 'El colegiado' i 'El consultori'</sub-title>
-    <desc lang="ca">Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.</desc>
-    <length units="minutes">01:29:20</length>
+  <programme start="20261224224226 +0000" channel="esport3" stop="20261224234850 +0000">
+    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
+    <sub-title lang="ca">L'Àliga vola</sub-title>
+    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
+    <length units="minutes">01:06:24</length>
   </programme>
-  <programme start="20261224142857 +0000" channel="esport3" stop="20261224145631 +0000">
-    <title lang="ca">Top gols La Lliga</title>
-    <sub-title lang="ca">Jornada 17</sub-title>
-    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <length units="minutes">00:27:34</length>
+  <programme start="20261224234850 +0000" channel="esport3" stop="20261225004245 +0000">
+    <title lang="ca">Toni Bou</title>
+    <sub-title lang="ca">Els 40 de Toni Bou</sub-title>
+    <desc lang="ca">Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
+    <length units="minutes">00:53:55</length>
   </programme>
-  <programme start="20261224135646 +0000" channel="sx3" stop="20261224141932 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Ruffy! Posa tota l'ànima en el Bazuca Lleó!</sub-title>
-    <desc lang="ca">En Ruffy aconsegueix contrarestar els atacs d'en Doflamingo amb el Gear Fourth! Però l'energia que requereix mantenir el Gear Fourth li passa factura. Aconseguirà el Barret de Palla derrotar finalment a en Doflamingo?</desc>
-    <length units="minutes">00:22:46</length>
+  <programme start="20261224220009 +0000" channel="sx3" stop="20261224234259 +0000">
+    <title lang="ca">El detectiu Conan: El perseguidor negre</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">EL DETECTIU CONAN: EL PERSEGUIDOR NEGRE 'Meitantei Conan: Shikkoku no Chaser'Direcció: Yasuichiro YamamotoGuió: Kazunari KouchiProducció: NTVAny: 2009Durada: 107País: JapóMúsica: Katsuo OnoFotografia: AnimacióUn nombrós grup de policies es reuneix a Tòquio per tractar d'esbrinar qui hi ha darrere d'una onada de crims. El Detectiu Conan també és cridat a la reunió i descobreix que un membre de l'organització criminal d'Els Homes de Negre vol robar un disc de memòria amb informació sobre el cas.</desc>
+    <length units="minutes">01:42:50</length>
   </programme>
-  <programme start="20261224141932 +0000" channel="sx3" stop="20261224143637 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Les flames del rei drac! Protegiu la vida d'en Ruffy!</sub-title>
-    <desc lang="ca">El poder del Gear Fourth ha deixat en Ruffy completament esgotat, ara ha de descansar abans de poder tornar a utilitzar el seu haki, per sort, els gladiadors del coliseu intenten mantenir a ratlla en Doflamingo mentre en Ruffy es recupera. En Sabo intervé en un moment crucial per protegir el seu germà!</desc>
-    <length units="minutes">00:17:05</length>
+  <programme start="20261224234259 +0000" channel="sx3" stop="20261225000444 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Col·lecció de rapinyaires</sub-title>
+    <desc lang="ca">Mentre en Chris i en Martin estan intentant fer un inventari de tots els rapinyaires que coneixen, en Gormand, el xef més creatiu del món, segons ell, esclar, s'acaba d'inventar un nou plat: rapinyaire rostit. Primer capturarà totes les espècies del món per descobrir quin és el més deliciós i, tot seguit, es farà famós! Això si no l'hi impedeix l'Equip Kratt, evidentment!</desc>
+    <length units="minutes">00:21:45</length>
   </programme>
 </tv>
