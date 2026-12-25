@@ -1,13 +1,10 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
@@ -15,75 +12,76 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261225120017 +0000" channel="tv3" stop="20261225134856 +0000">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">Concert d'homenatge a Pau Casals</sub-title>
-    <desc lang="ca">Amb motiu del 150è aniversari del naixement de Pau Casals, el Palau de la Música Catalana inaugura la temporada 2026-27 amb un homenatge a una de les figures més universals de la cultura catalana i al seu compromís amb la pau i la fraternitat.  El violoncel·lista Pablo Ferrández, el Quartet Casals, l'Orfeó Català, l'Escolania de Montserrat i l'Orquestra Simfònica del Vallès, sota la direcció de Xavier Puig, protagonitzen un recorregut musical per les diferents facetes de Casals com a intèrpret, compositor i humanista.  Amb obres de Bach, Schubert i del mateix Casals, i l'emblemàtica nadala 'El cant dels ocells', el concert culmina amb l''Oda a l'alegria' de la Novena Simfonia de Beethoven, interpretada en català en la traducció de Joan Maragall. Un cant a la concòrdia i a la força de la música com a llenguatge universal de pau.</desc>
-    <length units="minutes">01:48:39</length>
-  </programme>
-  <programme start="20261225134856 +0000" channel="tv3" stop="20261225143000 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="minutes">00:41:04</length>
-  </programme>
-  <programme start="20261225133522 +0000" channel="tv3" stop="20261225142754 +0000">
-    <title lang="ca">El Bulli, l'últim vals</title>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <programme start="20261225220645 +0000" channel="tv3" stop="20261225235157 +0000">
+    <title lang="ca">Teatre</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">El 30 de juliol de 2011, el Bulli -guanyador durant cinc edicions del guardó a millor restaurant del món- va tancar les seves portes per convertir-se, el 2014, en Fundació. El seu xef, Ferran Adrià, va servir un últim i espectacular sopar, acompanyat dels qui avui són els millors xefs del món i que en els darrers anys han passat a elBulli; René Redzepi (Noma), Joan Roca (El Celler de Can Roca), Andoni Luis Aduriz (Mugaritz), Grand Achat (Alinea), Massimo Bottura (Osteria Francescana) i José Andrés (Think Food Group).</desc>
-    <length units="minutes">00:52:32</length>
+    <length units="minutes">01:45:12</length>
   </programme>
-  <programme start="20261225142754 +0000" channel="tv3" stop="20261225152718 +0000">
-    <title lang="ca">Els Pets: Bon dia, joves!</title>
+  <programme start="20261225235157 +0000" channel="tv3" stop="20261226012914 +0000">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">- Escape Room</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:37:17</length>
+  </programme>
+  <programme start="20261225220415 +0000" channel="tv3" stop="20261225233340 +0000">
+    <title lang="ca">Eugenio</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Són l'únic grup que perviu en actiu del famós boom del rock català dels anys 80, amb més de tretze discos d'estudi i 20 intenses gires en directe. La seva carrera musical és, també, la banda sonora de tres generacions. 'Els Pets: bon dia, joves' recorre la petja emocional d'una de les bandes més carismàtiques del país.</desc>
-    <length units="minutes">00:59:24</length>
+    <desc lang="ca">'EUGENIO' (2018), una producció de REC Videoproduccions, en coproducció amb TVE i Televisió de Catalunya, amb la col·laboració del Departament de Cultura de la Generalitat de Catalunya.Milions de persones de diverses generacions van riure amb els seus acudits. Tenia classe, un estil únic i una gran popularitat. No obstant, la mort prematura de la seva dona Conchita, peça clau en el seu èxit professional, va ser el punt d'inflexió que va marcar la seva vida. Es va apoderar d'ell una tristesa que el va portar a una espiral autodestructiva de la qual no va saber escapar. Dues dècades després de la seva mort, per primer cop, la seva família i els amics expliquen com va ser la vida d'Eugenio.Direcció: Xavier Baig i Jordi RoviraGuió: Òscar Moreno i Jordi RoviraRealització, fotografia i muntatge: Xavier BaigProductor: Xavier Baig i Òscar MorenoProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Elisa PlazaLingüista: Dolors SenserrichGrafisme: Xavier Dávila</desc>
+    <length units="minutes">01:29:25</length>
   </programme>
-  <programme start="20261225120017 +0000" channel="tvi" stop="20261225134856 +0000">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">Concert d'homenatge a Pau Casals</sub-title>
-    <desc lang="ca">Amb motiu del 150è aniversari del naixement de Pau Casals, el Palau de la Música Catalana inaugura la temporada 2026-27 amb un homenatge a una de les figures més universals de la cultura catalana i al seu compromís amb la pau i la fraternitat.  El violoncel·lista Pablo Ferrández, el Quartet Casals, l'Orfeó Català, l'Escolania de Montserrat i l'Orquestra Simfònica del Vallès, sota la direcció de Xavier Puig, protagonitzen un recorregut musical per les diferents facetes de Casals com a intèrpret, compositor i humanista.  Amb obres de Bach, Schubert i del mateix Casals, i l'emblemàtica nadala 'El cant dels ocells', el concert culmina amb l''Oda a l'alegria' de la Novena Simfonia de Beethoven, interpretada en català en la traducció de Joan Maragall. Un cant a la concòrdia i a la força de la música com a llenguatge universal de pau.</desc>
-    <length units="minutes">01:48:39</length>
+  <programme start="20261225233340 +0000" channel="tv3" stop="20261226000405 +0000">
+    <title lang="ca">Recordant Eugeni</title>
+    <sub-title lang="ca">1</sub-title>
+    <length units="minutes">00:30:25</length>
   </programme>
-  <programme start="20261225134856 +0000" channel="tvi" stop="20261225143000 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="minutes">00:41:04</length>
+  <programme start="20261225220849 +0000" channel="tvi" stop="20261225235157 +0000">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">1</sub-title>
+    <length units="minutes">01:43:08</length>
   </programme>
-  <programme start="20261225120000 +0000" channel="324" stop="20261225143000 +0000">
+  <programme start="20261225235157 +0000" channel="tvi" stop="20261226012914 +0000">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">Escape Room</sub-title>
+    <desc lang="ca">Dues parelles d'amics de tota la vida, queden per fer un escape room (el joc de moda del moment) al barri d'Hostafrancs on recentment s'ha trobat, en un contenidor, el cadàver d'un home esquarterat... Els quatre amics es pensen que els espera un joc divertit per passar l'estona, posar a prova la seva intel·ligència i riure una miqueta. Però tan bon punt la porta de l'habitació es tanca hermèticament al seu darrere i comença el compte enrere, comencen a passar coses estranyes. Sortir d'aquell escape room no serà gens fàcil, i el joc es convertirà en un infern que posarà a prova la seva amistat fins a límits insospitats. Encara que no ho sembli això és una comèdia... una comèdia de por! Direcció: JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWEGIntèrprets: JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA, SL</desc>
+    <length units="minutes">01:37:17</length>
+  </programme>
+  <programme start="20261225230000 +0000" channel="324" stop="20261226003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12054</sub-title>
+    <sub-title lang="ca">12059</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261225143000 +0000" channel="324" stop="20261225163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7430</sub-title>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261226003000 +0000" channel="324" stop="20261226010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12060</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261225125641 +0000" channel="esport3" stop="20261225140355 +0000">
-    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
-    <sub-title lang="ca">L'Àliga vola</sub-title>
-    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
-    <length units="minutes">01:07:14</length>
+  <programme start="20261225230046 +0000" channel="esport3" stop="20261225235432 +0000">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Un Onze de Cine</sub-title>
+    <desc lang="ca">Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
+    <length units="minutes">00:53:46</length>
   </programme>
-  <programme start="20261225140355 +0000" channel="esport3" stop="20261225145938 +0000">
-    <title lang="ca">Més enllà de les muntanyes</title>
+  <programme start="20261225235432 +0000" channel="esport3" stop="20261226003017 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</sub-title>
+    <desc lang="ca">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
+    <length units="minutes">00:35:45</length>
+  </programme>
+  <programme start="20261225224301 +0000" channel="sx3" stop="20261225234327 +0000">
+    <title lang="ca">El món prodigiós. Nova York, herois units</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.</desc>
-    <length units="minutes">00:55:43</length>
+    <desc lang="ca">EL MÓN PRODIGIÓS: NOVA YORK, HEROIS UNITS (Miraculous World: New York – les héros unis)Direcció: Thomas AstrucGuió: Thomas Astruc, Nicky Baker, Matthieu Choquet, Mélanie Duval, Fred Lenoir, Sébastien Thibaudeau. Diàlegs:: Cindy MorrowProducció: Zagtoon, Method Animation, SAMG Animation, Toei AnimationPaís: FrançaAny: 2020Durada: 52 minFotografia: AnimacióMúsica: Matteo LocasciulliIntèrprets: AnimacióEn aquest episodi especial de Ladybug i el Gat Noir, els nostres herois es desplacen a Nova York amb motiu d'una trobada de germanor entre alumnes francesos i americans, i allà hauran de col·laborar amb els superherois dels Estats Units per desfer, un cop més, els plans del malvat Esfinx, que segueix buscant prodigis perduts a tots els racons del món.</desc>
+    <length units="minutes">01:00:26</length>
   </programme>
-  <programme start="20261225133949 +0000" channel="sx3" stop="20261225134629 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Tot nevat</sub-title>
-    <desc lang="ca">Avui en Shaun, en Bitzer i companyia s'han despertat i s'han trobat tota la granja recoberta de neu. De seguida ha començat la guerra de boles de neu, les corredisses, les rialles, la diversió... Avui és un dia fantàstic per a tothom, menys per al granger, que s'ha quedat tancat dins de la granja i està fent les mil i una per intentar sortir-ne!</desc>
-    <length units="minutes">00:06:40</length>
-  </programme>
-  <programme start="20261225134629 +0000" channel="sx3" stop="20261225135229 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Bon Nadal al corral!</sub-title>
-    <desc lang="ca">Quan en Shaun descobreix que el granger passarà el Nadal tot sol, decideix reunir tots els animals per donar-li una sorpresa que no oblidarà mai. Es passaran tota la nit decorant la granja perquè quan el granger es desperti pugui celebrar un Nadal d'allò més màgic. Serà una nit molt llarga, però la il·lusió de veure el granger content és el que compta!</desc>
-    <length units="minutes">00:06:00</length>
+  <programme start="20261225234327 +0000" channel="sx3" stop="20261226000513 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Els tèrmits contra les llengües</sub-title>
+    <desc lang="ca">L'Aviva i la Koki, que avui no tenen el dia, han tingut un petit problema amb el miniaturitzador i ara una colla de tèrmits se'ls emporten cap al seu cau convençuts que són brins d'herba. Ara els germans Kratt les hauran de buscar, però a la sabana africana hi ha milions de tèrmits, més que tots els mamífers junts! Com s'ho faran?!</desc>
+    <length units="minutes">00:21:46</length>
   </programme>
 </tv>
