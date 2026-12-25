@@ -1,90 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261224220810 +0000" channel="tv3" stop="20261224235034 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Cor de rock</sub-title>
-    <desc lang="ca">COR DE ROCK 'Choeur de rockers'Direcció: Luc Bricault, Ida TecherGuió: Julie Manoukian, Ida Techer, Nemo LenoProducció: Les Films Du Premier, France 3 Cinéma, Orange Cinéma Séries, France TV, Pictanovo, Région Hauts-de-FranceAny: 2022Durada: 91País: FrançaMúsica: Mateï BratescotFotografia: Patrick BlossierIntèrprets: Mathilde Seigner, Bernard Le Coq, Anne Benoît, Andrea Ferréol, Brigitte Roüan, Myriam Boyer, Armelle Deutsch, Guillaume Marquet, Patrick Rocca, Yan Gorodetzky, Cédric Le Maoût, Samir Arab, Kelyan Kezbari, Guillaume Zeller, Benoît Julliard, Roxane Barazzuol, Nicolas Wanczycki, Zoé Garcia, Louis Berthélémy, Annette Lowcay, Denis Duval, Sarah Afchain, François Godart, Chloé Simoneau, Nathalie Manceau, Yves Marmion, Jocelyne Aubert, Francine Cambier, Annie Cordonnier, José DeswarteL'Alex, una cantant amb poca fortuna a la seva carrera, accepta una peculiar feina: assajar cançons infantils amb un grup de persones jubilades. Descobreix que només somien una cosa: cantar rock.</desc>
-    <length units="minutes">01:42:24</length>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261225040000 +0000" channel="tv3" stop="20261225045958 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Chino &amp; The Big Bet</sub-title>
+    <desc lang="ca">Fa més d'una dècada que en Chino Que va arribar a Barcelona. En aquest temps s'ha fet un nom i s'ha convertit en una referència en l'escena del Blues i el Swing. Amb un directe fresc i energètic 'Chino i els Big Bet' proposen un Blues cru i contundent, inspirat en els primers passos del Blues elèctric. El trio està format per: Chino al Dobro i la veu, Rod Deville al contrabaix i Giggs Nother a la bateria.</desc>
+    <length units="minutes">00:59:58</length>
   </programme>
-  <programme start="20261224235034 +0000" channel="tv3" stop="20261225012923 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">- Bessons, però no gaire</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:38:49</length>
+  <programme start="20261225045958 +0000" channel="tv3" stop="20261225060000 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Diego Amador</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:02</length>
   </programme>
-  <programme start="20261224230537 +0000" channel="tv3" stop="20261224233440 +0000">
-    <title lang="ca">Plats bruts</title>
-    <sub-title lang="ca">Tinc un dia normal</sub-title>
-    <desc lang="ca">El Lopes i el David es troben que les famílies respectives tenen plans per celebrar el Nadal que no els inclouen a ells. Decideixen que passaran de les festes i que faran que el Nadal sigui un dia normal. Per la seva part, el Ramon i la Mercedes juguen al mateix número de loteria. L'Emma té una feina de missatgeria per repartir regals de Nadal, però, com que es posa malalta, demana a la Carbonell que la substitueixi.Actors convidats: Pau Miró i Glòria Casas</desc>
-    <length units="minutes">00:29:03</length>
+  <programme start="20261225040644 +0000" channel="tv3" stop="20261225045316 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 16</sub-title>
+    <desc lang="ca">Us deixem un resum i repàs del que han sigut els quatre últims capítols de 'La Renaixença'. Hem parlat d'objectes, hem conegut savis per conèixer i reconegut bojos coneguts, i hem sortit a passejar quatre gossos (tot i que a en Fel no li agrada). Si us agrada el resum, mireu els capítols! I si he vist els capítols, mireu el resum, que també és divertit recordar com hem passat la setmana.</desc>
+    <length units="minutes">00:46:32</length>
   </programme>
-  <programme start="20261224233440 +0000" channel="tv3" stop="20261225012454 +0000">
-    <title lang="ca">Missa del gall</title>
-    <sub-title lang="ca">Missa del Gall 2026</sub-title>
-    <desc lang="ca">Poble apassionat per fer el bé, missatgers del Déu que ens estima, reconeguem la nostra dignitat de cristians, mentre esperem que es manifesti plenament en nosaltres la glòria de Jesucrist. I que el nostre cant, en la santa i plàcida nit i al llarg de la vida, glorifiqui Déu. Que aporti, també, als homes, estimats pel Senyor i redimits per Jesucrist, la pau que conscientment o sense saber-ho anhelen.</desc>
-    <length units="minutes">01:50:14</length>
+  <programme start="20261225045316 +0000" channel="tv3" stop="20261225045842 +0000">
+    <title lang="ca">Xarxa Natura</title>
+    <sub-title lang="ca">Aigüestortes</sub-title>
+    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
+    <length units="minutes">00:05:26</length>
   </programme>
-  <programme start="20261224220415 +0000" channel="tvi" stop="20261224232007 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Cantant pels terrats</sub-title>
-    <desc lang="ca">CANTANDO EN LAS AZOTEASProductora: Inicia FilmsAmb la participació de l'ICAA, l'ICEC, TV3 i la col·laboració de l'Institut Ramon LlullDirecció: Enric RibesGuió: Xenia PuiggrósDirecció fotografia: Anna Franquesa SolanoIntèrprets: Eduardo Rondón (Gilda Love) i Chloe Romero (Chloe)SinopsiGilda Love / Eduardo (95) és l'últim transformista del barri xinès de Barcelona que sobreviu amb una petita pensió mentre continua actuant als escenaris.Les seves prioritats es veuran alterades amb l'arribada de la Chloe (2) i de la seva mare, la Hanna (25) amb les quals tindrà l'oportunitat de formar la família que mai ha tingut.</desc>
-    <length units="minutes">01:15:52</length>
+  <programme start="20261225040000 +0000" channel="tvi" stop="20261225045958 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Chino &amp; The Big Bet</sub-title>
+    <desc lang="ca">Fa més d'una dècada que en Chino Que va arribar a Barcelona. En aquest temps s'ha fet un nom i s'ha convertit en una referència en l'escena del Blues i el Swing. Amb un directe fresc i energètic 'Chino i els Big Bet' proposen un Blues cru i contundent, inspirat en els primers passos del Blues elèctric. El trio està format per: Chino al Dobro i la veu, Rod Deville al contrabaix i Giggs Nother a la bateria.</desc>
+    <length units="minutes">00:59:58</length>
   </programme>
-  <programme start="20261224232007 +0000" channel="tvi" stop="20261225005237 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Al costat de casa</sub-title>
-    <desc lang="ca">AL COSTAT DE CASAProductores: Bausan Films, SL i Afrodita Audiovisual, 2015Director: Eduard CortésGuió: Eduard Cortés i Piti EspañolDirector de fotografia: David OmedesMúsica: Sílvia Pérez CruzIntèrprets: Sílvia Pérez Cruz (Sonia), Lluís Homar (Tomás), Adriana Ozores (Mercedes), Iván Massagué (Dani), Manuel Morón (Martín), Ivan Benet (Jaime), Oriol Vila (Pablo), Montserrat Morillo (Lucia), Anna Barrachina (Ana) , Asunción Planas (Patty), Marta Domingo (Laura), Pepo Blasco (sense sostre) i Victoria Pagès (Directora)La Sonia és una jove de 30 anys que, després de perdre la feina, no pot fer front al pagament de la hipoteca, per la qual cosa és desnonada. Sense sostre i amb una filla de deu anys, es veu obligada a tornar a casa dels pares. La crisi, la frustració i el sentiment de fracàs fan que la vida familiar estigui plena de tensions. La situació arribarà al límit quan el banc li continuï reclamant a la Sonia bona part del deute, amenaçant-la d'embargar el pis dels seus pares si no la paga, perquè li van avalar la hipoteca.</desc>
-    <length units="minutes">01:32:30</length>
+  <programme start="20261225045958 +0000" channel="tvi" stop="20261225060001 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Diego Amador</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya.</desc>
+    <length units="minutes">01:00:03</length>
   </programme>
-  <programme start="20261224230000 +0000" channel="324" stop="20261225003000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12050</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20261225003000 +0000" channel="324" stop="20261225010000 +0000">
+  <programme start="20261225010000 +0000" channel="324" stop="20261225060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
     <sub-title lang="ca">12051</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261224224226 +0000" channel="esport3" stop="20261224234850 +0000">
-    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
-    <sub-title lang="ca">L'Àliga vola</sub-title>
-    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
-    <length units="minutes">01:06:24</length>
+  <programme start="20261225060000 +0000" channel="324" stop="20261225070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12051</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261224234850 +0000" channel="esport3" stop="20261225004245 +0000">
-    <title lang="ca">Toni Bou</title>
-    <sub-title lang="ca">Els 40 de Toni Bou</sub-title>
-    <desc lang="ca">Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
-    <length units="minutes">00:53:55</length>
+  <programme start="20261225040744 +0000" channel="esport3" stop="20261225054710 +0000">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Patrioti Levice-FIATC Girona / Fiba Europe Cup / J10</sub-title>
+    <desc lang="ca">Última jornada en aquesta fase de grups. Amb la victòria a Levice, els gironins tindrien garantida la classificació per a la següent fase. En el precedent de Fontajau, els catalans van guanyar els eslovacs per 90-66.</desc>
+    <length units="minutes">01:39:26</length>
   </programme>
-  <programme start="20261224220009 +0000" channel="sx3" stop="20261224234259 +0000">
-    <title lang="ca">El detectiu Conan: El perseguidor negre</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">EL DETECTIU CONAN: EL PERSEGUIDOR NEGRE 'Meitantei Conan: Shikkoku no Chaser'Direcció: Yasuichiro YamamotoGuió: Kazunari KouchiProducció: NTVAny: 2009Durada: 107País: JapóMúsica: Katsuo OnoFotografia: AnimacióUn nombrós grup de policies es reuneix a Tòquio per tractar d'esbrinar qui hi ha darrere d'una onada de crims. El Detectiu Conan també és cridat a la reunió i descobreix que un membre de l'organització criminal d'Els Homes de Negre vol robar un disc de memòria amb informació sobre el cas.</desc>
-    <length units="minutes">01:42:50</length>
+  <programme start="20261225054710 +0000" channel="esport3" stop="20261225060100 +0000">
+    <title lang="ca">Temps de neu</title>
+    <sub-title lang="ca">Nadal amb esquís i barretina</sub-title>
+    <desc lang="ca">Celebrem la vigília de Nadal amb els esquís posats! L'Eloi Cordomí ens descobreix com el vent redistribueix la neu, mentre que l'Elisabeth Marina i l'Aymar Navarro estrenen temporada a Baqueira Beret. En Ferriol Llibre ens explica les diferències entre els esquís de competició, de pista i els all-mountain. Des dels Alps italians, la Núria Pau ens prepara per a la primera baixada, en Gerard Sol ens explica per què les botes han de dormir amb nosaltres i la Mireia Massagué ens descobreix què passa darrere les càmeres del Freeride World Tour. I acabem amb tres Pares Noel molt nostres, esquiant amb barretina!.</desc>
+    <length units="minutes">00:13:50</length>
   </programme>
-  <programme start="20261224234259 +0000" channel="sx3" stop="20261225000444 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Col·lecció de rapinyaires</sub-title>
-    <desc lang="ca">Mentre en Chris i en Martin estan intentant fer un inventari de tots els rapinyaires que coneixen, en Gormand, el xef més creatiu del món, segons ell, esclar, s'acaba d'inventar un nou plat: rapinyaire rostit. Primer capturarà totes les espècies del món per descobrir quin és el més deliciós i, tot seguit, es farà famós! Això si no l'hi impedeix l'Equip Kratt, evidentment!</desc>
-    <length units="minutes">00:21:45</length>
+  <programme start="20261225043048 +0000" channel="sx3" stop="20261225044217 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La nit tranquil·la de la Guineta</sub-title>
+    <desc lang="ca">A la Guineta li agradaria dormir una nit sola sense la Trufa i demana als seus pares que la deixin dormir a l'habitació de convidats, cosa que a la Trufa no li fa gens de gràcia, perquè li fa por dormir sola. I decideix demanar ajuda als seus germans, perquè la Guineta no se'n vagi de l'habitació.</desc>
+    <length units="minutes">00:11:29</length>
+  </programme>
+  <programme start="20261225044217 +0000" channel="sx3" stop="20261225045347 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">En Timbal, l'heroi</sub-title>
+    <desc lang="ca">En Timbal pensa que els seus amics del bosc no acaben de reconèixer la seva valentia, perquè sempre és en Pinxo qui fa les coses extraordinàries i qui s'endú tots els elogis i les felicitacions. Cansat d'aquesta situació, en Timbal decideix fer una gran proesa, perquè finalment els seus amics vegin que ell també pot ser un heroi.</desc>
+    <length units="minutes">00:11:30</length>
   </programme>
 </tv>
