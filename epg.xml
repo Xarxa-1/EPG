@@ -3,6 +3,9 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
@@ -12,79 +15,75 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <programme start="20261226040000 +0000" channel="tv3" stop="20261226044424 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">A Contrablues</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:44:24</length>
-  </programme>
-  <programme start="20261226044424 +0000" channel="tv3" stop="20261226054424 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Jaume Gispert Quartet</sub-title>
-    <desc lang="ca">Entrem a l'estudi per escoltar el compositor i pianista Jaume Gispert presentant noves composicions amb el seu grup. De trajectòria i vocació internacionals, desenvolupa junt a Patricia Herrero a la trompeta, Jordi'Petit'Blanes al baix i Xevi Matamala a la bateria, una sèrie de temes sense límits, prejudicis ni idees preconcebudes.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261226041458 +0000" channel="tv3" stop="20261226044606 +0000">
-    <title lang="ca">Plats bruts</title>
-    <sub-title lang="ca">Tinc ritme</sub-title>
-    <desc lang="ca">'Plats bruts' gira al voltant de la vida de dos personatges amb estils de vida totalment diferents, però amb un denominador comú, el pis on viuen. En Lopes és un locutor de ràdio, té 34 anys, és apàtic, pessimista, hipocondríac i fill de pare solter. El seu company, en David, pertany a l'alta burgesia barcelonina, estudia per a actor a l'Institut del Teatre i sembla el cul d'en Jaumet.Al voltant d'ells hi ha tota una sèrie de personatges del seu entorn laboral o personal, com l'Emma, la veïna 'hippy' que viu en una caseta de fusta al celobert, la Carbonell, l'assistenta d'en David, dedicada a cuidar-lo, tot i que ell s'ha independitzat de la família; en Ramon, un tècnic de so poc assenyat; la Mercedes, directora malcarada de la ràdio on treballa en Lopes i, finalment, en Pol, un homosexual que treballa de cambrer i que estudia teatre amb en David.Intèrprets (primera temporada): Joel Joan (David Güell), Jordi Sánchez (Josep Lopes), Mònica Glaenzel (Emma), Anna M. Barbany (La Carbonell), Montse Pérez (Mercedes), Pau Durà (Pol), Lluís X. Villanueva (Ramon) Fitxa tècnicaDirecció: Oriol Grau, Lluís ManyosesProducció TV3: Montse PoloProducció El Terrat: Xen SubiratsCoordinació guions: Joel Joan i Jordi SánchezGuionistes: Jordi Sánchez, Joel Joan, Sergi Pompermayer, Albert Plans, Mercè Sàrrias, Núria FurióIl.luminació: Martí CabraDisseny d'espai: Ester RicartAmbientació: Santi TraïdMúsica original: Quimi Portet'Plats bruts' és una producció de Televisió de Catalunya i El Terrat.</desc>
-    <length units="minutes">00:31:08</length>
-  </programme>
-  <programme start="20261226044606 +0000" channel="tv3" stop="20261226051256 +0000">
-    <title lang="ca">Plats bruts</title>
-    <sub-title lang="ca">Tinc herbetes</sub-title>
-    <desc lang="ca">La iaia no pot dormir i està hiperactiva, així que el Dr. Prim li recepta unes 'herbetes' de maria. Com que la iaia n'ha de prendre, tots se n'aprofiten. Però el bon rotllo se'ls acaba quan el Lopes s'obsessiona pensant que la 'secreta el persegueix'.</desc>
-    <length units="minutes">00:26:50</length>
-  </programme>
-  <programme start="20261226040000 +0000" channel="tvi" stop="20261226044424 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">A Contrablues</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:44:24</length>
-  </programme>
-  <programme start="20261226044424 +0000" channel="tvi" stop="20261226054424 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Jaume Gispert Quartet</sub-title>
-    <desc lang="ca">Entrem a l'estudi per escoltar el compositor i pianista Jaume Gispert presentant noves composicions amb el seu grup. De trajectòria i vocació internacionals, desenvolupa junt a Patricia Herrero a la trompeta, Jordi'Petit'Blanes al baix i Xevi Matamala a la bateria, una sèrie de temes sense límits, prejudicis ni idees preconcebudes.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261226010000 +0000" channel="324" stop="20261226060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12060</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261226060000 +0000" channel="324" stop="20261226070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12060</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261226042204 +0000" channel="esport3" stop="20261226051637 +0000">
-    <title lang="ca">Un dia inesperat</title>
+  <programme start="20261226121428 +0000" channel="tv3" stop="20261226134854 +0000">
+    <title lang="ca">Emociona't amb la SCCC</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.</desc>
-    <length units="minutes">00:54:33</length>
+    <desc lang="ca">La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.</desc>
+    <length units="minutes">01:34:26</length>
   </programme>
-  <programme start="20261226051637 +0000" channel="esport3" stop="20261226061307 +0000">
+  <programme start="20261226134854 +0000" channel="tv3" stop="20261226143000 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
+    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
+    <length units="minutes">00:41:06</length>
+  </programme>
+  <programme start="20261226124239 +0000" channel="tv3" stop="20261226130647 +0000">
+    <title lang="ca">Res és impossible</title>
+    <sub-title lang="ca">Eivissa</sub-title>
+    <desc lang="ca">Aquesta setmana, Antonio Díaz fa una pausa per prendre's unes vacances merescudes. Tindrem temps per gaudir de la companyia de Joaquín, el fantàstic jugador del Betis, i d'Eivissa, dues opcions en què els riures, la desconnexió i la festa estan garantits. Això sí, no hi patiu, que la màgia és farà present a cada pas.</desc>
+    <length units="minutes">00:24:08</length>
+  </programme>
+  <programme start="20261226130647 +0000" channel="tv3" stop="20261226133403 +0000">
+    <title lang="ca">Res és impossible</title>
+    <sub-title lang="ca">Els millors moments de l'estiu 2019</sub-title>
+    <desc lang="ca">Aquest estiu Antonio Díaz es queda a casa 'teletreballant' per a TV3 i ho farà amb 5 programes especials, fets des del jardí de casa.Les nits de dijous, el considerat il·lusionista europeu més taquiller del món, convidarà els espectadors a una gran festa per on aniran desfilant un munt de vells amics, com El Tricicle o els germans Roca, però també moltes cares conegudes a qui l'Antonio encara no coneixia, com la Martina Klein o Laia Sanz.En els nous capítols, de prop d'una hora de durada, a més de la màgia d' El Mago Pop, també tindran cabuda actuacions d'artistes i grups de música: Blaumut, Suu, Txarango...</desc>
+    <length units="minutes">00:27:16</length>
+  </programme>
+  <programme start="20261226121428 +0000" channel="tvi" stop="20261226134853 +0000">
+    <title lang="ca">Emociona't amb la SCCC</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.</desc>
+    <length units="minutes">01:34:25</length>
+  </programme>
+  <programme start="20261226134948 +0000" channel="tvi" stop="20261226141721 +0000">
+    <title lang="ca">Viure als Pirineus</title>
+    <sub-title lang="ca">Uns pastors dels Pirineus (Primavera - Estiu)</sub-title>
+    <desc lang="ca">Cédric Lacraberie i Yann Brianti tenen tots dos quaranta anys i són pastors. Aquests dos amics de la infantesa han decidit compartir la seva vida i la seva passió al cor de les muntanyes dels Pirineus, a 1.000 metres d'alçada, on fan de pagesos i s'ocupen d'un ramat d'unes 200 ovelles.Amb el desig de compartir les seves experiències, en Cédric i en Yann van crear, fa 10 anys, 'Vie d'estive', una masia que domina la vall de Campan, davant mateix del Pic del Migdia de Bigorre. Es tracta d'una masia oberta al turisme rural que proposa als visitants la possibilitat de compartir el dia a dia de la vida de pastor. En qualsevol estació de l'any, tothom pot participar en les feines del camp.Originaris d'aquesta mateixa regió, aquests dos enamorats de la naturalesa i de la seva terra han pres la decisió de seguir les tècniques més tradicionals dels pastors, compartint el seu estil de vida i mirant de trencar la imatge rústega i solitària que habitualment comporta aquesta mena de vida. A la masia, els visitants poden participar en les activitats de la transhumància a l'alta muntanya (2.300 metres), en les cures que cal fer a les bèsties i en la sega de l'herba, però també hi poden descobrir tot un seguit de productes tradicionals i uns paisatges impressionants, que canvien d'estació en estació.</desc>
+    <length units="minutes">00:27:33</length>
+  </programme>
+  <programme start="20261226120000 +0000" channel="324" stop="20261226143000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12063</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">02:30:00</length>
+  </programme>
+  <programme start="20261226143000 +0000" channel="324" stop="20261226163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7431</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261226124157 +0000" channel="esport3" stop="20261226134552 +0000">
     <title lang="ca">E3</title>
-    <sub-title lang="ca">Esport global - Jesús Ramírez</sub-title>
-    <desc lang="ca">La història de l'entrenador de bàsquet Jesús Ramírez i la seva trajectòria des dels inicis al Club Bàsquet Granollers. Ha passat per Hongria, Polònia i Alemanya, on va ser escollit millor entrenador de la Bundesliga el 2025. Després de dirigir el Saragossa a l'ACB, el 2026 ha tornat a Alemanya per fer-se càrrec del Bamberg.</desc>
-    <length units="minutes">00:56:30</length>
+    <sub-title lang="ca">The Flying Viking</sub-title>
+    <desc lang="ca">BCN Sports Film 2026 Premi a la millor pel·lícula d'esports d'aventura – Álvaro Bultó. Tres amics comparteixen el somni de volar com els ocells mitjançant vestits amb ales, una de les modalitats més arriscades dels esports extrems. El documental explora els límits de la passió, el valor de l'amistat i el preu que es pot arribar a pagar per perseguir els propis somnis.</desc>
+    <length units="minutes">01:03:55</length>
   </programme>
-  <programme start="20261226043927 +0000" channel="sx3" stop="20261226045056 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">La pastanaga de la paraula</sub-title>
-    <desc lang="ca">Els pares se'n van a passar el dia a cals avis guineu, amb la Trufa. I queden amb els nens que quan tornin faran un sopar pícnic, a l'aire lliure, tota la família. Però la Guineta i en Pinxo tenen idees diferents de com ha de ser i no paren de competir i discutir-se. Tots dos volen tenir l'aprovació d'en Timbal, però no fan cap cas de les idees que té ell. I en Timbal s'enfada molt.</desc>
-    <length units="minutes">00:11:29</length>
+  <programme start="20261226134552 +0000" channel="esport3" stop="20261226140808 +0000">
+    <title lang="ca">E3</title>
+    <sub-title lang="ca">Inner Fight</sub-title>
+    <desc lang="ca">BCN Sports Film 2026 Premi especial del jurat. El 2023 la surfista reusenca Núria Castán va estar a punt de perdre la vida en una allau als Alps suïssos. El documental relata la seva lluita interior per superar el trauma, recuperar la confiança i tornar a la muntanya, l'escenari de la seva gran passió.</desc>
+    <length units="minutes">00:22:16</length>
   </programme>
-  <programme start="20261226045056 +0000" channel="sx3" stop="20261226050226 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">En Martís mana</sub-title>
-    <desc lang="ca">En Pinxo cedeix el seu lloc de cap de la colla a en Martís per anar a buscar nous a una noguera que n'és plena a vessar i evitar que els gats del poble se les quedin totes. Pel camí, en Martís s'haurà de guanyar el respecte de la Guineta i en Timbal, que en un principi se'l prenen a broma.</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261226125935 +0000" channel="sx3" stop="20261226130715 +0000">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Una forta medicina</sub-title>
+    <desc lang="ca">Als Lèmmings els encanta el torró, però en Grizzy, a qui també li agrada molt, els el roba. Els rosegadors, moixos, en busquen més debades. En la seva cerca, però, descobreixen l'art dels punts d'energia en un antic llibre de medicina xinesa. Decidits a recuperar el seu torró costi el que costi, els Lèmmings activen els punts vitals d'en Grizzy, i el deixen completament encarcarat. Gràcies al llibre, l'os aconsegueix alliberar-se'n i, alhora, dominar la força!</desc>
+    <length units="minutes">00:07:40</length>
+  </programme>
+  <programme start="20261226130715 +0000" channel="sx3" stop="20261226132808 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Un Nadal animal (1a part)</sub-title>
+    <desc lang="ca">Són les vacances de Nadal i, per celebrar-lo, l'equip dels germans Kratt s'agafa un descans de les seves aventures, però, quan estan a punt d'obrir els regals, sona l'alarma. Resulta que els malvats, el Zach, el Gormand i la Donita, estan capturant les cries de tots els animals que coneixen per convertir-les en adorns de Nadal. La festa l'hauran de deixar per més endavant, perquè ara el que han de fer és entrar en acció per salvar els seus amics i tornar-los a casa per Nadal.</desc>
+    <length units="minutes">00:20:53</length>
   </programme>
 </tv>
