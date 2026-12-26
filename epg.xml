@@ -1,89 +1,88 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
-  <programme start="20261226121428 +0000" channel="tv3" stop="20261226134854 +0000">
-    <title lang="ca">Emociona't amb la SCCC</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.</desc>
-    <length units="minutes">01:34:26</length>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261226221016 +0000" channel="tv3" stop="20261226232715 +0000">
+    <title lang="ca">El monòleg de l'any</title>
+    <sub-title lang="ca">Verificant el 2026</sub-title>
+    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <length units="minutes">01:16:59</length>
   </programme>
-  <programme start="20261226134854 +0000" channel="tv3" stop="20261226143000 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
-    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
-    <length units="minutes">00:41:06</length>
+  <programme start="20261226232715 +0000" channel="tv3" stop="20261227012222 +0000">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <length units="minutes">01:55:07</length>
   </programme>
-  <programme start="20261226124239 +0000" channel="tv3" stop="20261226130647 +0000">
-    <title lang="ca">Res és impossible</title>
-    <sub-title lang="ca">Eivissa</sub-title>
-    <desc lang="ca">Aquesta setmana, Antonio Díaz fa una pausa per prendre's unes vacances merescudes. Tindrem temps per gaudir de la companyia de Joaquín, el fantàstic jugador del Betis, i d'Eivissa, dues opcions en què els riures, la desconnexió i la festa estan garantits. Això sí, no hi patiu, que la màgia és farà present a cada pas.</desc>
-    <length units="minutes">00:24:08</length>
+  <programme start="20261226215956 +0000" channel="tv3" stop="20261226235728 +0000">
+    <title lang="ca">Concert de Sant Esteve</title>
+    <sub-title lang="ca">Concert de Sant Esteve 2026</sub-title>
+    <desc lang="ca">La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
+    <length units="minutes">01:57:32</length>
   </programme>
-  <programme start="20261226130647 +0000" channel="tv3" stop="20261226133403 +0000">
-    <title lang="ca">Res és impossible</title>
-    <sub-title lang="ca">Els millors moments de l'estiu 2019</sub-title>
-    <desc lang="ca">Aquest estiu Antonio Díaz es queda a casa 'teletreballant' per a TV3 i ho farà amb 5 programes especials, fets des del jardí de casa.Les nits de dijous, el considerat il·lusionista europeu més taquiller del món, convidarà els espectadors a una gran festa per on aniran desfilant un munt de vells amics, com El Tricicle o els germans Roca, però també moltes cares conegudes a qui l'Antonio encara no coneixia, com la Martina Klein o Laia Sanz.En els nous capítols, de prop d'una hora de durada, a més de la màgia d' El Mago Pop, també tindran cabuda actuacions d'artistes i grups de música: Blaumut, Suu, Txarango...</desc>
-    <length units="minutes">00:27:16</length>
+  <programme start="20261226235728 +0000" channel="tv3" stop="20261227013443 +0000">
+    <title lang="ca">Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨</title>
+    <sub-title lang="ca">Documental del concert d'Oques Grasses</sub-title>
+    <length units="minutes">01:37:15</length>
   </programme>
-  <programme start="20261226121428 +0000" channel="tvi" stop="20261226134853 +0000">
-    <title lang="ca">Emociona't amb la SCCC</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.</desc>
-    <length units="minutes">01:34:25</length>
+  <programme start="20261226221016 +0000" channel="tvi" stop="20261226232715 +0000">
+    <title lang="ca">El monòleg de l'any</title>
+    <sub-title lang="ca">Verificant el 2026</sub-title>
+    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <length units="minutes">01:16:59</length>
   </programme>
-  <programme start="20261226134948 +0000" channel="tvi" stop="20261226141721 +0000">
-    <title lang="ca">Viure als Pirineus</title>
-    <sub-title lang="ca">Uns pastors dels Pirineus (Primavera - Estiu)</sub-title>
-    <desc lang="ca">Cédric Lacraberie i Yann Brianti tenen tots dos quaranta anys i són pastors. Aquests dos amics de la infantesa han decidit compartir la seva vida i la seva passió al cor de les muntanyes dels Pirineus, a 1.000 metres d'alçada, on fan de pagesos i s'ocupen d'un ramat d'unes 200 ovelles.Amb el desig de compartir les seves experiències, en Cédric i en Yann van crear, fa 10 anys, 'Vie d'estive', una masia que domina la vall de Campan, davant mateix del Pic del Migdia de Bigorre. Es tracta d'una masia oberta al turisme rural que proposa als visitants la possibilitat de compartir el dia a dia de la vida de pastor. En qualsevol estació de l'any, tothom pot participar en les feines del camp.Originaris d'aquesta mateixa regió, aquests dos enamorats de la naturalesa i de la seva terra han pres la decisió de seguir les tècniques més tradicionals dels pastors, compartint el seu estil de vida i mirant de trencar la imatge rústega i solitària que habitualment comporta aquesta mena de vida. A la masia, els visitants poden participar en les activitats de la transhumància a l'alta muntanya (2.300 metres), en les cures que cal fer a les bèsties i en la sega de l'herba, però també hi poden descobrir tot un seguit de productes tradicionals i uns paisatges impressionants, que canvien d'estació en estació.</desc>
-    <length units="minutes">00:27:33</length>
+  <programme start="20261226232715 +0000" channel="tvi" stop="20261227012222 +0000">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <length units="minutes">01:55:07</length>
   </programme>
-  <programme start="20261226120000 +0000" channel="324" stop="20261226143000 +0000">
+  <programme start="20261226210500 +0000" channel="324" stop="20261226230000 +0000">
+    <title lang="ca">Telenotícies vespre</title>
+    <sub-title lang="ca">7429</sub-title>
+    <length units="minutes">01:55:00</length>
+  </programme>
+  <programme start="20261226230000 +0000" channel="324" stop="20261227003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12063</sub-title>
+    <sub-title lang="ca">12067</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">02:30:00</length>
+    <length units="minutes">01:30:00</length>
   </programme>
-  <programme start="20261226143000 +0000" channel="324" stop="20261226163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7431</sub-title>
-    <length units="minutes">02:00:00</length>
+  <programme start="20261226220815 +0000" channel="esport3" stop="20261226224449 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</sub-title>
+    <desc lang="ca">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
+    <length units="minutes">00:36:34</length>
   </programme>
-  <programme start="20261226124157 +0000" channel="esport3" stop="20261226134552 +0000">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">The Flying Viking</sub-title>
-    <desc lang="ca">BCN Sports Film 2026 Premi a la millor pel·lícula d'esports d'aventura – Álvaro Bultó. Tres amics comparteixen el somni de volar com els ocells mitjançant vestits amb ales, una de les modalitats més arriscades dels esports extrems. El documental explora els límits de la passió, el valor de l'amistat i el preu que es pot arribar a pagar per perseguir els propis somnis.</desc>
-    <length units="minutes">01:03:55</length>
+  <programme start="20261226224449 +0000" channel="esport3" stop="20261227000500 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
+    <desc lang="ca">28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
+    <length units="minutes">01:20:11</length>
   </programme>
-  <programme start="20261226134552 +0000" channel="esport3" stop="20261226140808 +0000">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">Inner Fight</sub-title>
-    <desc lang="ca">BCN Sports Film 2026 Premi especial del jurat. El 2023 la surfista reusenca Núria Castán va estar a punt de perdre la vida en una allau als Alps suïssos. El documental relata la seva lluita interior per superar el trauma, recuperar la confiança i tornar a la muntanya, l'escenari de la seva gran passió.</desc>
-    <length units="minutes">00:22:16</length>
-  </programme>
-  <programme start="20261226125935 +0000" channel="sx3" stop="20261226130715 +0000">
-    <title lang="ca">En Grizzy i els Lèmmings</title>
-    <sub-title lang="ca">Una forta medicina</sub-title>
-    <desc lang="ca">Als Lèmmings els encanta el torró, però en Grizzy, a qui també li agrada molt, els el roba. Els rosegadors, moixos, en busquen més debades. En la seva cerca, però, descobreixen l'art dels punts d'energia en un antic llibre de medicina xinesa. Decidits a recuperar el seu torró costi el que costi, els Lèmmings activen els punts vitals d'en Grizzy, i el deixen completament encarcarat. Gràcies al llibre, l'os aconsegueix alliberar-se'n i, alhora, dominar la força!</desc>
-    <length units="minutes">00:07:40</length>
-  </programme>
-  <programme start="20261226130715 +0000" channel="sx3" stop="20261226132808 +0000">
+  <programme start="20261226220059 +0000" channel="sx3" stop="20261226222108 +0000">
     <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Un Nadal animal (1a part)</sub-title>
-    <desc lang="ca">Són les vacances de Nadal i, per celebrar-lo, l'equip dels germans Kratt s'agafa un descans de les seves aventures, però, quan estan a punt d'obrir els regals, sona l'alarma. Resulta que els malvats, el Zach, el Gormand i la Donita, estan capturant les cries de tots els animals que coneixen per convertir-les en adorns de Nadal. La festa l'hauran de deixar per més endavant, perquè ara el que han de fer és entrar en acció per salvar els seus amics i tornar-los a casa per Nadal.</desc>
-    <length units="minutes">00:20:53</length>
+    <sub-title lang="ca">El cérvol tossudet</sub-title>
+    <desc lang="ca">L'equip dels germans Kratt busca el Tossudet, un cervató que van ajudar fa uns anys, per veure com li van les coses. En la seva missió aprenen un munt de coses sobre la societat dels cérvols i la utilitat essencial de les banyes. I l'Aviva acaba fent dos discos de poder de cérvol de Virgínia.</desc>
+    <length units="minutes">00:20:09</length>
+  </programme>
+  <programme start="20261226222108 +0000" channel="sx3" stop="20261226224117 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">L'aligot llop</sub-title>
+    <desc lang="ca">Mentre passeja pel desert de Sonora, el Martin troba un 'aligot llop'. Se'n torna corrents a la nau Tortuga per explicar-ho a tothom, però el Chris li diu que no hi ha cap animal que es digui així, que el que ha vist és un aligot de Harris. El Martin s'entesta a demostrar que a aquests rapinyaires, se'ls hauria de canviar el nom i proposa a l'equip dels germans Kratt una missió per conèixer millor aquests ocells tan espectaculars.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
 </tv>
