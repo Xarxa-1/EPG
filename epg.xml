@@ -1,10 +1,13 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
@@ -12,79 +15,75 @@
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <programme start="20261227040001 +0000" channel="tv3" stop="20261227044531 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">Blas Picon &amp; The Junk Express</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:45:30</length>
+  <programme start="20261227130051 +0000" channel="tv3" stop="20261227141012 +0000">
+    <title lang="ca">El Foraster</title>
+    <sub-title lang="ca">Hospital de Sant Pau</sub-title>
+    <desc lang="ca">L'Hospital de Sant Pau (Barcelona) celebra 625 anys d'història i en Quim el visita amb la intenció de descobrir què s'amaga darrere d'un dels hospitals més antics d'Europa. La primera parada serà a la consulta de proves d'asma i al·lèrgia, on coneixerà la Teresa, una professional que, curiosament, també conviu amb les seves pròpies al·lèrgies. Tot seguit, a la recepció de traumatologia, la Cris i en Dani li deixaran ben clar que el riure forma part del dia a dia d'aquest centre.En Quim també coneixerà en Martí i en Josep, un sanitari i un voluntari que van descobrir la seva vocació d'ajudar els altres arran d'una experiència personal. Els Pallapupes i la coral de pacients amb Parkinson li demostraran que, en un hospital, també hi ha tractaments molt eficaços que no surten en cap recepta. Durant la seva estada, en Quim tindrà temps d'entrar en un quiròfan, assistir a la graduació de la catorzena promoció d'infermeria de Sant Pau i compartir el torn de nit amb alguns dels professionals que vetllen perquè un hospital com aquest no s'aturi mai.Finalment, coneixerà en Jordi, un pacient amb qui viurà un dels moments més emotius del seu pas per Sant Pau, i la prova que en aquest hospital, fins i tot en els moments més difícils, hi ha espai per a l'esperança i la il·lusió.</desc>
+    <length units="minutes">01:09:21</length>
   </programme>
-  <programme start="20261227044531 +0000" channel="tv3" stop="20261227054531 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">My friend Marcko</sub-title>
-    <desc lang="ca">Aportant les seves composicions trobem el menorquí Marco Mezquida: un dels pianistes més actius, més joves i més valorats de la nova fornada de músics de jazz fets a Barcelona, junt amb el contrabaixista escandinau Marko Lohikari i el bateria sud-americà Carlos Falanga. Temes propis i estàndars on aconsegueixen el repte de tenir un'sò de grup propi', un sò orgànic, fluid, sense estridències però alhora apassionat que us captivarà.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261227141012 +0000" channel="tv3" stop="20261227143000 +0000">
+    <title lang="ca">Crackòvia</title>
+    <sub-title lang="ca">Ja és Nadal a can 'Crackòvia'!</sub-title>
+    <desc lang="ca">L'esperit nadalenc envaeix el 'Crackòvia'. Celebrem l'arribada de les festes amb la tradicional encesa de llums. L'única diferència? Que al 'Crackòvia', en comptes d'encendre llums, encenem l'Iniesta (Oriol Cruz). El nostre estimat Gusiluz, a banda de reaparèixer per beneir Nadal, és entrevistat per l'enfant terrible català per excel·lència: Joel Díaz (Carles Roig).Les celebracions nadalenques, però, no s'aturen aquí. En aquest programa festiu també trenquem el torró amb en Gavi (Jaume Ibars), escoltem la narració del dinar de Nadal de Gerard Romero (Pep Plaza), fem cagar el 'Frenkie The Tronk' (Alan Lillo) i coneixem les tradicions nadalenques més estrambòtiques de la Caroline Graham Hansen (Ona Vinyamata). A més, ens preparem per donar la benvinguda al nou any com cal amb les campanades de Manolo González (Cesc Casanovas) i Eder Sarabia.En aquest programa també rebem la visita d'un 'president Puigdemont' molt semblant a Josep Pedrerol (Carlos Latre); obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà; visitem els nens malalts a l'hospital amb Florentino Pérez (Jordi Rios) i Vinícius Júnior (Soribah Ceesay), i mengem pernil de qualitat sense que el nostre doctor se n'assabenti gràcies a Manolo Lama (Raúl Pérez) i Manu Carreño, els 'Bricomanolos'.Per acabar, Johan Cruyff i Josep Lluís Núñez faran l'amic invisible amb menys misteri de la història (això sí, respectant el límit de pressupost) i la plantilla del Barça cantarà nadales i demanarà al Tió de Nadal que li cagui la sisena Champions al ritme de 'La Morocha' de Luck Ra i BM.</desc>
+    <length units="minutes">00:19:48</length>
   </programme>
-  <programme start="20261227034857 +0000" channel="tv3" stop="20261227044057 +0000">
-    <title lang="ca">La falsa realitat</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">És possible que la gent vegi 'realitats' diferents? Aquesta investigació mostra com, actualment, la població dels Estats Units està dividida entres dues visions radicalment diferents sobre el que és i el que no és real. Entendrem com es van originar aquestes divergències tan profundes i com s'ha anat erosionant de mica en mica la confiança de la gent en les autoritats amb l'aparició de teories de la conspiració i 'realitats alternatives'.</desc>
-    <length units="minutes">00:52:00</length>
+  <programme start="20261227124516 +0000" channel="tv3" stop="20261227133513 +0000">
+    <title lang="ca">De bon humor</title>
+    <sub-title lang="ca">Humor al teatre</sub-title>
+    <desc lang="ca">Teatre i humor sovint s'han donat la mà des que van començar a existir. És ben sabut que la dramatúrgia còmica està present tan a les obres clàssiques com a les contemporànies, i que la comèdia continua omplint les butaques de les sales d'arreu.En aquest capítol hem posat rumb cap al teatre, i ens hem trobat amb els integrants de la companyia teatral La Cubana, que ja té gairebé quaranta anys. Amb ells hem repassat la història d'aquesta institució del teatre còmic. Amb el seu director Jordi Milán hem visitat els locals d'assaig de la companyia, els seus grans magatzems d'attrezzo i hem espiat darrere les bambolines de l'obra de teatre Gente Bien, estrenada al teatre Coliseum de Barcelona. I també hem anat fins a Vitòria per veure com els integrants del trio còmic El Tricicle segueixen fent riure el públic d'allà on van. Amb el Joan Gràcia, el Carles Sans i el Paco Mir hem repassat la carrera d'El Tricicle i hem parlat de la vida, del teatre i de la força que té el gest a l'hora de fer riure. Ells són tres apassionats de la seva feina i els pares d'un tipus de teatre gestual que ha marcat escola. Als carrers de Barcelona hem vist com treballa el Leandre Ribera, un clown i un poeta del gest que té per escenari el carrer. En aquest capítol el Leandre ens acosta a les claus per comunicar sense ni una paraula. I ens explica que el silenci també és un llenguatge i que, per ell, el riure és una eina que l'ajuda a crear un espai d'empatia amb el públic. També parlarem de les tècniques d'improvisació amb els actors d'ImproBCN, un recurs d'èxit i original per sorprendre i despertar el riure a l'espectador.</desc>
+    <length units="minutes">00:49:57</length>
   </programme>
-  <programme start="20261227044057 +0000" channel="tv3" stop="20261227052816 +0000">
+  <programme start="20261227133513 +0000" channel="tv3" stop="20261227142153 +0000">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El pijama</sub-title>
-    <desc lang="ca">Si sou dels que podeu passar-vos el diumenge sencer en pijama, aquest és el vostre programa. Estem davant de la peça de roba més còmoda? Quan deixarà de ser mal vist anar a treballar amb el pijama posat? També hi ha qui el fa servir per baixar les escombraries. Tot glamur. Dediquem el capítol al pijama. Parlem amb Jordi Alcover, un exsoldador submarí que ens ha confessat quin és l'únic aliment que es pot menjar sota l'aigua. I sortim a passejar amb en Cobi per la matança de Sant Valentí del 1929 a Chicago.</desc>
-    <length units="minutes">00:47:19</length>
+    <sub-title lang="ca">El xumet</sub-title>
+    <desc lang="ca">A quina edat s'ha de treure el xumet a la canalla? Quina és la millor manera de fer-ho? En anglès es coneix com a 'pacifier', que significa 'pacificador'. Si no fos perquè la paraula 'xumet' és de les més boniques en català, 'pacificador' seria la millor alternativa. Ens visita la Duna Ametller, modista especialitzada en roba d'època catalana. La moda no para de canviar i la millor sempre és la que deixem enrere. Sortim a passejar amb la Coco per la mort del Gran Lafayette, el 1911 a Escòcia.</desc>
+    <length units="minutes">00:46:40</length>
   </programme>
-  <programme start="20261227040001 +0000" channel="tvi" stop="20261227044531 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">- Blas Picón &amp; The Junk Express</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:45:30</length>
+  <programme start="20261227130051 +0000" channel="tvi" stop="20261227141012 +0000">
+    <title lang="ca">El Foraster</title>
+    <sub-title lang="ca">Hospital de Sant Pau</sub-title>
+    <desc lang="ca">L'Hospital de Sant Pau (Barcelona) celebra 625 anys d'història i en Quim el visita amb la intenció de descobrir què s'amaga darrere d'un dels hospitals més antics d'Europa. La primera parada serà a la consulta de proves d'asma i al·lèrgia, on coneixerà la Teresa, una professional que, curiosament, també conviu amb les seves pròpies al·lèrgies. Tot seguit, a la recepció de traumatologia, la Cris i en Dani li deixaran ben clar que el riure forma part del dia a dia d'aquest centre.En Quim també coneixerà en Martí i en Josep, un sanitari i un voluntari que van descobrir la seva vocació d'ajudar els altres arran d'una experiència personal. Els Pallapupes i la coral de pacients amb Parkinson li demostraran que, en un hospital, també hi ha tractaments molt eficaços que no surten en cap recepta. Durant la seva estada, en Quim tindrà temps d'entrar en un quiròfan, assistir a la graduació de la catorzena promoció d'infermeria de Sant Pau i compartir el torn de nit amb alguns dels professionals que vetllen perquè un hospital com aquest no s'aturi mai.Finalment, coneixerà en Jordi, un pacient amb qui viurà un dels moments més emotius del seu pas per Sant Pau, i la prova que en aquest hospital, fins i tot en els moments més difícils, hi ha espai per a l'esperança i la il·lusió.</desc>
+    <length units="minutes">01:09:21</length>
   </programme>
-  <programme start="20261227044531 +0000" channel="tvi" stop="20261227054531 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">- My friend Marcko</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261227141012 +0000" channel="tvi" stop="20261227142959 +0000">
+    <title lang="ca">Crackòvia</title>
+    <sub-title lang="ca">Ja és Nadal a can 'Crackòvia'!</sub-title>
+    <desc lang="ca">L'esperit nadalenc envaeix el 'Crackòvia'. Celebrem l'arribada de les festes amb la tradicional encesa de llums. L'única diferència? Que al 'Crackòvia', en comptes d'encendre llums, encenem l'Iniesta (Oriol Cruz). El nostre estimat Gusiluz, a banda de reaparèixer per beneir Nadal, és entrevistat per l'enfant terrible català per excel·lència: Joel Díaz (Carles Roig).Les celebracions nadalenques, però, no s'aturen aquí. En aquest programa festiu també trenquem el torró amb en Gavi (Jaume Ibars), escoltem la narració del dinar de Nadal de Gerard Romero (Pep Plaza), fem cagar el 'Frenkie The Tronk' (Alan Lillo) i coneixem les tradicions nadalenques més estrambòtiques de la Caroline Graham Hansen (Ona Vinyamata). A més, ens preparem per donar la benvinguda al nou any com cal amb les campanades de Manolo González (Cesc Casanovas) i Eder Sarabia.En aquest programa també rebem la visita d'un 'president Puigdemont' molt semblant a Josep Pedrerol (Carlos Latre); obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà; visitem els nens malalts a l'hospital amb Florentino Pérez (Jordi Rios) i Vinícius Júnior (Soribah Ceesay), i mengem pernil de qualitat sense que el nostre doctor se n'assabenti gràcies a Manolo Lama (Raúl Pérez) i Manu Carreño, els 'Bricomanolos'.Per acabar, Johan Cruyff i Josep Lluís Núñez faran l'amic invisible amb menys misteri de la història (això sí, respectant el límit de pressupost) i la plantilla del Barça cantarà nadales i demanarà al Tió de Nadal que li cagui la sisena Champions al ritme de 'La Morocha' de Luck Ra i BM.</desc>
+    <length units="minutes">00:19:47</length>
   </programme>
-  <programme start="20261227010000 +0000" channel="324" stop="20261227060000 +0000">
+  <programme start="20261227120000 +0000" channel="324" stop="20261227143000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12068</sub-title>
+    <sub-title lang="ca">12071</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20261227060000 +0000" channel="324" stop="20261227070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12068</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261227143000 +0000" channel="324" stop="20261227163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7432</sub-title>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261227031954 +0000" channel="esport3" stop="20261227042414 +0000">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">Del malson al dream team</sub-title>
-    <desc lang="ca">El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.</desc>
-    <length units="minutes">01:04:20</length>
+  <programme start="20261227113524 +0000" channel="esport3" stop="20261227143637 +0000">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <length units="minutes">03:01:13</length>
   </programme>
-  <programme start="20261227042414 +0000" channel="esport3" stop="20261227052840 +0000">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">L'home que volia ser estimat</sub-title>
-    <desc lang="ca">Coincidint amb l'eufòria dels Jocs Olímpics de Barcelona, Núñez aconsegueix per fi el que havia promès: el Barça és l'equip més gran d'Europa. El 'Dream team', que deu el seu nom precisament a l'equip de bàsquet dels Estats Units durant els Jocs, és admirat per tothom. Però, coincidint amb una altra final de Copa d'Europa, el somni es trenca i esdevé un malson que conduirà a una de les rodes de premsa més famoses i grotesques de la història: la de la destitució de Johann Cruyff. L'intent de Núñez de reconstruir el seu projecte i unir el barcelonisme tindrà alts i baixos, però coincidint amb les primeres informacions dels suborns de l'empresa Núñez i Navarro a inspectors d'Hisenda, abandonarà la presidència del club. Han estat vint-i-dos anys de mandat, plens de llums i obres, d'èxits i de fracassos, emmirallats en vint-i-tres anys de la presidència d'un altre símbol: Jordi Pujol. El final és irònicament similar per a tots dos. És el final d'una etapa del Barça i de Catalunya.</desc>
-    <length units="minutes">01:04:26</length>
+  <programme start="20261227143637 +0000" channel="esport3" stop="20261227153153 +0000">
+    <title lang="ca">Més enllà de les muntanyes</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.</desc>
+    <length units="minutes">00:55:16</length>
   </programme>
-  <programme start="20261227040752 +0000" channel="sx3" stop="20261227041922 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">Millors enemics</sub-title>
-    <desc lang="ca">En Pinxo i la Guineta agafen sense permís un joc de bitlles que ha fet en Timbal i se'n van a jugar, però aviat el joc cau en mans dels seus eterns enemics, en Gatmoix i en Gatmoll. Tot i la rivalitat entre la Guineta i en Pinxo per ser sempre el més astut i el més fort, hauran d'unir forces per recuperar el joc de bitlles.</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261227130512 +0000" channel="sx3" stop="20261227132658 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">La ximpanzé i jo</sub-title>
+    <desc lang="ca">El Chris està molt emocionat perquè han d'anar a fer una aventura amb un grup de ximpanzés. Però just abans de començar, es fa un esquinç al turmell i s'ha de quedar tot sol a la nau Tortuga fent repòs. Però la cosa no li anirà tan malament, perquè vindrà una cria de ximpanzé i l'ajudarà a entendre més coses d'aquests simis.</desc>
+    <length units="minutes">00:21:46</length>
   </programme>
-  <programme start="20261227041922 +0000" channel="sx3" stop="20261227043052 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">L'instint de la Guineta</sub-title>
-    <desc lang="ca">Les guineus, com tots sabeu, tenen un instint molt desenvolupat. La Guineta vol resoldre el misteri de la desaparició de les nous del rebost del cau, només refiant-se del seu instint. Però en comptes de pensar-s'ho bé abans d'acusar algú, ho fa indiscriminadament, cosa que provoca tensions i malentesos.</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261227132658 +0000" channel="sx3" stop="20261227134914 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Mossecs d'ant</sub-title>
+    <desc lang="ca">Com que avui és festa i l'equip Kratt no té cap aventura, el Chris i el Martin han pensat anar d'acampada. Quan són al camp, coneixen una cria d'ant que ha perdut la mare i es veuen obligats a complir una missió: mirar que mare i fill es retrobin. Per aconseguir-ho, però, hauran de superar uns quants obstacles.</desc>
+    <length units="minutes">00:22:16</length>
   </programme>
 </tv>
