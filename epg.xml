@@ -1,90 +1,94 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261228040000 +0000" channel="tv3" stop="20261228044454 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:44:54</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261228153412 +0000" channel="tv3" stop="20261228161728 +0000">
+    <title lang="ca">Terra de fortuna</title>
+    <sub-title lang="ca">A la recerca del tresor</sub-title>
+    <desc lang="ca">Després d'anys de prospeccions sense èxit, les petrolieres internacionals es comencen a retirar d'Stavanger. La notícia sacseja tota la ciutat, especialment en Christian Nyman, bussejador de plataforma, i la Toril Torstensen, que surt amb un treballador nord-americà de la companyia Shell. Mentrestant, l'Ingrid Nyman pren una decisió que marcarà tota la seva família.</desc>
+    <length units="minutes">00:43:16</length>
   </programme>
-  <programme start="20261228044454 +0000" channel="tv3" stop="20261228054454 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Anibal Martínez Quintet</sub-title>
-    <desc lang="ca">Ens visita el guitarrista i compositor argentí Anibal Martínez, qui sembla haver trobat en l'escena de Barcelona l'espai idoni per desenvolupar tot el seu talent en l'experimentació musical. Ofereix un repertori d'àmplia freqüència, des del swing contemporani als ritmes més tradicionals sud-americans, acompanyat al quintet per músics reconeguts i estimats a casa nostra: Rai Ferrer al contrabaix, Ramón Ángel Rey a la bateria, Gilberto Rivero al saxo tenor i Juan Salvador'Voro'García a la trompeta.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261228161728 +0000" channel="tv3" stop="20261228171124 +0000">
+    <title lang="ca">Terra de fortuna</title>
+    <sub-title lang="ca">No fumeu</sub-title>
+    <desc lang="ca">La companyia Phillips Petroleum prohibeix fumar a la plataforma Ocean Viking. L'alcalde d'Stavanger sospita que aquesta prohibició podria ser un senyal que han trobat petroli. La Toril Torstensen es veu obligada a prendre una decisió inevitable.</desc>
+    <length units="minutes">00:53:56</length>
   </programme>
-  <programme start="20261228042422 +0000" channel="tv3" stop="20261228051204 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">L'estetoscopi</sub-title>
-    <desc lang="ca">L'estetoscopi té dos punts de vista: l'estri que porten els metges penjats al coll com qui porta un collaret o aquell aparell que et posen a l'esquena o a la panxa que et fa fotre un salt de tan fred que està. Ens visita Ypnosi, un grup que a les xarxes es descriu com a post eroski psycho funk. No sabem què és, però semblen simpàtics. Interpreten 'La història', amb Arnau Tordera i Laia Glück. A 'Històries per passejar el gos', portem la Lluna a l'incendi del circ de Niterói (el Brasil), el 1961.</desc>
-    <length units="minutes">00:47:42</length>
+  <programme start="20261228155034 +0000" channel="tv3" stop="20261228164956 +0000">
+    <title lang="ca">Una altra història</title>
+    <sub-title lang="ca">Palau Episcopal de Solsona</sub-title>
+    <desc lang="ca">Moltes històries guarden de ben segur les parets del Palau Episcopal de Solsona, residència dels bisbes des de que es constituí la diòcesi. Avui l'Albert Om amb l'equip d'historiadors descobriran com es podia castigar en Franco als anys 40, coneixeran l'origen de la Fira de teatre de Tàrrega i veuran per primera vegada trist al 'Rovelló', el gos que va crear als 60 en Josep Vallverdú que enguany fa 100 anys.</desc>
+    <length units="minutes">00:59:22</length>
   </programme>
-  <programme start="20261228051204 +0000" channel="tv3" stop="20261228053159 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Joan Colomo</sub-title>
-    <desc lang="ca">Component de bandes com Zeidun, The Unfinished Sympathy o La Célula Durmiente, Joan Colomo fa més d'una dècada que signa discos sota el seu nom i desplega un cançoner pop-rock que sona crític i tendre al mateix temps. Al llarg d'un grapat de discos, el músic de Sant Celoni ha cantat a l'amistat, a l'amor, a la natura, però també a la lenta degradació del nostre planeta i al caos i sense sentit actual en què vivim.  Joan Colomo, veu i guitarra Guille Caballero, teclats i veus Pau Albà, bateria i veus Xavi Garcia, baix i veus Mau Boada, banjo i guitarra  'Tot és molt difícil' 'Salvem el planeta!' 'Extinció final' 'Màgic' 'Filles d'internet' 'Brossa nova espacial' 'El xiprer'  Localització: Enregistrat als peus del Montnegre, a Sant Celoni Data: 21 de gener del 2025</desc>
-    <length units="minutes">00:19:55</length>
+  <programme start="20261228164956 +0000" channel="tv3" stop="20261228172121 +0000">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Tonyina, devorador devorat</sub-title>
+    <desc lang="ca">És bo menjar tonyina? Té Anisakis? Conté uns nivells de mercuri tolerables? Està encara a la vora de l'extinció? Ara hi ha granges d'engreix. Com s'ho fan per pescar-les vives? La tonyina és un Fórmula 1 submarí. Accelera de 0 a 70 km/h en un no res i neda 200 quilòmetres al dia. És un producte de luxe. Tot i que té traces de mercuri, la seva carn és tan apreciada que la sobrepesca ha estat a gairebé a punt d'acabar amb l'espècie. Però gràcies a les restriccions, la situació sembla millorar. Anem a pescar tonyines amb una biòloga per posar-los sensors. Així s'obtenen dades sobre el comportament i la població en la Mediterrània. Georgina Pujol busseja entre tonyines de 200 kg en una gàbia d'engreix de l'empresa Balfegó. Com que és un gran depredador, aquest peix acumula metalls pesants. El Laboratori de Toxicologia de la Universitat Rovira i Virgili, analitza els nivells de mercuri de la Georgina i li expliquen quins efectes té aquest metall en el cos.</desc>
+    <length units="minutes">00:31:25</length>
   </programme>
-  <programme start="20261228040000 +0000" channel="tvi" stop="20261228044454 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:44:54</length>
+  <programme start="20261228154953 +0000" channel="tv3" stop="20261228184948 +0000">
+    <title lang="ca">Trump compareix després de l''atac de precisió' dels EUA a Cuba</title>
+    <sub-title lang="ca">4275</sub-title>
+    <length units="minutes">02:59:55</length>
   </programme>
-  <programme start="20261228044454 +0000" channel="tvi" stop="20261228054454 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Anibal Martínez Quintet</sub-title>
-    <desc lang="ca">Ens visita el guitarrista i compositor argentí Anibal Martínez, qui sembla haver trobat en l'escena de Barcelona l'espai idoni per desenvolupar tot el seu talent en l'experimentació musical. Ofereix un repertori d'àmplia freqüència, des del swing contemporani als ritmes més tradicionals sud-americans, acompanyat al quintet per músics reconeguts i estimats a casa nostra: Rai Ferrer al contrabaix, Ramón Ángel Rey a la bateria, Gilberto Rivero al saxo tenor i Juan Salvador'Voro'García a la trompeta.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261228153053 +0000" channel="tvi" stop="20261228160906 +0000">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">En Lluís se surt amb la seva</sub-title>
+    <desc lang="ca">En Lluís i la Marina són a Saragossa. Tot és molt fàcil... Ara que en Joan ha desactivat el xantatge, l'Oriol té un pla alternatiu. La Maribel no vol estar a casa i es queda fins tard a la cuina amb en Sergi. Torna la tensió entre tots dos. L'Ernest demana a en Claudi que el deixi tornar a la feina. Li diu que no, però la seva única preocupació, ara, és recuperar l'Estel.</desc>
+    <length units="minutes">00:38:13</length>
   </programme>
-  <programme start="20261228010000 +0000" channel="324" stop="20261228060000 +0000">
+  <programme start="20261228160906 +0000" channel="tvi" stop="20261228165034 +0000">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">En Claudi se n'anirà amb l'Estel</sub-title>
+    <desc lang="ca">En Claudi i l'Estel han decidit marxar. Necessiten diners i en Claudi s'hi posa. L'Ernest es converteix en un confident inesperat. A la cuina, en Casellas s'adona que no pot seguir amagant el seu secret. La Maribel i en Ricard, després d'una greu enganxada, han de fer alguna cosa. Abans, a la cuina, la noia ha de fer front al fet que tots saben que hi va ser fins tard amb en Sergi. La Mercè aconsegueix que la Marta i en Mauri es trobin cara a cara. I descobrirem una cosa inquietant del passat d'en Mauri.</desc>
+    <length units="minutes">00:41:28</length>
+  </programme>
+  <programme start="20261228143000 +0000" channel="324" stop="20261228163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7433</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261228163000 +0000" channel="324" stop="20261228170000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12076</sub-title>
+    <sub-title lang="ca">12080</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261228060000 +0000" channel="324" stop="20261228070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12076</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261228153938 +0000" channel="esport3" stop="20261228163138 +0000">
+    <title lang="ca">A tocar de l'aigua</title>
+    <sub-title lang="ca">El Segre IV; les valls del Corb</sub-title>
+    <desc lang="ca">En el nostre periple pel Segre i el seus afluents, en aquest capítol d''A tocar de l'aigua' recorrerem el Corb, aquest riu que passa per les comarques de la Conca de Barberà, l'Urgell, el Pla d'Urgell i el Segrià. Sabrem per què hi ha dos rius Corbs i coneixerem el patrimoni arquitectònic i etnogràfic d'aquestes valls. Sempre dalt de la nostra bicicleta i, en la mesura que ens sigui possible, arran de l'aigua, tan preuada en aquestes contrades.</desc>
+    <length units="minutes">00:52:00</length>
   </programme>
-  <programme start="20261228040603 +0000" channel="esport3" stop="20261228050914 +0000">
-    <title lang="ca">Trial</title>
-    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
-    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
-    <length units="minutes">01:03:11</length>
+  <programme start="20261228163138 +0000" channel="esport3" stop="20261228171829 +0000">
+    <title lang="ca">País d'altura</title>
+    <sub-title lang="ca">Costa Brava</sub-title>
+    <desc lang="ca">La Costa Brava és molt més que cales de postal: és tramuntana, artistes, pirates, rucs catalans, Dalí i racons que et fan pensar que el paradís existeix.</desc>
+    <length units="minutes">00:46:51</length>
   </programme>
-  <programme start="20261228050914 +0000" channel="esport3" stop="20261228055152 +0000">
-    <title lang="ca">Espòiler</title>
-    <sub-title lang="ca">67</sub-title>
-    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <length units="minutes">00:42:38</length>
+  <programme start="20261228152327 +0000" channel="sx3" stop="20261228160620 +0000">
+    <title lang="ca">Doraemon: Corre, Doraemon! El gran premi galàctic</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">DORAEMON: CORRE, DORAEMON! EL GRAN PREMI GALÀCTIC 'Hashire Doraemon! Ginga guranpuri'Direcció: Sôichirô ZenGuió: Fujio F. FujikoProducció: TV Asahi, ADK, Shin Ei Animation, Asatsu-DK, Bakugan Zoobles Comics, Dongwon Films, KBSAny: 2011Durada: 50País: JapóMúsica: Kan SawadaFotografia: AnimacióEn Doraemon viatja al segle XXII per assistir a una trobada d'exalumnes de l'escola de robots. Allà té una topada amb l'Alex Depon, un famós pilot que ha guanyat diverses vegades la cursa galàctica de cotxes i que es riu d'en Doraemon perquè no té orelles de gat. Quan en Nobita s'assabenta que el guanyador de la cursa galàctica pot demanar qualsevol premi, decideix participar-hi per regalar-li unes orelles a en Doraemon.</desc>
+    <length units="minutes">00:42:53</length>
   </programme>
-  <programme start="20261228044130 +0000" channel="sx3" stop="20261228045305 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">La vida dels grans</sub-title>
-    <desc lang="ca">En Martís ha decidit que ja és gran i pot anar-se'n a viure tot sol amb els seus germans. En Pinxo se'n vol anar amb el seu amic: excavaran un cau sota un arbre, menjaran quan els doni la gana i se n'aniran a dormir a l'hora que els vingui de gust. Quan se n'assabenten, la Guineta i en Timbal se'n van a buscar-los, perquè ells també volen viure com els grans.</desc>
-    <length units="minutes">00:11:35</length>
-  </programme>
-  <programme start="20261228045305 +0000" channel="sx3" stop="20261228045945 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Va, Bitzer, va!</sub-title>
-    <desc lang="ca">El Bitzer ha estat vençut i humiliat pel gos del Ben, el Lexie, en la cursa del Gran Premi de karts. En veure aquest escarni que ha patit el seu amic, el Shaun decideix fer alguna cosa perquè la pròxima vegada les coses siguin una mica diferents.1</desc>
-    <length units="minutes">00:06:40</length>
+  <programme start="20261228160620 +0000" channel="sx3" stop="20261228163441 +0000">
+    <title lang="ca">Fuet</title>
+    <sub-title lang="ca">El 25 de desembre, Fuet, Fuet, Fuet</sub-title>
+    <desc lang="ca">L'Eda i la Kiry, alienígenes del planeta Miau, aterren a Catalunya per veure si per fi aconsegueixen trobar en Fuet. Potser per festes tindran més sort. Aquest cop arribaran a casa dels García per intentar-ho, però en lloc del Fuet, el que hi trobaran seran alguns personatges històrics com els germans Escipions, Ermessenda de Carcassona, Jaume I, Antoni Gaudí o Francisco Franco. Què passarà? Com diu el clàssic nadalenc: 'El 25 de desembre, Fuet, Fuet, Fuet.' 'Fuet, una història de Nadal' és un especial de 30 minuts de l'exitosa sèrie 'FUET'.</desc>
+    <length units="minutes">00:28:21</length>
   </programme>
 </tv>
