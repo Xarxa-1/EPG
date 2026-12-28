@@ -1,96 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20261227205000 +0000" channel="tv3" stop="20261227225819 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">02:08:19</length>
+  <programme start="20261228040000 +0000" channel="tv3" stop="20261228044454 +0000">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="minutes">00:44:54</length>
   </programme>
-  <programme start="20261227225819 +0000" channel="tv3" stop="20261227233414 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Post Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Els partits de la Lliga Endesa masculina de bàsquet a TV3, Esport3 i 3Cat.</desc>
-    <length units="minutes">00:35:55</length>
+  <programme start="20261228044454 +0000" channel="tv3" stop="20261228054454 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Anibal Martínez Quintet</sub-title>
+    <desc lang="ca">Ens visita el guitarrista i compositor argentí Anibal Martínez, qui sembla haver trobat en l'escena de Barcelona l'espai idoni per desenvolupar tot el seu talent en l'experimentació musical. Ofereix un repertori d'àmplia freqüència, des del swing contemporani als ritmes més tradicionals sud-americans, acompanyat al quintet per músics reconeguts i estimats a casa nostra: Rai Ferrer al contrabaix, Ramón Ángel Rey a la bateria, Gilberto Rivero al saxo tenor i Juan Salvador'Voro'García a la trompeta.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261227220409 +0000" channel="tv3" stop="20261227224814 +0000">
-    <title lang="ca">Els habitants de la fi del món</title>
-    <sub-title lang="ca">Noruega</sub-title>
-    <desc lang="ca">Ben Fogle visita una illa remota de Noruega on viuen l'Elena i la seva parella Frode, que hi han construït el seu somni durant 20 anys. Allà descobreix les dificultats extremes de viure-hi i participa en la construcció d'un hostal, comprovant que és un dels llocs més durs del món per aixecar-lo.</desc>
-    <length units="minutes">00:44:05</length>
+  <programme start="20261228042422 +0000" channel="tv3" stop="20261228051204 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">L'estetoscopi</sub-title>
+    <desc lang="ca">L'estetoscopi té dos punts de vista: l'estri que porten els metges penjats al coll com qui porta un collaret o aquell aparell que et posen a l'esquena o a la panxa que et fa fotre un salt de tan fred que està. Ens visita Ypnosi, un grup que a les xarxes es descriu com a post eroski psycho funk. No sabem què és, però semblen simpàtics. Interpreten 'La història', amb Arnau Tordera i Laia Glück. A 'Històries per passejar el gos', portem la Lluna a l'incendi del circ de Niterói (el Brasil), el 1961.</desc>
+    <length units="minutes">00:47:42</length>
   </programme>
-  <programme start="20261227224814 +0000" channel="tv3" stop="20261227233143 +0000">
-    <title lang="ca">Els habitants de la fi del món</title>
-    <sub-title lang="ca">Portugal</sub-title>
-    <desc lang="ca">Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.</desc>
-    <length units="minutes">00:43:29</length>
+  <programme start="20261228051204 +0000" channel="tv3" stop="20261228053159 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Joan Colomo</sub-title>
+    <desc lang="ca">Component de bandes com Zeidun, The Unfinished Sympathy o La Célula Durmiente, Joan Colomo fa més d'una dècada que signa discos sota el seu nom i desplega un cançoner pop-rock que sona crític i tendre al mateix temps. Al llarg d'un grapat de discos, el músic de Sant Celoni ha cantat a l'amistat, a l'amor, a la natura, però també a la lenta degradació del nostre planeta i al caos i sense sentit actual en què vivim.  Joan Colomo, veu i guitarra Guille Caballero, teclats i veus Pau Albà, bateria i veus Xavi Garcia, baix i veus Mau Boada, banjo i guitarra  'Tot és molt difícil' 'Salvem el planeta!' 'Extinció final' 'Màgic' 'Filles d'internet' 'Brossa nova espacial' 'El xiprer'  Localització: Enregistrat als peus del Montnegre, a Sant Celoni Data: 21 de gener del 2025</desc>
+    <length units="minutes">00:19:55</length>
   </programme>
-  <programme start="20261227205003 +0000" channel="tv3" stop="20261227225458 +0000">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77).</desc>
-    <length units="minutes">02:04:55</length>
+  <programme start="20261228040000 +0000" channel="tvi" stop="20261228044454 +0000">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="minutes">00:44:54</length>
   </programme>
-  <programme start="20261227223740 +0000" channel="tvi" stop="20261227225246 +0000">
-    <title lang="ca">Retalls</title>
-    <sub-title lang="ca">Avel·lí Artís Gener 'Tísner'</sub-title>
-    <desc lang="ca">'Retalls' és un programa que proposa un perfil biogràfic de diferents personatges de la cultura catalana que ja no hi són.A partir del material audiovisual provinent del banc d'imatges de TVC es reconstrueix la vida d'aquests personatges. El material de base el proporcionen les desenes d'entrevistes, d'esdeveniments i d'imatges que ens proporciona el Departament de Documentació i que s'han recopilat en els 20 anys de vida de TVC.En aquesta ocasió presentem una sèrie de 10 capítols sobre escriptors catalans morts.Són peces de caràcter divulgatiu destinades a un públic jove i adult. Les característiques del programa -que presenta informació escrita en pantalla com a element de continuïtat al costat de les imatges- permeten pensar que també pot ser una eina didàctica per a alumnes a partir de l'últim cicle de Primària.</desc>
-    <length units="minutes">00:15:06</length>
+  <programme start="20261228044454 +0000" channel="tvi" stop="20261228054454 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Anibal Martínez Quintet</sub-title>
+    <desc lang="ca">Ens visita el guitarrista i compositor argentí Anibal Martínez, qui sembla haver trobat en l'escena de Barcelona l'espai idoni per desenvolupar tot el seu talent en l'experimentació musical. Ofereix un repertori d'àmplia freqüència, des del swing contemporani als ritmes més tradicionals sud-americans, acompanyat al quintet per músics reconeguts i estimats a casa nostra: Rai Ferrer al contrabaix, Ramón Ángel Rey a la bateria, Gilberto Rivero al saxo tenor i Juan Salvador'Voro'García a la trompeta.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261227225547 +0000" channel="tvi" stop="20261228002947 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">La mort de Guillem</sub-title>
-    <desc lang="ca">LA MORT DE GUILLEMProductores: Som*Batabat, Lastor Media i Suica Films, en coproducció amb TV3 i À Punt, 2020Direcció: Carlos Marques-MarcetGuionistes: Alfred Pérez-Fargas i Roger DanèsDirecció de fotografia: Àlex García MartínezMúsica original: TarquimIntèrprets: Pablo Molinero (Guillem Agulló-pare), Gloria March (Carme Salvador-mare), Jany Collado (Guillem Agulló-fill), Mar Linares (Betlem Agulló-germana), Bàrbara Calatayud (Carmina Agulló-germana), Xavi Giménez (Toni Montesinos), Diego Braguinsky (Virgilio Latorre), Jordi Bateller (Taxema Laullón), Carles Martínez (José María Morató) i Miguel León (Voro)Sinopsi:Guillem Agulló i Salvador, un jove de divuit anys militant de l'esquerra independentista i contra el feixisme, és assassinat d'una punyalada al cor per un grup de neonazis l'11 d'abril del 1993. Destrossats, els seus pares, Guillem i Carme, lluitaran perquè no es manipuli la mort del seu fill i perquè no sigui considerada fruit d'una simple baralla entre bandes. El camí, ple d'obstacles i amenaces i enmig d'una guerra bruta mediàtica, estarà a punt de destrossar la família, que haurà d'aprendre a viure fent el dol per la mort d'un fill mentre lluita per la seva memòria, una memòria que de mica en mica esdevé el símbol d'una causa que ells mai no haurien pensat encapçalar.'La mort de Guillem' compta amb el suport de la Conselleria d'Educació, Cultura i Esport de la Generalitat Valenciana, l'Institut Valencià de Cultura i l'Institut Català de les Empreses Culturals, així com amb la col·laboració d'IB3, la Conselleria de Participació, Transparència, Cooperació Democràtica de la Generalitat Valenciana i Verkami.</desc>
-    <length units="minutes">01:34:00</length>
-  </programme>
-  <programme start="20261227215000 +0000" channel="324" stop="20261227230000 +0000">
+  <programme start="20261228010000 +0000" channel="324" stop="20261228060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12074</sub-title>
+    <sub-title lang="ca">12076</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:10:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261227230000 +0000" channel="324" stop="20261228003000 +0000">
+  <programme start="20261228060000 +0000" channel="324" stop="20261228070000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12075</sub-title>
+    <sub-title lang="ca">12076</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261227222236 +0000" channel="esport3" stop="20261227224836 +0000">
-    <title lang="ca">Top gols La Lliga</title>
-    <sub-title lang="ca">Jornada 17</sub-title>
-    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <length units="minutes">00:26:00</length>
+  <programme start="20261228040603 +0000" channel="esport3" stop="20261228050914 +0000">
+    <title lang="ca">Trial</title>
+    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
+    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
+    <length units="minutes">01:03:11</length>
   </programme>
-  <programme start="20261227224836 +0000" channel="esport3" stop="20261227231909 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
-    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
-    <length units="minutes">00:30:33</length>
+  <programme start="20261228050914 +0000" channel="esport3" stop="20261228055152 +0000">
+    <title lang="ca">Espòiler</title>
+    <sub-title lang="ca">67</sub-title>
+    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
+    <length units="minutes">00:42:38</length>
   </programme>
-  <programme start="20261227222124 +0000" channel="sx3" stop="20261227224134 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Aventura al·lucinant a l'Amazònia (1a part)</sub-title>
-    <desc lang="ca">L'Aviva està desesperada: vol inventar alguna cosa gran, especial, i no se li acut cap idea. En Chris i en Martin, engrescats amb buscar dofins de l'Amazones, decideixen aparcar per un moment la missió i ajudar la seva amiga. La natura sempre ha sigut font d'inspiració, així doncs, per què no explorar junts les fantàstiques criatures de la selva amazònica? Però ai las! Sense que ho sàpiguen hi ha algú que els està espiant, algú que té plans molt diferents per aquesta regió tan important del planeta.</desc>
-    <length units="minutes">00:20:10</length>
+  <programme start="20261228044130 +0000" channel="sx3" stop="20261228045305 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La vida dels grans</sub-title>
+    <desc lang="ca">En Martís ha decidit que ja és gran i pot anar-se'n a viure tot sol amb els seus germans. En Pinxo se'n vol anar amb el seu amic: excavaran un cau sota un arbre, menjaran quan els doni la gana i se n'aniran a dormir a l'hora que els vingui de gust. Quan se n'assabenten, la Guineta i en Timbal se'n van a buscar-los, perquè ells també volen viure com els grans.</desc>
+    <length units="minutes">00:11:35</length>
   </programme>
-  <programme start="20261227224134 +0000" channel="sx3" stop="20261227230212 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Aventura al·lucinant a l'Amazònia (2a part)</sub-title>
-    <desc lang="ca">En Zach, la Donita, en Gourmand i la Paisley estan decidits a arrasar la selva amazònica i apoderar-se de totes les riqueses animals pels seus propis i malvats propòsits. Han fet presos en Chris i en Martin, però la bona notícia és que l'Aviva ha retrobat la inspiració i ja treballa en un magnífic invent que potser servirà per aturar el desastre. La Koki, per la seva banda, ha desxifrat on és el campament dels dolents: aconseguirà rescatar els germans Kratt?</desc>
-    <length units="minutes">00:20:38</length>
+  <programme start="20261228045305 +0000" channel="sx3" stop="20261228045945 +0000">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Va, Bitzer, va!</sub-title>
+    <desc lang="ca">El Bitzer ha estat vençut i humiliat pel gos del Ben, el Lexie, en la cursa del Gran Premi de karts. En veure aquest escarni que ha patit el seu amic, el Shaun decideix fer alguna cosa perquè la pròxima vegada les coses siguin una mica diferents.1</desc>
+    <length units="minutes">00:06:40</length>
   </programme>
 </tv>
