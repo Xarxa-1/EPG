@@ -1,90 +1,92 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261229020000 +0000" channel="tv3" stop="20261229040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12085</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <programme start="20261229143000 +0000" channel="tv3" stop="20261229153732 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7434</sub-title>
+    <length units="minutes">01:07:32</length>
+  </programme>
+  <programme start="20261229153732 +0000" channel="tv3" stop="20261229162155 +0000">
+    <title lang="ca">Terra de fortuna</title>
+    <sub-title lang="ca">La casa d'estiu</sub-title>
+    <desc lang="ca">La fàbrica dels Nyman travessa una greu crisi i en Fredrik Nyman ha de trobar una sortida per salvar-la. L'Anna Hellevik veu l'ocasió d'ajudar el seu futur sogre i comença a moure fils d'amagat. La Toril Torstensen rep l'ajuda inesperada d'una amistat.</desc>
+    <length units="minutes">00:44:23</length>
+  </programme>
+  <programme start="20261229150047 +0000" channel="tv3" stop="20261229154803 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 31</sub-title>
+    <desc lang="ca">Aquesta setmana trobareu millors moments parlant sobre la cafetera, la gomina, la barretina i el llevataps. Quatre objectes que només tenen relació en aquest capítol de 'La Renaixença'. Ens han visitat el Mag Lari, en Lluís Soler, en Triquell i la Khady Drame. Tenim molta sort de rebre visites de gent amb qui no només riem, sinó que també aprenem. Podeu gaudir de les converses completes recuperant els capítols sencers.</desc>
+    <length units="minutes">00:47:16</length>
+  </programme>
+  <programme start="20261229154803 +0000" channel="tv3" stop="20261229164946 +0000">
+    <title lang="ca">Una altra història</title>
+    <sub-title lang="ca">Institut Pere Mata de Reus</sub-title>
+    <desc lang="ca">Aquesta setmana L'Albert Om i l'equip d'historiadors viatgen fins a Reus a l'Institut Pere Mata, per seguir fent la tria dels 100 objectes que aniran al Museu d'Història de Catalunya. Hauran de triar entre les joies d'una mezzosoprano que va fer carrera als Estats Units als 50, un bust de la República amagat a una papereria durant tos els anys de la dictadura o una tovallola de l'Exposició Internacional de 1929 de Barcelona.</desc>
+    <length units="minutes">01:01:43</length>
+  </programme>
+  <programme start="20261229150028 +0000" channel="tv3" stop="20261229160023 +0000">
+    <title lang="ca">Ocasionals Informatius</title>
+    <sub-title lang="ca">- Feijóo compareix després de la ronda de consultes amb el rei</sub-title>
+    <length units="minutes">00:59:55</length>
+  </programme>
+  <programme start="20261229143000 +0000" channel="tvi" stop="20261229153732 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7434</sub-title>
+    <length units="minutes">01:07:32</length>
+  </programme>
+  <programme start="20261229153037 +0000" channel="tvi" stop="20261229160813 +0000">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">En Mauri explica com va començar tot</sub-title>
+    <desc lang="ca">En Mauri, que reacciona després de parlar amb la Marta, es vol disculpar amb mossèn Bernat i li explica com va començar el seu calvari. A can Flaquer celebren l'aniversari de casament amb uns problemes que ni s'imaginaven. A la cuina, en Sergi sobreprotegeix en Casellas i el secret del xef està en perill. Mentrestant, la Lídia està sorpresa pel fet que en Claudi hagi deixat la direcció de la fonda, i vol saber si l'Ernest en sap els motius.</desc>
+    <length units="minutes">00:37:36</length>
+  </programme>
+  <programme start="20261229143000 +0000" channel="324" stop="20261229163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7434</sub-title>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261229040000 +0000" channel="tv3" stop="20261229044617 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">Dusan's Flying Blues Band</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="minutes">00:46:17</length>
+  <programme start="20261229163000 +0000" channel="324" stop="20261229170000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12089</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261229021414 +0000" channel="tv3" stop="20261229025731 +0000">
-    <title lang="ca">Els habitants de la fi del món</title>
-    <sub-title lang="ca">Portugal</sub-title>
-    <desc lang="ca">Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.</desc>
-    <length units="minutes">00:43:17</length>
+  <programme start="20261229121101 +0000" channel="esport3" stop="20261229151028 +0000">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <length units="minutes">02:59:27</length>
   </programme>
-  <programme start="20261229025731 +0000" channel="tv3" stop="20261229042213 +0000">
-    <title lang="ca">L'última filla</title>
+  <programme start="20261229151028 +0000" channel="esport3" stop="20261229153632 +0000">
+    <title lang="ca">GR Barcelona</title>
+    <sub-title lang="ca">Miradors que ens miren</sub-title>
+    <desc lang="ca">'Estem rodejats de miradors silenciosos que només hi són si puges a veure'ls.'Hi ha llocs des d'on es pot contemplar la ciutat en la seva totalitat, sencera, des de les altures. Barcelona té el privilegi de comptar amb miradors impressionants que et descobreixen una realitat plena de matisos. Es començarà veient com desperta el dia des del Mirador del Carmel amb el fotògraf Sergi Periche, es seguirà vigilant el trànsit des de l'helicòpter del Civicat, es repassarà els miradors més coneguts de la ciutat (Colom, el Telefèric del Port, Montjuïc,el mirador de l'aeroport, el Tibidabo, terrasses d'hotels i la torre del rellotge de Gràcia), es pujarà a la teulada de Santa Maria del Mar amb Fra Vicenç, l'organista de la basílica, per presenciar la sintonia de campanes de Ciutat Vella, es farà running per la carretera de les aigües i s'acabarà a l'Observatori Fabra, sopant amb estrelles i mirant la lluna amb el seu telescopi centenari.</desc>
+    <length units="minutes">00:26:04</length>
+  </programme>
+  <programme start="20261229144830 +0000" channel="sx3" stop="20261229150846 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">La criatura més forta! L'Emperador Kaido de les Bèsties!</sub-title>
+    <desc lang="ca">En Sanji, la Nami i la resta dels del Barret de Palla que van marxar de Dressrosa, viuen una gran aventura en una illa d'allò més singular. Llavors, descendeix del cel el pirata que diuen que és el més fort del cel, del mar i de la terra.</desc>
+    <length units="minutes">00:20:16</length>
+  </programme>
+  <programme start="20261229150846 +0000" channel="sx3" stop="20261229154448 +0000">
+    <title lang="ca">Doraemon: En Nobita i la reina emmascarada</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.</desc>
-    <length units="minutes">01:24:42</length>
-  </programme>
-  <programme start="20261229020000 +0000" channel="tvi" stop="20261229040000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12085</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261229040000 +0000" channel="tvi" stop="20261229044617 +0000">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">- Dusan's Flying Blues Band</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:46:17</length>
-  </programme>
-  <programme start="20261229010000 +0000" channel="324" stop="20261229060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12085</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
-  </programme>
-  <programme start="20261229060000 +0000" channel="324" stop="20261229070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12085</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
-  </programme>
-  <programme start="20261229021838 +0000" channel="esport3" stop="20261229041249 +0000">
-    <title lang="ca">Bàsquet Lliga Endesa ACB Masculina</title>
-    <sub-title lang="ca">Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77).</desc>
-    <length units="minutes">01:54:11</length>
-  </programme>
-  <programme start="20261229041249 +0000" channel="esport3" stop="20261229042910 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5609</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:16:21</length>
-  </programme>
-  <programme start="20261229020545 +0000" channel="sx3" stop="20261229022813 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Lady Caos</sub-title>
-    <desc lang="ca">L'Adrien decideix fer un documental sobre el seu pare, Gabriel Agreste, i demana ajuda al Nino i la Marinette. L'objectiu és entrevistar les persones que el van conèixer bé, com la Nathalie o la senyora Tsurugi. La Marinette intenta protegir els seus secrets convençuda que, d'aquesta manera, protegeix els sentiments del seu amor.</desc>
-    <length units="minutes">00:22:28</length>
-  </programme>
-  <programme start="20261229022813 +0000" channel="sx3" stop="20261229025002 +0000">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Tristanansi</sub-title>
-    <desc lang="ca">La Marinette està segura que la Nora i el seu company Brindille senten alguna cosa l'un per l'altre però no gosen dir-ho. Si amaguen els seus sentiments, hi ha el perill que girin l'esquena a l'amor. Per la Marinette és completament inconcebible i decideix intervenir-hi, per bé o per mal.</desc>
-    <length units="minutes">00:21:49</length>
+    <desc lang="ca">En Nobita va d'excursió amb la seva classe al museu de la prehistòria. Mentre visiten l'exposició, a la Shizuka li crida l'atenció un collaret de pedres i en Nobita li promet que viatjaran a la prehistòria per conèixer la persona que el portava. Malauradament, la màquina del temps està espatllada i la Shizuka acaba viatjant tota sola a l'edat de pedra. En Nobita, en Doraemon, en Gegant i en Suneo hauran d'anar a rescatar-la.</desc>
+    <length units="minutes">00:36:02</length>
   </programme>
 </tv>
