@@ -1,92 +1,90 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tvi">
-    <display-name>TV3Cat</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261229143000 +0000" channel="tv3" stop="20261229153732 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7434</sub-title>
-    <length units="minutes">01:07:32</length>
+  <channel id="tvi">
+    <display-name>TV3Cat</display-name>
+  </channel>
+  <programme start="20261229231731 +0000" channel="tv3" stop="20261230003156 +0000">
+    <title lang="ca">Nits Sense ficció</title>
+    <sub-title lang="ca">Els concerts de la Transició</sub-title>
+    <desc lang="ca">'ELS CONCERTS DE LA TRANSICIÓ' (2026) una producció de Ben Aisit amb la col·laboració de 3Cat, el suport de l' ICEC i de la Generalitat de Catalunya.Raimon es planta davant de quasi deu mil persones en un Palau d'Esports de Barcelona rodejat de policies. Aquell 30 d'octubre de 1975, amb Franco agonitzant, el cantautor de Xàtiva, amb la connivència de l'empresari Oriol Regàs, fa un concert que és tot un èxit de convocatòria, amb els màxims dirigents de l'oposició clandestina a primera fila. Les crides de Llibertat, amnistia, Estatut d'Autonomia deixen clar l'ambient del moment. Tres setmanes després mor Franco i, aprofitant els aires de canvi, Lluís Llach repeteix la fórmula el 15, 16 i 17 de gener de 1976 i, setmanes després, el 27 de febrer, és el torn de Quico Pi de la Serra. El Palau d'Esports viu, doncs, cinc nits que la història bateja com els Concerts de la Transició. Aquest documental reviu, amb nombrosos testimonis, material d'arxiu i actuacions musicals, la intrahistòria d'aquells concerts que tenen lloc en un entorn d'extrema tensió i violència.Equip:Direcció: Jordi Rovira i Plàcid Garcia-PlanasGuió: Jordi Rovira i Plàcid Garcia-PlanasRealització: Xavier BaigProductor: Maria Girbau i Marçal GirbauProductor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoMuntatge: Sergi Martí MaltasDirector de producció: Mariona OrdóñezGrafisme: Albert Aran</desc>
+    <length units="minutes">01:14:25</length>
   </programme>
-  <programme start="20261229153732 +0000" channel="tv3" stop="20261229162155 +0000">
-    <title lang="ca">Terra de fortuna</title>
-    <sub-title lang="ca">La casa d'estiu</sub-title>
-    <desc lang="ca">La fàbrica dels Nyman travessa una greu crisi i en Fredrik Nyman ha de trobar una sortida per salvar-la. L'Anna Hellevik veu l'ocasió d'ajudar el seu futur sogre i comença a moure fils d'amagat. La Toril Torstensen rep l'ajuda inesperada d'una amistat.</desc>
-    <length units="minutes">00:44:23</length>
+  <programme start="20261230003156 +0000" channel="tv3" stop="20261230021223 +0000">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">Concert 'Llach - Gener 76'</sub-title>
+    <desc lang="ca">El gener del 2026 va fer cinquanta anys dels concerts històrics de Lluís Llach al Palau dels Esports de Barcelona, unes actuacions que van transcendir la dimensió estrictament musical per convertir-se en una fita de llibertat, compromís i esperança col·lectiva, i que van donar lloc al disc 'Barcelona Gener 76'. Mig segle després, el Barnasants ens fa reviure aquest esperit en el concert 'Llach - Gener 76', amb direcció musical de Manel Camp i veus com Gemma Humet, Joan Reig i Borja Penalba, entre d'altres.Per garantir la màxima fidelitat i autenticitat, la direcció musical ha anat a càrrec de Manel Camp, autor dels arranjaments originals dels concerts del 1976. La seva presència assegura una connexió directa amb la sonoritat d'aquella època i, alhora, una adaptació subtil a les estètiques actuals. També forma part del projecte Santi Arisa, bateria del grup original que va acompanyar Llach l'any 1976. Amb ells, la memòria d'aquell equip –en què també hi havia Laura Almerich, Tete Matutano, Quique Cano i Quico Romeu– reviu en un nou context. Completen la formació Lluís Ribalta (bateria), Borja Penalba (guitarres i veus), Jordi Gas (baix i veus), Anna Bosch (teclats) i Sofia Intrago (flauta). Les veus principals són Gemma Humet i Joan Reig (Els Pets, Mesclat...), reconeguts 'llachians', que reinterpreten amb respecte, sensibilitat i força el mateix repertori que ara fa 50 anys va cantar Lluís Llach al Palau d'Esports.Fitxa artística:Manel Camp, direcció musical i pianoLluís Ribalta i Santi Arisa, bateriaBorja Penalba, guitarres i veusJordi Gas, baix i veusAnna Bosch, teclatsSofia Itriago, flautaGemma Humet i Joan Reig, veus principalsFermí Puig, Carles Girbau, Xavier Pintanel, idea, guió i direccióEsther Lázaro, direcció escènica i assessorament de guió BarnaSants. Cicle de cançó d'autor, produccióAgraïments: Txell Miras i Palau de la Música Catalana</desc>
+    <length units="minutes">01:40:27</length>
   </programme>
-  <programme start="20261229150047 +0000" channel="tv3" stop="20261229154803 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 31</sub-title>
-    <desc lang="ca">Aquesta setmana trobareu millors moments parlant sobre la cafetera, la gomina, la barretina i el llevataps. Quatre objectes que només tenen relació en aquest capítol de 'La Renaixença'. Ens han visitat el Mag Lari, en Lluís Soler, en Triquell i la Khady Drame. Tenim molta sort de rebre visites de gent amb qui no només riem, sinó que també aprenem. Podeu gaudir de les converses completes recuperant els capítols sencers.</desc>
-    <length units="minutes">00:47:16</length>
+  <programme start="20261229230136 +0000" channel="tv3" stop="20261230003644 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Pau, la força d'un silenci</sub-title>
+    <desc lang="ca">Pau, la força d'un silenciProductores :Televisió de Catalunya, Minoria Absoluta i Euskal Telebista amb el suport d'Institut Català de les Empreses Culturals. 2017Director : Manuel HuergaProductor : Francesc EscribanoProductora executiva TVC : Elisa PlazaGuió : Jordi Vallejo i Maria JaénDirector fotografia : Mario MonteroComposició musical : Xavi CapellasIntèrprets : Joan Pera( Pau Casals), Nao Albet (Pierre Fermat), Carme Sansa ( Frasquita Capdevila), Marc Cartes (Schneider), Albert Pérez (Antoine Giraud), Joan Carreras (Heimlich), Josean Bengoetxea (MIkel), David Bagès (Enric Casals), Manel Dueso ( Doctor Puig)Sinopsi :Exiliat a Prada de Conflent, Pau Casals, considerat el millor intèrpret del moment, ha decidit no tocar més en públic fins que la dictadura de Franco no caigui. Pierre, un jove francès a qui el mestre fa classes, intentarà convèncer-lo que faci un concert extraordinari que pot convertir-se en un homenatge a la llibertat.</desc>
+    <length units="minutes">01:35:08</length>
   </programme>
-  <programme start="20261229154803 +0000" channel="tv3" stop="20261229164946 +0000">
-    <title lang="ca">Una altra història</title>
-    <sub-title lang="ca">Institut Pere Mata de Reus</sub-title>
-    <desc lang="ca">Aquesta setmana L'Albert Om i l'equip d'historiadors viatgen fins a Reus a l'Institut Pere Mata, per seguir fent la tria dels 100 objectes que aniran al Museu d'Història de Catalunya. Hauran de triar entre les joies d'una mezzosoprano que va fer carrera als Estats Units als 50, un bust de la República amagat a una papereria durant tos els anys de la dictadura o una tovallola de l'Exposició Internacional de 1929 de Barcelona.</desc>
-    <length units="minutes">01:01:43</length>
+  <programme start="20261230003644 +0000" channel="tv3" stop="20261230013612 +0000">
+    <title lang="ca">Pau Casals, l'home que va fer sentir el silenci</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">'Pau Casals, l'home que va fer sentir el silenci' (2011), un documental de RBA Audiovisuales en coproducció amb TELEVISIÓ DE CATALUNYA i amb la col·laboració de Fundació Pau Casals, Memorial Democràtic i l'ICEC. Va fer sonar la música més sublim i la va fer callar allà on la pau, la justícia i la llibertat no eren respectades. La música no podia elevar els esperits mentre la gent patia, era humiliada o moria. Però, ¿podia potser donar una llum d'esperança, l'esperança que un món millor és possible?Pau Casals va ser un músic importantíssim, que ocupa un lloc molt destacat a la història de la música. Però també va ser un símbol perquè va encarnar com ningú i abans que tots la figura de l'artista compromès. Ho va fer fins al punt de sacrificar el seu art, de fer callar la música durant anys i fer sentir un silenci que va ser eloqüent com un clam de llibertat.Pau Casals va viure convençut que la música podia portar a un món millor, més fraternal i just. Un món nou que la realitat del segle més violent de la història va negar-li un cop i un altre. La lluita entre aquest ideal esperançat i aquesta realitat dolorosa va ser la vida de Pau Casals. En ella se centra aquest documental, fet amb la col·laboració de la Fundació Pau Casals, la participació directa de la viuda del mestre, Marta Casals Istomin, testimonis de grans músics i una detallada documentació que presenta materials poc coneguts dels arxius personals, alguns fins ara inèdits.Producció executiva: Jordi Sellas i Francisco Vargas EcheverríaProducció executiva TVC: Jordi Ambròs Producció: Susanna AlcorizaProducció delegada TVC: Ruth Llòria Direcció i guió: Jaume BoixAssessorament històric: Núria BallesterRealització: Miguel E. LópezDirecció de producció: Cristina BoschDirecció de fotografia: Raül FabregatMúsics: Eulàlia Subirà, Marina González, Bruna González, Minerva Comerma, Helena Castells, Gemma Dalmau, Clara Dalmau, Pere Puertas, Quim Puertas, Pau Codina, Jordi Claret i Fe</desc>
+    <length units="minutes">00:59:28</length>
   </programme>
-  <programme start="20261229150028 +0000" channel="tv3" stop="20261229160023 +0000">
-    <title lang="ca">Ocasionals Informatius</title>
-    <sub-title lang="ca">- Feijóo compareix després de la ronda de consultes amb el rei</sub-title>
-    <length units="minutes">00:59:55</length>
+  <programme start="20261229231731 +0000" channel="tvi" stop="20261230003156 +0000">
+    <title lang="ca">Nits Sense ficció</title>
+    <sub-title lang="ca">- Els concerts de la Transició</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:14:25</length>
   </programme>
-  <programme start="20261229143000 +0000" channel="tvi" stop="20261229153732 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7434</sub-title>
-    <length units="minutes">01:07:32</length>
+  <programme start="20261230003156 +0000" channel="tvi" stop="20261230021223 +0000">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">- Concert 'Llach - Gener 76'</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:40:27</length>
   </programme>
-  <programme start="20261229153037 +0000" channel="tvi" stop="20261229160813 +0000">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">En Mauri explica com va començar tot</sub-title>
-    <desc lang="ca">En Mauri, que reacciona després de parlar amb la Marta, es vol disculpar amb mossèn Bernat i li explica com va començar el seu calvari. A can Flaquer celebren l'aniversari de casament amb uns problemes que ni s'imaginaven. A la cuina, en Sergi sobreprotegeix en Casellas i el secret del xef està en perill. Mentrestant, la Lídia està sorpresa pel fet que en Claudi hagi deixat la direcció de la fonda, i vol saber si l'Ernest en sap els motius.</desc>
-    <length units="minutes">00:37:36</length>
-  </programme>
-  <programme start="20261229143000 +0000" channel="324" stop="20261229163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7434</sub-title>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261229163000 +0000" channel="324" stop="20261229170000 +0000">
+  <programme start="20261229230000 +0000" channel="324" stop="20261230003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12089</sub-title>
+    <sub-title lang="ca">12093</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
+  </programme>
+  <programme start="20261230003000 +0000" channel="324" stop="20261230010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12094</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261229121101 +0000" channel="esport3" stop="20261229151028 +0000">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <length units="minutes">02:59:27</length>
+  <programme start="20261229223304 +0000" channel="esport3" stop="20261229235835 +0000">
+    <title lang="ca">Tot Costa</title>
+    <sub-title lang="ca">El Barça torna a la feina amb el dubte de Joan Garcia</sub-title>
+    <desc lang="ca">El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández</desc>
+    <length units="minutes">01:25:31</length>
   </programme>
-  <programme start="20261229151028 +0000" channel="esport3" stop="20261229153632 +0000">
-    <title lang="ca">GR Barcelona</title>
-    <sub-title lang="ca">Miradors que ens miren</sub-title>
-    <desc lang="ca">'Estem rodejats de miradors silenciosos que només hi són si puges a veure'ls.'Hi ha llocs des d'on es pot contemplar la ciutat en la seva totalitat, sencera, des de les altures. Barcelona té el privilegi de comptar amb miradors impressionants que et descobreixen una realitat plena de matisos. Es començarà veient com desperta el dia des del Mirador del Carmel amb el fotògraf Sergi Periche, es seguirà vigilant el trànsit des de l'helicòpter del Civicat, es repassarà els miradors més coneguts de la ciutat (Colom, el Telefèric del Port, Montjuïc,el mirador de l'aeroport, el Tibidabo, terrasses d'hotels i la torre del rellotge de Gràcia), es pujarà a la teulada de Santa Maria del Mar amb Fra Vicenç, l'organista de la basílica, per presenciar la sintonia de campanes de Ciutat Vella, es farà running per la carretera de les aigües i s'acabarà a l'Observatori Fabra, sopant amb estrelles i mirant la lluna amb el seu telescopi centenari.</desc>
-    <length units="minutes">00:26:04</length>
+  <programme start="20261229235835 +0000" channel="esport3" stop="20261230003000 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5610</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:31:25</length>
   </programme>
-  <programme start="20261229144830 +0000" channel="sx3" stop="20261229150846 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">La criatura més forta! L'Emperador Kaido de les Bèsties!</sub-title>
-    <desc lang="ca">En Sanji, la Nami i la resta dels del Barret de Palla que van marxar de Dressrosa, viuen una gran aventura en una illa d'allò més singular. Llavors, descendeix del cel el pirata que diuen que és el més fort del cel, del mar i de la terra.</desc>
-    <length units="minutes">00:20:16</length>
+  <programme start="20261229234624 +0000" channel="sx3" stop="20261230000633 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Opòssum de butxaca</sub-title>
+    <desc lang="ca">Quan la colla va de missió per recuperar les ulleres de visió nocturna que ha perdut el Chris a l'aiguamoll dels Xiprers, descobreixen un marsupial, un opòssum, que té un problema semblant: és un animal que no té gaire bona vista. Per compensar-ho, però, té altres habilitats úniques. Al mateix temps, el xef Gormand troba la bossa d'invents del Chris i els vol utilitzar per capturar animals per fer un dels seus plats especials.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
-  <programme start="20261229150846 +0000" channel="sx3" stop="20261229154448 +0000">
-    <title lang="ca">Doraemon: En Nobita i la reina emmascarada</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">En Nobita va d'excursió amb la seva classe al museu de la prehistòria. Mentre visiten l'exposició, a la Shizuka li crida l'atenció un collaret de pedres i en Nobita li promet que viatjaran a la prehistòria per conèixer la persona que el portava. Malauradament, la màquina del temps està espatllada i la Shizuka acaba viatjant tota sola a l'edat de pedra. En Nobita, en Doraemon, en Gegant i en Suneo hauran d'anar a rescatar-la.</desc>
-    <length units="minutes">00:36:02</length>
+  <programme start="20261230000633 +0000" channel="sx3" stop="20261230002642 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Bandit, el turó de peus negres</sub-title>
+    <desc lang="ca">En Martin, impacient, surt a provar la nova Excavapedres de l'Aviva abans que estigui acabada. Vola sense control i s'estavella en una praderia oculta on queda encallat i hi troba una colónia desconeguda de turons de peus negres.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
 </tv>
