@@ -3,92 +3,88 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261228153412 +0000" channel="tv3" stop="20261228161728 +0000">
-    <title lang="ca">Terra de fortuna</title>
-    <sub-title lang="ca">A la recerca del tresor</sub-title>
-    <desc lang="ca">Després d'anys de prospeccions sense èxit, les petrolieres internacionals es comencen a retirar d'Stavanger. La notícia sacseja tota la ciutat, especialment en Christian Nyman, bussejador de plataforma, i la Toril Torstensen, que surt amb un treballador nord-americà de la companyia Shell. Mentrestant, l'Ingrid Nyman pren una decisió que marcarà tota la seva família.</desc>
-    <length units="minutes">00:43:16</length>
-  </programme>
-  <programme start="20261228161728 +0000" channel="tv3" stop="20261228171124 +0000">
-    <title lang="ca">Terra de fortuna</title>
-    <sub-title lang="ca">No fumeu</sub-title>
-    <desc lang="ca">La companyia Phillips Petroleum prohibeix fumar a la plataforma Ocean Viking. L'alcalde d'Stavanger sospita que aquesta prohibició podria ser un senyal que han trobat petroli. La Toril Torstensen es veu obligada a prendre una decisió inevitable.</desc>
-    <length units="minutes">00:53:56</length>
-  </programme>
-  <programme start="20261228155034 +0000" channel="tv3" stop="20261228164956 +0000">
-    <title lang="ca">Una altra història</title>
-    <sub-title lang="ca">Palau Episcopal de Solsona</sub-title>
-    <desc lang="ca">Moltes històries guarden de ben segur les parets del Palau Episcopal de Solsona, residència dels bisbes des de que es constituí la diòcesi. Avui l'Albert Om amb l'equip d'historiadors descobriran com es podia castigar en Franco als anys 40, coneixeran l'origen de la Fira de teatre de Tàrrega i veuran per primera vegada trist al 'Rovelló', el gos que va crear als 60 en Josep Vallverdú que enguany fa 100 anys.</desc>
-    <length units="minutes">00:59:22</length>
-  </programme>
-  <programme start="20261228164956 +0000" channel="tv3" stop="20261228172121 +0000">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Tonyina, devorador devorat</sub-title>
-    <desc lang="ca">És bo menjar tonyina? Té Anisakis? Conté uns nivells de mercuri tolerables? Està encara a la vora de l'extinció? Ara hi ha granges d'engreix. Com s'ho fan per pescar-les vives? La tonyina és un Fórmula 1 submarí. Accelera de 0 a 70 km/h en un no res i neda 200 quilòmetres al dia. És un producte de luxe. Tot i que té traces de mercuri, la seva carn és tan apreciada que la sobrepesca ha estat a gairebé a punt d'acabar amb l'espècie. Però gràcies a les restriccions, la situació sembla millorar. Anem a pescar tonyines amb una biòloga per posar-los sensors. Així s'obtenen dades sobre el comportament i la població en la Mediterrània. Georgina Pujol busseja entre tonyines de 200 kg en una gàbia d'engreix de l'empresa Balfegó. Com que és un gran depredador, aquest peix acumula metalls pesants. El Laboratori de Toxicologia de la Universitat Rovira i Virgili, analitza els nivells de mercuri de la Georgina i li expliquen quins efectes té aquest metall en el cos.</desc>
-    <length units="minutes">00:31:25</length>
-  </programme>
-  <programme start="20261228154953 +0000" channel="tv3" stop="20261228184948 +0000">
-    <title lang="ca">Trump compareix després de l''atac de precisió' dels EUA a Cuba</title>
-    <sub-title lang="ca">4275</sub-title>
-    <length units="minutes">02:59:55</length>
-  </programme>
-  <programme start="20261228153053 +0000" channel="tvi" stop="20261228160906 +0000">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">En Lluís se surt amb la seva</sub-title>
-    <desc lang="ca">En Lluís i la Marina són a Saragossa. Tot és molt fàcil... Ara que en Joan ha desactivat el xantatge, l'Oriol té un pla alternatiu. La Maribel no vol estar a casa i es queda fins tard a la cuina amb en Sergi. Torna la tensió entre tots dos. L'Ernest demana a en Claudi que el deixi tornar a la feina. Li diu que no, però la seva única preocupació, ara, és recuperar l'Estel.</desc>
-    <length units="minutes">00:38:13</length>
-  </programme>
-  <programme start="20261228160906 +0000" channel="tvi" stop="20261228165034 +0000">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">En Claudi se n'anirà amb l'Estel</sub-title>
-    <desc lang="ca">En Claudi i l'Estel han decidit marxar. Necessiten diners i en Claudi s'hi posa. L'Ernest es converteix en un confident inesperat. A la cuina, en Casellas s'adona que no pot seguir amagant el seu secret. La Maribel i en Ricard, després d'una greu enganxada, han de fer alguna cosa. Abans, a la cuina, la noia ha de fer front al fet que tots saben que hi va ser fins tard amb en Sergi. La Mercè aconsegueix que la Marta i en Mauri es trobin cara a cara. I descobrirem una cosa inquietant del passat d'en Mauri.</desc>
-    <length units="minutes">00:41:28</length>
-  </programme>
-  <programme start="20261228143000 +0000" channel="324" stop="20261228163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7433</sub-title>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261229020000 +0000" channel="tv3" stop="20261229040000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12085</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261228163000 +0000" channel="324" stop="20261228170000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12080</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+  <programme start="20261229040000 +0000" channel="tv3" stop="20261229044617 +0000">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Dusan's Flying Blues Band</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="minutes">00:46:17</length>
   </programme>
-  <programme start="20261228153938 +0000" channel="esport3" stop="20261228163138 +0000">
-    <title lang="ca">A tocar de l'aigua</title>
-    <sub-title lang="ca">El Segre IV; les valls del Corb</sub-title>
-    <desc lang="ca">En el nostre periple pel Segre i el seus afluents, en aquest capítol d''A tocar de l'aigua' recorrerem el Corb, aquest riu que passa per les comarques de la Conca de Barberà, l'Urgell, el Pla d'Urgell i el Segrià. Sabrem per què hi ha dos rius Corbs i coneixerem el patrimoni arquitectònic i etnogràfic d'aquestes valls. Sempre dalt de la nostra bicicleta i, en la mesura que ens sigui possible, arran de l'aigua, tan preuada en aquestes contrades.</desc>
-    <length units="minutes">00:52:00</length>
+  <programme start="20261229021414 +0000" channel="tv3" stop="20261229025731 +0000">
+    <title lang="ca">Els habitants de la fi del món</title>
+    <sub-title lang="ca">Portugal</sub-title>
+    <desc lang="ca">Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.</desc>
+    <length units="minutes">00:43:17</length>
   </programme>
-  <programme start="20261228163138 +0000" channel="esport3" stop="20261228171829 +0000">
-    <title lang="ca">País d'altura</title>
-    <sub-title lang="ca">Costa Brava</sub-title>
-    <desc lang="ca">La Costa Brava és molt més que cales de postal: és tramuntana, artistes, pirates, rucs catalans, Dalí i racons que et fan pensar que el paradís existeix.</desc>
-    <length units="minutes">00:46:51</length>
-  </programme>
-  <programme start="20261228152327 +0000" channel="sx3" stop="20261228160620 +0000">
-    <title lang="ca">Doraemon: Corre, Doraemon! El gran premi galàctic</title>
+  <programme start="20261229025731 +0000" channel="tv3" stop="20261229042213 +0000">
+    <title lang="ca">L'última filla</title>
     <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">DORAEMON: CORRE, DORAEMON! EL GRAN PREMI GALÀCTIC 'Hashire Doraemon! Ginga guranpuri'Direcció: Sôichirô ZenGuió: Fujio F. FujikoProducció: TV Asahi, ADK, Shin Ei Animation, Asatsu-DK, Bakugan Zoobles Comics, Dongwon Films, KBSAny: 2011Durada: 50País: JapóMúsica: Kan SawadaFotografia: AnimacióEn Doraemon viatja al segle XXII per assistir a una trobada d'exalumnes de l'escola de robots. Allà té una topada amb l'Alex Depon, un famós pilot que ha guanyat diverses vegades la cursa galàctica de cotxes i que es riu d'en Doraemon perquè no té orelles de gat. Quan en Nobita s'assabenta que el guanyador de la cursa galàctica pot demanar qualsevol premi, decideix participar-hi per regalar-li unes orelles a en Doraemon.</desc>
-    <length units="minutes">00:42:53</length>
+    <desc lang="ca">Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.</desc>
+    <length units="minutes">01:24:42</length>
   </programme>
-  <programme start="20261228160620 +0000" channel="sx3" stop="20261228163441 +0000">
-    <title lang="ca">Fuet</title>
-    <sub-title lang="ca">El 25 de desembre, Fuet, Fuet, Fuet</sub-title>
-    <desc lang="ca">L'Eda i la Kiry, alienígenes del planeta Miau, aterren a Catalunya per veure si per fi aconsegueixen trobar en Fuet. Potser per festes tindran més sort. Aquest cop arribaran a casa dels García per intentar-ho, però en lloc del Fuet, el que hi trobaran seran alguns personatges històrics com els germans Escipions, Ermessenda de Carcassona, Jaume I, Antoni Gaudí o Francisco Franco. Què passarà? Com diu el clàssic nadalenc: 'El 25 de desembre, Fuet, Fuet, Fuet.' 'Fuet, una història de Nadal' és un especial de 30 minuts de l'exitosa sèrie 'FUET'.</desc>
-    <length units="minutes">00:28:21</length>
+  <programme start="20261229020000 +0000" channel="tvi" stop="20261229040000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12085</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261229040000 +0000" channel="tvi" stop="20261229044617 +0000">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">- Dusan's Flying Blues Band</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:46:17</length>
+  </programme>
+  <programme start="20261229010000 +0000" channel="324" stop="20261229060000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12085</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">05:00:00</length>
+  </programme>
+  <programme start="20261229060000 +0000" channel="324" stop="20261229070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12085</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261229021838 +0000" channel="esport3" stop="20261229041249 +0000">
+    <title lang="ca">Bàsquet Lliga Endesa ACB Masculina</title>
+    <sub-title lang="ca">Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77).</desc>
+    <length units="minutes">01:54:11</length>
+  </programme>
+  <programme start="20261229041249 +0000" channel="esport3" stop="20261229042910 +0000">
+    <title lang="ca">3CatInfo Esports</title>
+    <sub-title lang="ca">5609</sub-title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="minutes">00:16:21</length>
+  </programme>
+  <programme start="20261229020545 +0000" channel="sx3" stop="20261229022813 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Lady Caos</sub-title>
+    <desc lang="ca">L'Adrien decideix fer un documental sobre el seu pare, Gabriel Agreste, i demana ajuda al Nino i la Marinette. L'objectiu és entrevistar les persones que el van conèixer bé, com la Nathalie o la senyora Tsurugi. La Marinette intenta protegir els seus secrets convençuda que, d'aquesta manera, protegeix els sentiments del seu amor.</desc>
+    <length units="minutes">00:22:28</length>
+  </programme>
+  <programme start="20261229022813 +0000" channel="sx3" stop="20261229025002 +0000">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Tristanansi</sub-title>
+    <desc lang="ca">La Marinette està segura que la Nora i el seu company Brindille senten alguna cosa l'un per l'altre però no gosen dir-ho. Si amaguen els seus sentiments, hi ha el perill que girin l'esquena a l'amor. Per la Marinette és completament inconcebible i decideix intervenir-hi, per bé o per mal.</desc>
+    <length units="minutes">00:21:49</length>
   </programme>
 </tv>
