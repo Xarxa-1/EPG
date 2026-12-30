@@ -1,89 +1,84 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261230044605 +0000" channel="tv3" stop="20261230054605 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">SANTOS</sub-title>
-    <desc lang="ca">Un sextet de Barcelona que s'ha format al voltant de l'òrbita del segell discogràfic Blind Records. Provinents de bandes com Something, Vinodelfin o Sol Lagarto els membres de Santos es van trobar per crear aquest projecte. En la sessió d'avui, el podrem sentir desplegant un repertori propi en què el rock, la psicodèlia i la cançó americana flueixen amb energia.</desc>
-    <length units="minutes">01:00:00</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20261230135954 +0000" channel="tv3" stop="20261230143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7106</sub-title>
+    <length units="minutes">00:30:06</length>
   </programme>
-  <programme start="20261230054605 +0000" channel="tv3" stop="20261230054833 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Quartet Brossa - Incendi</sub-title>
-    <length units="minutes">00:02:28</length>
+  <programme start="20261230143000 +0000" channel="tv3" stop="20261230153407 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7435</sub-title>
+    <length units="minutes">01:04:07</length>
   </programme>
-  <programme start="20261230044817 +0000" channel="tv3" stop="20261230053332 +0000">
+  <programme start="20261230135812 +0000" channel="tv3" stop="20261230144440 +0000">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 17</sub-title>
-    <desc lang="ca">En una setmana hem descobert què són les manuelles, per què ens agrada tant anar amb pijama, com és de fred l'estetoscopi i quina era la primera funció de la lligacama. Hem xerrat amb Nani Roma, pilot de raids; Josep Alcover, exsoldador submarí i escriptor; Ypnosi, un grup de música emergent; i Litus Ballbé, un exjugador professional d'hoquei herba que va penjar l'estic per ordenar-se capellà. Aquí trobareu un resum del que han sigut aquests últims programes, que també podeu recuperar sencers.</desc>
-    <length units="minutes">00:45:15</length>
+    <sub-title lang="ca">El clau</sub-title>
+    <desc lang="ca">Segurament és més fàcil saber quants claus has clavat bé que no pas els que han quedat torts (el 90%, i ho sabeu). També és d'aquells objectes que són importants en moments històrics: van ser els encarregats de clavar (mai millor dit) Jesús a la Creu. Ens visita l'Abraham Orriols, un periodista que tots hem adoptat com si fos el nostre cosí, nebot, fill o net. També hem parlat amb ell de la part més fosca del seu currículum. Sortim amb la Kiara fins al primer viatge espacial protagonitzat per una gata astronauta, el juny del 1963.</desc>
+    <length units="minutes">00:46:28</length>
   </programme>
-  <programme start="20261230053332 +0000" channel="tv3" stop="20261230054910 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Roger Mas i la Cobla Sant Jordi</sub-title>
-    <desc lang="ca">La fusió de Roger Mas amb La Cobla Sant Jordi ha generat ja dues aplaudides aventures musicals, amb dotze anys de diferència entre elles, que parteixen de la idea de jugar i crear des de l'arrel i anar més enllà. Així, a més de recuperar alguna peça dels discos del cantautor solsoní, els músics fan incursions amb el cançoner de llengües com el francès o l'italià. Tradició i aventura.  Roger Mas -veu i guitarra Xavier Guitó - piano Arcadi Marcet - contrabaix Josep 'Pinyu' Martí - bateria  La Cobla Sant Jordi Ciutat de Barcelona  Xavier Torrent - flabiol i tamborí Ivan Alcazo i Oriol Gibert - tibles Enric Ortí i Conrad Dalmau- tenores Sergi Marquillas i Biel Pelfort - trompetes Martí Badia - trombó Pep Moliner i Jordi Montasell - fiscorns Joan Druguet - contrabaix  'Aqueres montanhes' 'Quan tothom viurà d'amor' 'Tres branques' 'Sota una fina capa de cendra'  Localització: Enregistrat a Solsona Dia: dissabte, 14 de setembre del 2024</desc>
-    <length units="minutes">00:15:38</length>
+  <programme start="20261230144440 +0000" channel="tv3" stop="20261230153150 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La serra mecànica</sub-title>
+    <desc lang="ca">Sabeu que una de les primeres coses per a les quals es va fer servir la serra mecànica va ser per 'fer lloc' a la pelvis de les dones durant els parts? Després algú va pensar que també podia servir per talar arbres i van canviar l'objectiu. Rebem la visita d'un savi per conèixer: en Carles de Moxó, jugador del Club de Cúrling Puigcerdà. Sabeu d'on treuen la pedra amb la qual juguen? En Carles ens ho explica. A 'Històries per passejar el gos' portem en Darwin a l'explosió del Cabo Machichaco del 1893 a Cantàbria.</desc>
+    <length units="minutes">00:47:10</length>
   </programme>
-  <programme start="20261230044605 +0000" channel="tvi" stop="20261230054605 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">- SANTOS</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261230135954 +0000" channel="tvi" stop="20261230143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7106</sub-title>
+    <length units="minutes">00:30:06</length>
   </programme>
-  <programme start="20261230054605 +0000" channel="tvi" stop="20261230054833 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Quartet Brossa - Incendi</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:02:28</length>
+  <programme start="20261230143000 +0000" channel="tvi" stop="20261230153407 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7435</sub-title>
+    <length units="minutes">01:04:07</length>
   </programme>
-  <programme start="20261230010000 +0000" channel="324" stop="20261230060000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12094</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+  <programme start="20261230140000 +0000" channel="324" stop="20261230143000 +0000">
+    <title lang="ca">Telenotícies comarques</title>
+    <sub-title lang="ca">7106</sub-title>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261230060000 +0000" channel="324" stop="20261230070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12094</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261230143000 +0000" channel="324" stop="20261230163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7435</sub-title>
+    <length units="minutes">02:00:00</length>
   </programme>
-  <programme start="20261230034234 +0000" channel="esport3" stop="20261230050559 +0000">
-    <title lang="ca">Tot Costa</title>
-    <sub-title lang="ca">El Barça torna a la feina amb el dubte de Joan Garcia</sub-title>
-    <desc lang="ca">El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández</desc>
-    <length units="minutes">01:23:25</length>
+  <programme start="20261230141720 +0000" channel="esport3" stop="20261230145402 +0000">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</sub-title>
+    <desc lang="ca">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
+    <length units="minutes">00:36:42</length>
   </programme>
-  <programme start="20261230050559 +0000" channel="esport3" stop="20261230052211 +0000">
-    <title lang="ca">3CatInfo Esports</title>
-    <sub-title lang="ca">5610</sub-title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:16:12</length>
+  <programme start="20261230145402 +0000" channel="esport3" stop="20261230152032 +0000">
+    <title lang="ca">GR Barcelona</title>
+    <sub-title lang="ca">Revolució a la fàbrica</sub-title>
+    <desc lang="ca">'La roda ja girava, i la revolució va arrelar amb força. Però tot va començar gràcies a un fet concret: la fabricació de les indianes'.Barcelona va ser una de les grans capitals europees de la indústria des de finals del segle XIX fins a finals del XX. Aquesta revolució va transformar la ciutat i, fins fa pocs anys, el seu skyline estava definit per centenars de xemeneies fumejants. Ara ja no fumegen, però moltes d'aquestes xemeneies segueixen decorant el paisatge urbà. Aquest gran recorregut farà un homenatge a la història industrial de Barcelona entenent què eren les indianes i per què van ser tan importants les indianes al Museu de l'Estampació de Premià de Mar, descobrint que molts dels edificis del Raval tenen un passat industrial excepcional, aprendrà a fer una bufanda amb un teler tradicional, visitarà la fàbrica de creació de la Fabra i Coats, participant d'un assaig de la companyia Insectotròpics,farà running pel Parc de l'Espanya Industrial i pel barri de Sants, i s'acabarà visitant una de les fàbriques més antigues de Barcelona que segueix en actiu, però actualitzada, l'antiga fàbrica Damm.</desc>
+    <length units="minutes">00:26:30</length>
   </programme>
-  <programme start="20261230045711 +0000" channel="sx3" stop="20261230050841 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">La festa dels enamorats</sub-title>
-    <desc lang="ca">Al bosc és la festa dels enamorats. Mentre la Marguerite i l'Edmond rumien i preparen els regals que es faran, en Pinxo i la Guineta estan intrigats pel comportament d'en Timbal, ja que els sembla que amaga un gran secret, un secret, però, que estan disposats a descobrir.</desc>
-    <length units="minutes">00:11:30</length>
+  <programme start="20261230140230 +0000" channel="sx3" stop="20261230142517 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">En Fujitora passa a l'acció! Un setge perfecte contra els del Barret de Palla!</sub-title>
+    <desc lang="ca">La Tsuru i en Sengoku, dos alts càrrecs de l'Armada, arriben a Dressrosa amb la intenció de capturar en Ruffy i la resta de la tripulació del Barret de Palla. Tanmateix, en Fujitora els explica el motiu pel qual encara no ha iniciat l'atac, però tot pot canviar d'un moment a l'altre.</desc>
+    <length units="minutes">00:22:47</length>
   </programme>
-  <programme start="20261230050841 +0000" channel="sx3" stop="20261230052010 +0000">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">Els aliats</sub-title>
-    <desc lang="ca">En Gatmoix i en Gatmoll roben l'estel amb què juguen la Guineta, en Pinxo i en Timbal, però quan fugen amb el seu botí es descuiden la maleta on guarden tots els seus objectes importants i els germans del cau se la queden. Per recuperar cadascú les seves coses, els dos bàndols enemics han d'arribar a un acord que en un principi sembla impossible.</desc>
-    <length units="minutes">00:11:29</length>
+  <programme start="20261230142517 +0000" channel="sx3" stop="20261230144250 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Una situació d'emergència! Han raptat la Rebecca!</sub-title>
+    <desc lang="ca">Els aliats del Coliseu inicien el pla de fugida per evitar que l'Armada atrapi els del Barret de Palla. Mentrestant, en Ruffy va al Palau per resoldre un assumpte pendent...</desc>
+    <length units="minutes">00:17:33</length>
   </programme>
 </tv>
