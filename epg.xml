@@ -6,85 +6,84 @@
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261229231731 +0000" channel="tv3" stop="20261230003156 +0000">
-    <title lang="ca">Nits Sense ficció</title>
-    <sub-title lang="ca">Els concerts de la Transició</sub-title>
-    <desc lang="ca">'ELS CONCERTS DE LA TRANSICIÓ' (2026) una producció de Ben Aisit amb la col·laboració de 3Cat, el suport de l' ICEC i de la Generalitat de Catalunya.Raimon es planta davant de quasi deu mil persones en un Palau d'Esports de Barcelona rodejat de policies. Aquell 30 d'octubre de 1975, amb Franco agonitzant, el cantautor de Xàtiva, amb la connivència de l'empresari Oriol Regàs, fa un concert que és tot un èxit de convocatòria, amb els màxims dirigents de l'oposició clandestina a primera fila. Les crides de Llibertat, amnistia, Estatut d'Autonomia deixen clar l'ambient del moment. Tres setmanes després mor Franco i, aprofitant els aires de canvi, Lluís Llach repeteix la fórmula el 15, 16 i 17 de gener de 1976 i, setmanes després, el 27 de febrer, és el torn de Quico Pi de la Serra. El Palau d'Esports viu, doncs, cinc nits que la història bateja com els Concerts de la Transició. Aquest documental reviu, amb nombrosos testimonis, material d'arxiu i actuacions musicals, la intrahistòria d'aquells concerts que tenen lloc en un entorn d'extrema tensió i violència.Equip:Direcció: Jordi Rovira i Plàcid Garcia-PlanasGuió: Jordi Rovira i Plàcid Garcia-PlanasRealització: Xavier BaigProductor: Maria Girbau i Marçal GirbauProductor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó VilaCoordinació de continguts 3Cat: Ricard Belis GarciaProductor delegat 3Cat: Daniel Barea DelgadoMuntatge: Sergi Martí MaltasDirector de producció: Mariona OrdóñezGrafisme: Albert Aran</desc>
-    <length units="minutes">01:14:25</length>
+  <programme start="20261230044605 +0000" channel="tv3" stop="20261230054605 +0000">
+    <title lang="ca">Ritmes a l'estudi</title>
+    <sub-title lang="ca">SANTOS</sub-title>
+    <desc lang="ca">Un sextet de Barcelona que s'ha format al voltant de l'òrbita del segell discogràfic Blind Records. Provinents de bandes com Something, Vinodelfin o Sol Lagarto els membres de Santos es van trobar per crear aquest projecte. En la sessió d'avui, el podrem sentir desplegant un repertori propi en què el rock, la psicodèlia i la cançó americana flueixen amb energia.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261230003156 +0000" channel="tv3" stop="20261230021223 +0000">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">Concert 'Llach - Gener 76'</sub-title>
-    <desc lang="ca">El gener del 2026 va fer cinquanta anys dels concerts històrics de Lluís Llach al Palau dels Esports de Barcelona, unes actuacions que van transcendir la dimensió estrictament musical per convertir-se en una fita de llibertat, compromís i esperança col·lectiva, i que van donar lloc al disc 'Barcelona Gener 76'. Mig segle després, el Barnasants ens fa reviure aquest esperit en el concert 'Llach - Gener 76', amb direcció musical de Manel Camp i veus com Gemma Humet, Joan Reig i Borja Penalba, entre d'altres.Per garantir la màxima fidelitat i autenticitat, la direcció musical ha anat a càrrec de Manel Camp, autor dels arranjaments originals dels concerts del 1976. La seva presència assegura una connexió directa amb la sonoritat d'aquella època i, alhora, una adaptació subtil a les estètiques actuals. També forma part del projecte Santi Arisa, bateria del grup original que va acompanyar Llach l'any 1976. Amb ells, la memòria d'aquell equip –en què també hi havia Laura Almerich, Tete Matutano, Quique Cano i Quico Romeu– reviu en un nou context. Completen la formació Lluís Ribalta (bateria), Borja Penalba (guitarres i veus), Jordi Gas (baix i veus), Anna Bosch (teclats) i Sofia Intrago (flauta). Les veus principals són Gemma Humet i Joan Reig (Els Pets, Mesclat...), reconeguts 'llachians', que reinterpreten amb respecte, sensibilitat i força el mateix repertori que ara fa 50 anys va cantar Lluís Llach al Palau d'Esports.Fitxa artística:Manel Camp, direcció musical i pianoLluís Ribalta i Santi Arisa, bateriaBorja Penalba, guitarres i veusJordi Gas, baix i veusAnna Bosch, teclatsSofia Itriago, flautaGemma Humet i Joan Reig, veus principalsFermí Puig, Carles Girbau, Xavier Pintanel, idea, guió i direccióEsther Lázaro, direcció escènica i assessorament de guió BarnaSants. Cicle de cançó d'autor, produccióAgraïments: Txell Miras i Palau de la Música Catalana</desc>
-    <length units="minutes">01:40:27</length>
+  <programme start="20261230054605 +0000" channel="tv3" stop="20261230054833 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Quartet Brossa - Incendi</sub-title>
+    <length units="minutes">00:02:28</length>
   </programme>
-  <programme start="20261229230136 +0000" channel="tv3" stop="20261230003644 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Pau, la força d'un silenci</sub-title>
-    <desc lang="ca">Pau, la força d'un silenciProductores :Televisió de Catalunya, Minoria Absoluta i Euskal Telebista amb el suport d'Institut Català de les Empreses Culturals. 2017Director : Manuel HuergaProductor : Francesc EscribanoProductora executiva TVC : Elisa PlazaGuió : Jordi Vallejo i Maria JaénDirector fotografia : Mario MonteroComposició musical : Xavi CapellasIntèrprets : Joan Pera( Pau Casals), Nao Albet (Pierre Fermat), Carme Sansa ( Frasquita Capdevila), Marc Cartes (Schneider), Albert Pérez (Antoine Giraud), Joan Carreras (Heimlich), Josean Bengoetxea (MIkel), David Bagès (Enric Casals), Manel Dueso ( Doctor Puig)Sinopsi :Exiliat a Prada de Conflent, Pau Casals, considerat el millor intèrpret del moment, ha decidit no tocar més en públic fins que la dictadura de Franco no caigui. Pierre, un jove francès a qui el mestre fa classes, intentarà convèncer-lo que faci un concert extraordinari que pot convertir-se en un homenatge a la llibertat.</desc>
-    <length units="minutes">01:35:08</length>
+  <programme start="20261230044817 +0000" channel="tv3" stop="20261230053332 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 17</sub-title>
+    <desc lang="ca">En una setmana hem descobert què són les manuelles, per què ens agrada tant anar amb pijama, com és de fred l'estetoscopi i quina era la primera funció de la lligacama. Hem xerrat amb Nani Roma, pilot de raids; Josep Alcover, exsoldador submarí i escriptor; Ypnosi, un grup de música emergent; i Litus Ballbé, un exjugador professional d'hoquei herba que va penjar l'estic per ordenar-se capellà. Aquí trobareu un resum del que han sigut aquests últims programes, que també podeu recuperar sencers.</desc>
+    <length units="minutes">00:45:15</length>
   </programme>
-  <programme start="20261230003644 +0000" channel="tv3" stop="20261230013612 +0000">
-    <title lang="ca">Pau Casals, l'home que va fer sentir el silenci</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">'Pau Casals, l'home que va fer sentir el silenci' (2011), un documental de RBA Audiovisuales en coproducció amb TELEVISIÓ DE CATALUNYA i amb la col·laboració de Fundació Pau Casals, Memorial Democràtic i l'ICEC. Va fer sonar la música més sublim i la va fer callar allà on la pau, la justícia i la llibertat no eren respectades. La música no podia elevar els esperits mentre la gent patia, era humiliada o moria. Però, ¿podia potser donar una llum d'esperança, l'esperança que un món millor és possible?Pau Casals va ser un músic importantíssim, que ocupa un lloc molt destacat a la història de la música. Però també va ser un símbol perquè va encarnar com ningú i abans que tots la figura de l'artista compromès. Ho va fer fins al punt de sacrificar el seu art, de fer callar la música durant anys i fer sentir un silenci que va ser eloqüent com un clam de llibertat.Pau Casals va viure convençut que la música podia portar a un món millor, més fraternal i just. Un món nou que la realitat del segle més violent de la història va negar-li un cop i un altre. La lluita entre aquest ideal esperançat i aquesta realitat dolorosa va ser la vida de Pau Casals. En ella se centra aquest documental, fet amb la col·laboració de la Fundació Pau Casals, la participació directa de la viuda del mestre, Marta Casals Istomin, testimonis de grans músics i una detallada documentació que presenta materials poc coneguts dels arxius personals, alguns fins ara inèdits.Producció executiva: Jordi Sellas i Francisco Vargas EcheverríaProducció executiva TVC: Jordi Ambròs Producció: Susanna AlcorizaProducció delegada TVC: Ruth Llòria Direcció i guió: Jaume BoixAssessorament històric: Núria BallesterRealització: Miguel E. LópezDirecció de producció: Cristina BoschDirecció de fotografia: Raül FabregatMúsics: Eulàlia Subirà, Marina González, Bruna González, Minerva Comerma, Helena Castells, Gemma Dalmau, Clara Dalmau, Pere Puertas, Quim Puertas, Pau Codina, Jordi Claret i Fe</desc>
-    <length units="minutes">00:59:28</length>
+  <programme start="20261230053332 +0000" channel="tv3" stop="20261230054910 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Roger Mas i la Cobla Sant Jordi</sub-title>
+    <desc lang="ca">La fusió de Roger Mas amb La Cobla Sant Jordi ha generat ja dues aplaudides aventures musicals, amb dotze anys de diferència entre elles, que parteixen de la idea de jugar i crear des de l'arrel i anar més enllà. Així, a més de recuperar alguna peça dels discos del cantautor solsoní, els músics fan incursions amb el cançoner de llengües com el francès o l'italià. Tradició i aventura.  Roger Mas -veu i guitarra Xavier Guitó - piano Arcadi Marcet - contrabaix Josep 'Pinyu' Martí - bateria  La Cobla Sant Jordi Ciutat de Barcelona  Xavier Torrent - flabiol i tamborí Ivan Alcazo i Oriol Gibert - tibles Enric Ortí i Conrad Dalmau- tenores Sergi Marquillas i Biel Pelfort - trompetes Martí Badia - trombó Pep Moliner i Jordi Montasell - fiscorns Joan Druguet - contrabaix  'Aqueres montanhes' 'Quan tothom viurà d'amor' 'Tres branques' 'Sota una fina capa de cendra'  Localització: Enregistrat a Solsona Dia: dissabte, 14 de setembre del 2024</desc>
+    <length units="minutes">00:15:38</length>
   </programme>
-  <programme start="20261229231731 +0000" channel="tvi" stop="20261230003156 +0000">
-    <title lang="ca">Nits Sense ficció</title>
-    <sub-title lang="ca">- Els concerts de la Transició</sub-title>
+  <programme start="20261230044605 +0000" channel="tvi" stop="20261230054605 +0000">
+    <title lang="ca">Ritmes a l'estudi</title>
+    <sub-title lang="ca">- SANTOS</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:14:25</length>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20261230003156 +0000" channel="tvi" stop="20261230021223 +0000">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">- Concert 'Llach - Gener 76'</sub-title>
+  <programme start="20261230054605 +0000" channel="tvi" stop="20261230054833 +0000">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">- Quartet Brossa - Incendi</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:40:27</length>
+    <length units="minutes">00:02:28</length>
   </programme>
-  <programme start="20261229230000 +0000" channel="324" stop="20261230003000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12093</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20261230003000 +0000" channel="324" stop="20261230010000 +0000">
+  <programme start="20261230010000 +0000" channel="324" stop="20261230060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
     <sub-title lang="ca">12094</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20261229223304 +0000" channel="esport3" stop="20261229235835 +0000">
+  <programme start="20261230060000 +0000" channel="324" stop="20261230070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12094</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
+  </programme>
+  <programme start="20261230034234 +0000" channel="esport3" stop="20261230050559 +0000">
     <title lang="ca">Tot Costa</title>
     <sub-title lang="ca">El Barça torna a la feina amb el dubte de Joan Garcia</sub-title>
     <desc lang="ca">El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández</desc>
-    <length units="minutes">01:25:31</length>
+    <length units="minutes">01:23:25</length>
   </programme>
-  <programme start="20261229235835 +0000" channel="esport3" stop="20261230003000 +0000">
+  <programme start="20261230050559 +0000" channel="esport3" stop="20261230052211 +0000">
     <title lang="ca">3CatInfo Esports</title>
     <sub-title lang="ca">5610</sub-title>
     <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="minutes">00:31:25</length>
+    <length units="minutes">00:16:12</length>
   </programme>
-  <programme start="20261229234624 +0000" channel="sx3" stop="20261230000633 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Opòssum de butxaca</sub-title>
-    <desc lang="ca">Quan la colla va de missió per recuperar les ulleres de visió nocturna que ha perdut el Chris a l'aiguamoll dels Xiprers, descobreixen un marsupial, un opòssum, que té un problema semblant: és un animal que no té gaire bona vista. Per compensar-ho, però, té altres habilitats úniques. Al mateix temps, el xef Gormand troba la bossa d'invents del Chris i els vol utilitzar per capturar animals per fer un dels seus plats especials.</desc>
-    <length units="minutes">00:20:09</length>
+  <programme start="20261230045711 +0000" channel="sx3" stop="20261230050841 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La festa dels enamorats</sub-title>
+    <desc lang="ca">Al bosc és la festa dels enamorats. Mentre la Marguerite i l'Edmond rumien i preparen els regals que es faran, en Pinxo i la Guineta estan intrigats pel comportament d'en Timbal, ja que els sembla que amaga un gran secret, un secret, però, que estan disposats a descobrir.</desc>
+    <length units="minutes">00:11:30</length>
   </programme>
-  <programme start="20261230000633 +0000" channel="sx3" stop="20261230002642 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Bandit, el turó de peus negres</sub-title>
-    <desc lang="ca">En Martin, impacient, surt a provar la nova Excavapedres de l'Aviva abans que estigui acabada. Vola sense control i s'estavella en una praderia oculta on queda encallat i hi troba una colónia desconeguda de turons de peus negres.</desc>
-    <length units="minutes">00:20:09</length>
+  <programme start="20261230050841 +0000" channel="sx3" stop="20261230052010 +0000">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Els aliats</sub-title>
+    <desc lang="ca">En Gatmoix i en Gatmoll roben l'estel amb què juguen la Guineta, en Pinxo i en Timbal, però quan fugen amb el seu botí es descuiden la maleta on guarden tots els seus objectes importants i els germans del cau se la queden. Per recuperar cadascú les seves coses, els dos bàndols enemics han d'arribar a un acord que en un principi sembla impossible.</desc>
+    <length units="minutes">00:11:29</length>
   </programme>
 </tv>
