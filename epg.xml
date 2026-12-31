@@ -1,89 +1,87 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
-  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261231044834 +0000" channel="tv3" stop="20261231054834 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">ROSA SÁNCHEZ</sub-title>
-    <desc lang="ca">Nascuda a Costa Rica, la cantant s'ha passat anys viatjant i descobrint Llatinoamèrica amb la guitarra a l'esquena. Finalment, es va instal·lar i va viure uns anys al sud de Mèxic, on es va capbussar de ple en l'extensa tradició musical d'aquest país i, especialment, dins un gènere en concret, propi de la zona de Veracruz: el son jarocho. Per configurar el seu repertori, Rosa Sánchez s'inspira en aquest gènere, però també en la cançó d'autor i en la cançó sentimental tan pròpia de tot aquest continent.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261231143000 +0000" channel="tv3" stop="20261231153532 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7436</sub-title>
+    <length units="minutes">01:05:32</length>
   </programme>
-  <programme start="20261231054834 +0000" channel="tv3" stop="20261231055142 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Arc de Triomf - De què vas</sub-title>
-    <length units="minutes">00:03:08</length>
+  <programme start="20261231153532 +0000" channel="tv3" stop="20261231162112 +0000">
+    <title lang="ca">Terra de fortuna</title>
+    <sub-title lang="ca">Festa a l'hotel Esso</sub-title>
+    <desc lang="ca">L'alcalde Rettedal recorre a mètodes poc ortodoxes per aconseguir que Stavanger sigui proclamada capital petroliera de Noruega. Durant una festa a l'Hotel Esso, l'Anna comet un error que lamentarà. La Toril intenta guanyar-se la confiança d'en Bengt Hamre.</desc>
+    <length units="minutes">00:45:40</length>
   </programme>
-  <programme start="20261231034456 +0000" channel="tv3" stop="20261231050732 +0000">
-    <title lang="ca">Sopa de Cabra, tornar enrere</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
-    <length units="minutes">01:22:36</length>
-  </programme>
-  <programme start="20261231050732 +0000" channel="tv3" stop="20261231055400 +0000">
+  <programme start="20261231135556 +0000" channel="tv3" stop="20261231144158 +0000">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El flotador</sub-title>
-    <desc lang="ca">El flotador és d'aquells objectes que podem fer servir en totes les etapes: quan aprens a nedar, quan t'han de salvar si et ve una rampa al mig de la piscina, quan ets gran (o no has après mai a nedar)... El flotador ens salva la vida, sempre. Per això li dediquem aquest capítol. Ens visita en Dídac Costa, un expert en patí català que ha fet la volta al món, i que ara se'n va a fer una ruta per la Patagònia xilena. Sortim a passejar amb la Gin per la guerra del Porc, el 1859.</desc>
-    <length units="minutes">00:46:28</length>
+    <sub-title lang="ca">La regadora</sub-title>
+    <desc lang="ca">Avui volem fer valdre les regadores. Amb l'arribada de les mànegues i els aspersors moltes han passat a millor vida. La supervivència de les regadores queda en mans d'aquells que teniu plantes als balcons, tret que sigueu dels que les regueu omplint un gos d'aigua. Ens visita en Mama Dousha, que va entrar a les nostres vides amb una cançó que molts vam arribar a cantar fins i tot somiant. Puja al nostre escenari, però per cantar una altra cançó. Sortim a passejar en Buti i en Farra per l'expedició de Burke i Wills.</desc>
+    <length units="minutes">00:46:02</length>
   </programme>
-  <programme start="20261231044834 +0000" channel="tvi" stop="20261231054834 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">- ROSA SÁNCHEZ</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261231144158 +0000" channel="tv3" stop="20261231152932 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">L'audiòfon</sub-title>
+    <desc lang="ca">Sabeu que abans de l'audiòfon la gent es posava una mena de trompeta a l'orella que ajudava a captar millor les ones sonores i introduir-les al canal auditiu? Sort de l'arribada dels audiòfons... Només per no haver d'anar amb la trompeta pel carrer, ja és prou motiu per dedicar-hi el capítol. Rebem la visita de la Irene Cordón, egiptòloga. Ha vingut a ensenyar-nos coses sobre Egipte i a renyar-nos una mica per coses que diem. Sortim a passejar en Kant per l'exili de Dracó d'Atenes, l'any 621 aC.</desc>
+    <length units="minutes">00:47:34</length>
   </programme>
-  <programme start="20261231054834 +0000" channel="tvi" stop="20261231055142 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Arc de Triomf - De què vas</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:03:08</length>
+  <programme start="20261231143000 +0000" channel="tvi" stop="20261231153532 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7436</sub-title>
+    <length units="minutes">01:05:32</length>
   </programme>
-  <programme start="20261231010000 +0000" channel="324" stop="20261231060000 +0000">
+  <programme start="20261231153030 +0000" channel="tvi" stop="20261231161017 +0000">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">Després de la baralla</sub-title>
+    <desc lang="ca">L'Ernest es presenta a casa d'en Claudi i se'l troba ferit. En Guillem no triga a reaccionar en defensa del que és seu. A la fonda, la Mireia descobreix que en Balló és gai i ho explica a casa. L'Oriol es mou, però l'Albert i en Joan també. En Joan fa veure a la Marina que en Joan la va manipular, però en Lluís contraataca.</desc>
+    <length units="minutes">00:39:47</length>
+  </programme>
+  <programme start="20261231143000 +0000" channel="324" stop="20261231163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7436</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20261231163000 +0000" channel="324" stop="20261231170000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12103</sub-title>
+    <sub-title lang="ca">12107</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20261231060000 +0000" channel="324" stop="20261231070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12103</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20261231142439 +0000" channel="esport3" stop="20261231145140 +0000">
+    <title lang="ca">E3</title>
+    <sub-title lang="ca">T2xC3 - El Delta de l'Ebre Nord</sub-title>
+    <desc lang="ca">Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de l'Ametlla de Mar, el Perelló, l'Ampolla i Deltebre, explorant un tram de costa de cales i coves amagades, les rústiques muscleres del Delta, i també, la singular punta del Fangar. Tot plegat, vivint diverses experiències i conversat amb tota mena de persones vinculades al mar i al territori.</desc>
+    <length units="minutes">00:27:01</length>
   </programme>
-  <programme start="20261231035850 +0000" channel="esport3" stop="20261231051910 +0000">
-    <title lang="ca">Billar a 3 bandes</title>
-    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
-    <desc lang="ca">28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
-    <length units="minutes">01:20:20</length>
+  <programme start="20261231145140 +0000" channel="esport3" stop="20261231151946 +0000">
+    <title lang="ca">GR Barcelona</title>
+    <sub-title lang="ca">Nens Grans</sub-title>
+    <desc lang="ca">'M'agraden aquests moments que et transporten a la infantesa, reviure el passat, sentir-te com un nen...'Perquè els més petits també poden viure plenament una ciutat com Barcelona, plena de propostes per a totes les edats. Aquest gran recorregut s'ha proposatdescobrir activitats destinades a nens, o orientades a ells, però que normalment són més de 'grans'. Així es començarà fent un taller de cuina amb l'Ada Parellada, després s'aprendrà com es fan els caramels artesans de Papabubble al seu obrador del barri Gòtic, s'anirà fins a Vilafranca del Penedès per assistir a un assaig de la mainada dels Castellers de Vilafranca, es recomanaran museus que organitzen visites per a nens i s'acabarà a l'assaig de la Sant Andreu Jazz Band, un grup de Jazz format per nens i nenes de 8 a 18 anys dirigit pel Joan Chamorro.</desc>
+    <length units="minutes">00:28:06</length>
   </programme>
-  <programme start="20261231051910 +0000" channel="esport3" stop="20261231062300 +0000">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="minutes">01:03:50</length>
+  <programme start="20261231143106 +0000" channel="sx3" stop="20261231145353 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">L'orgull dels homes! En Ruffy cara a cara contra en Fujitora!</sub-title>
+    <desc lang="ca">En Law i en Sengoku comparteixen records sobre en Corazón i sobre el secret del nom d'en Trafalgar Law. Mentrestant, en Fujitora aprofita la destrucció que s'ha format durant la batalla contra en Doflamingo per atacar en Ruffy!</desc>
+    <length units="minutes">00:22:47</length>
   </programme>
-  <programme start="20261231050524 +0000" channel="sx3" stop="20261231051638 +0000">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">Compte amb l'ós!</sub-title>
-    <desc lang="ca">En Willi ha vist un ós rondant per allà a la vora i la Maia n'ha informat la reina, que de seguida ha ordenat que tota la comunitat evacuï el rusc. Aviat la Maia i el seu amiguet s'adonaran que, en realitat, era un ós de peluix, i que es podien haver estalviat tot el rebombori. Ara els tocarà explicar-ho a la reina, però no saben ni per on començar!</desc>
-    <length units="minutes">00:11:14</length>
-  </programme>
-  <programme start="20261231051638 +0000" channel="sx3" stop="20261231052318 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Operació Pidsley</sub-title>
-    <desc lang="ca">Aprofitant que el granger ha sortit de nit, les ovelles han ocupat la granja per fer-hi una festa d'aquelles que fan història. El problema és que en Pidsley, el gat, ha fet una foto del festival que han organitzat per ensenyar-la al granger. En Shaun i en Bitzer tenen clar que si no recuperen la foto se'ls acabaran les festes, i potser la bona vida a la granja!</desc>
-    <length units="minutes">00:06:40</length>
+  <programme start="20261231145353 +0000" channel="sx3" stop="20261231151340 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">No hi ha sortida! La persecució inclement de l'almirall Fujitora!</sub-title>
+    <desc lang="ca">La tripulació del Barret de Palla fuig desesperadament de l'illa de Dressrosa, però en Fujitora no es rendeix. Just quan en Ruffy i la resta aconsegueixen escapar per fi de l'illa, s'obre un nou i increïble capítol a la història dels pirates del Barret de Palla!</desc>
+    <length units="minutes">00:19:47</length>
   </programme>
 </tv>
