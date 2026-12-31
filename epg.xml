@@ -1,87 +1,86 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261231143000 +0000" channel="tv3" stop="20261231153532 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7436</sub-title>
-    <length units="minutes">01:05:32</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="324">
+    <display-name>3/24</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20261231233213 +0000" channel="tv3" stop="20261231235700 +0000">
+    <title lang="ca">Campanades de Cap d'Any</title>
+    <sub-title lang="ca">Que vinguin els anys</sub-title>
+    <length units="minutes">00:24:47</length>
   </programme>
-  <programme start="20261231153532 +0000" channel="tv3" stop="20261231162112 +0000">
-    <title lang="ca">Terra de fortuna</title>
-    <sub-title lang="ca">Festa a l'hotel Esso</sub-title>
-    <desc lang="ca">L'alcalde Rettedal recorre a mètodes poc ortodoxes per aconseguir que Stavanger sigui proclamada capital petroliera de Noruega. Durant una festa a l'Hotel Esso, l'Anna comet un error que lamentarà. La Toril intenta guanyar-se la confiança d'en Bengt Hamre.</desc>
-    <length units="minutes">00:45:40</length>
+  <programme start="20261231235700 +0000" channel="tv3" stop="20270101001331 +0000">
+    <title lang="ca">Campanades de Cap d'Any</title>
+    <sub-title lang="ca">- Campanades 2027</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:16:31</length>
   </programme>
-  <programme start="20261231135556 +0000" channel="tv3" stop="20261231144158 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La regadora</sub-title>
-    <desc lang="ca">Avui volem fer valdre les regadores. Amb l'arribada de les mànegues i els aspersors moltes han passat a millor vida. La supervivència de les regadores queda en mans d'aquells que teniu plantes als balcons, tret que sigueu dels que les regueu omplint un gos d'aigua. Ens visita en Mama Dousha, que va entrar a les nostres vides amb una cançó que molts vam arribar a cantar fins i tot somiant. Puja al nostre escenari, però per cantar una altra cançó. Sortim a passejar en Buti i en Farra per l'expedició de Burke i Wills.</desc>
-    <length units="minutes">00:46:02</length>
+  <programme start="20261231235030 +0000" channel="tv3" stop="20261231235653 +0000">
+    <title lang="ca">Moments Còmics</title>
+    <sub-title lang="ca">2</sub-title>
+    <length units="minutes">00:06:23</length>
   </programme>
-  <programme start="20261231144158 +0000" channel="tv3" stop="20261231152932 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">L'audiòfon</sub-title>
-    <desc lang="ca">Sabeu que abans de l'audiòfon la gent es posava una mena de trompeta a l'orella que ajudava a captar millor les ones sonores i introduir-les al canal auditiu? Sort de l'arribada dels audiòfons... Només per no haver d'anar amb la trompeta pel carrer, ja és prou motiu per dedicar-hi el capítol. Rebem la visita de la Irene Cordón, egiptòloga. Ha vingut a ensenyar-nos coses sobre Egipte i a renyar-nos una mica per coses que diem. Sortim a passejar en Kant per l'exili de Dracó d'Atenes, l'any 621 aC.</desc>
-    <length units="minutes">00:47:34</length>
+  <programme start="20261231235653 +0000" channel="tv3" stop="20261231235700 +0000">
+    <title lang="ca">SENSE FI CANAL 33</title>
+    <sub-title lang="ca">0</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:00:07</length>
   </programme>
-  <programme start="20261231143000 +0000" channel="tvi" stop="20261231153532 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7436</sub-title>
-    <length units="minutes">01:05:32</length>
+  <programme start="20270101000545 +0000" channel="tvi" stop="20270101001331 +0000">
+    <title lang="ca">Campanades de Cap d'Any</title>
+    <sub-title lang="ca">Campanades 2027</sub-title>
+    <length units="minutes">00:07:46</length>
   </programme>
-  <programme start="20261231153030 +0000" channel="tvi" stop="20261231161017 +0000">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">Després de la baralla</sub-title>
-    <desc lang="ca">L'Ernest es presenta a casa d'en Claudi i se'l troba ferit. En Guillem no triga a reaccionar en defensa del que és seu. A la fonda, la Mireia descobreix que en Balló és gai i ho explica a casa. L'Oriol es mou, però l'Albert i en Joan també. En Joan fa veure a la Marina que en Joan la va manipular, però en Lluís contraataca.</desc>
-    <length units="minutes">00:39:47</length>
+  <programme start="20270101001331 +0000" channel="tvi" stop="20270101023344 +0000">
+    <title lang="ca">APM? Session</title>
+    <sub-title lang="ca">Acaba el 2026 rient i comença el 2027 ballant amb l''APM?'</sub-title>
+    <desc lang="ca">Després de les campanades, cap a les 00.15 h, Joel Díaz i Nerea Sanfe es colaran d'incògnit als estudis de TV3 per convertir-se en els mestres de cerimònies de l''APM? Cap d'Any Session'. Més de dues hores amb els grans èxits del 2026, una aposta especial per la música en català, muntatges esbojarrats i els habituals rètols humorístics, marca de la casa.Aquest any, alguns dels programes d'emissió diària de TV3, com 'La selva', 'Atrapa'm si pots' i 'Està passant', ens han fet arribar les seves peticions musicals. Però no seran els únics! També punxarem les cançons que ens han demanat alguns dels personatges més mítics de l'univers 'APM?', com Toni Rovira, Maria Àngels 'de les alpaques' i Joshua, el noi del llegendari P'alante. Perquè, posats a començar l'any amb bon peu, qui millor que ells per dir-nos cap a on hem de tirar? P'alante, no?</desc>
+    <length units="minutes">02:20:13</length>
   </programme>
-  <programme start="20261231143000 +0000" channel="324" stop="20261231163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7436</sub-title>
-    <length units="minutes">02:00:00</length>
-  </programme>
-  <programme start="20261231163000 +0000" channel="324" stop="20261231170000 +0000">
+  <programme start="20261231230000 +0000" channel="324" stop="20270101002000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12107</sub-title>
+    <sub-title lang="ca">12111</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">01:20:00</length>
   </programme>
-  <programme start="20261231142439 +0000" channel="esport3" stop="20261231145140 +0000">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">T2xC3 - El Delta de l'Ebre Nord</sub-title>
-    <desc lang="ca">Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de l'Ametlla de Mar, el Perelló, l'Ampolla i Deltebre, explorant un tram de costa de cales i coves amagades, les rústiques muscleres del Delta, i també, la singular punta del Fangar. Tot plegat, vivint diverses experiències i conversat amb tota mena de persones vinculades al mar i al territori.</desc>
-    <length units="minutes">00:27:01</length>
+  <programme start="20270101002000 +0000" channel="324" stop="20270101010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12112</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">00:40:00</length>
   </programme>
-  <programme start="20261231145140 +0000" channel="esport3" stop="20261231151946 +0000">
-    <title lang="ca">GR Barcelona</title>
-    <sub-title lang="ca">Nens Grans</sub-title>
-    <desc lang="ca">'M'agraden aquests moments que et transporten a la infantesa, reviure el passat, sentir-te com un nen...'Perquè els més petits també poden viure plenament una ciutat com Barcelona, plena de propostes per a totes les edats. Aquest gran recorregut s'ha proposatdescobrir activitats destinades a nens, o orientades a ells, però que normalment són més de 'grans'. Així es començarà fent un taller de cuina amb l'Ada Parellada, després s'aprendrà com es fan els caramels artesans de Papabubble al seu obrador del barri Gòtic, s'anirà fins a Vilafranca del Penedès per assistir a un assaig de la mainada dels Castellers de Vilafranca, es recomanaran museus que organitzen visites per a nens i s'acabarà a l'assaig de la Sant Andreu Jazz Band, un grup de Jazz format per nens i nenes de 8 a 18 anys dirigit pel Joan Chamorro.</desc>
-    <length units="minutes">00:28:06</length>
+  <programme start="20261231235701 +0000" channel="esport3" stop="20270101001403 +0000">
+    <title lang="ca">Campanades de Cap d'Any</title>
+    <sub-title lang="ca">Campanades 2027</sub-title>
+    <length units="minutes">00:17:02</length>
   </programme>
-  <programme start="20261231143106 +0000" channel="sx3" stop="20261231145353 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">L'orgull dels homes! En Ruffy cara a cara contra en Fujitora!</sub-title>
-    <desc lang="ca">En Law i en Sengoku comparteixen records sobre en Corazón i sobre el secret del nom d'en Trafalgar Law. Mentrestant, en Fujitora aprofita la destrucció que s'ha format durant la batalla contra en Doflamingo per atacar en Ruffy!</desc>
-    <length units="minutes">00:22:47</length>
+  <programme start="20270101001403 +0000" channel="esport3" stop="20270101004527 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
+    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <length units="minutes">00:31:24</length>
   </programme>
-  <programme start="20261231145353 +0000" channel="sx3" stop="20261231151340 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">No hi ha sortida! La persecució inclement de l'almirall Fujitora!</sub-title>
-    <desc lang="ca">La tripulació del Barret de Palla fuig desesperadament de l'illa de Dressrosa, però en Fujitora no es rendeix. Just quan en Ruffy i la resta aconsegueixen escapar per fi de l'illa, s'obre un nou i increïble capítol a la història dels pirates del Barret de Palla!</desc>
-    <length units="minutes">00:19:47</length>
+  <programme start="20261231234719 +0000" channel="sx3" stop="20270101000729 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El combat de pudor dels lèmurs</sub-title>
+    <desc lang="ca">Un matí, mentre són a Madagascar, els germans Kratt i els seus amics senten crits que indiquen que està tenint lloc una baralla entre dos grups de lèmurs de cua anellada. Encuriosits per aquest fet decideixen infiltrar-se en aquests grups per tal de descobrir la causa de la disputa. Així aprendran noves formes de comunicació animal.</desc>
+    <length units="minutes">00:20:10</length>
+  </programme>
+  <programme start="20270101000729 +0000" channel="sx3" stop="20270101002738 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El lèmur daurat</sub-title>
+    <desc lang="ca">A Madagascar, la Patricia, que és membre del Club d'Amics dels Kratt, comunica a l'equip una bona notícia: ha nascut una cria de lèmur daurat, que és un animal molt escàs i amenaçat. L'equip decideix quedar-se més temps a l'illa per estudiar aquest lèmur tan rar. Aquesta vegada s'hauran de veure les cares amb la perversa Donita Donata, que es vol fer un vestit amb un lèmur per assistir a una festa.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
 </tv>
