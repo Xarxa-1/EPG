@@ -1,10 +1,7 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
@@ -12,77 +9,79 @@
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
   </channel>
-  <programme start="20270101044549 +0000" channel="tv3" stop="20270101054549 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">AMIGOS IMAGINARIOS</sub-title>
-    <desc lang="ca">Un quintet format a Madrid per cinc músics habituals dins del circuit pop-rock espanyol i que han tocat amb bandes com Tulsa, Russian Red o amb Cristina Rosenvinge. En tres àlbums, els Amigos Imaginarios han creat un llenguatge propi amb unes lletres plenes d'ironia i reflexió i amb un so hereu de Wilco, Neil Young o Lucinda Williams. A punt d'editar el quart treball, 'Museo de reproducciones', avui ens porten un repertori en què continuen investigant amb el seu so i el seu lirisme.</desc>
-    <length units="minutes">01:00:00</length>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20270101143000 +0000" channel="tv3" stop="20270101153245 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7437</sub-title>
+    <length units="minutes">01:02:45</length>
   </programme>
-  <programme start="20270101054549 +0000" channel="tv3" stop="20270101054837 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">The Tyets - De l'1 al què</sub-title>
-    <length units="minutes">00:02:48</length>
+  <programme start="20270101153245 +0000" channel="tv3" stop="20270101173450 +0000">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">La jove i el mar</sub-title>
+    <desc lang="ca">LA JOVE I EL MAR 'Young woman and the sea'Direcció: Joachim RønningGuió: Jeff NathansonProducció: Jerry Bruckheimer Films, Paramount Pictures, Walt Disney PicturesAny: 2024Durada: 129País: Estats UnitsMúsica: Amelia WarnerFotografia: Óscar FauraIntèrprets: Daisy Ridley, Stephen Graham, Tilda Cobham-Hervey, Kim Bodnia, Jeanette Hain, Ethan Rouse, Doc Butler, Yordan Angelov, Sava Dragunchev, Robert Eades, Tessa Bonham Jones, Saskia Vinkhuyzen, Glenn Fleshler, Sian Clifford, Christopher Eccleston, Olive Elise Abercrombie, Lilly Aspell, Raphael J. Bishop, Alex Hassell, Alex Hassell, Alexander Karim, Alexander Karim, Sebastian Griegel, Hyoie O'Grady, Devina Vassileva'La noia i el mar' explica la història de Gertrude Ederle que, de nena, sobreviu a una greu malaltia i això ja marca el seu caràcter combatiu. En un món amb una forta discriminació envers el sexe femení, aconsegueix que la seva mare l'apunti en un club de natació femení, demostra aptituds excepcionals per aquest esport i acaba aconseguint una pila de rècords mundials. Però després de fer un paper mediocre als Jocs Olímpics de París del 1924, per culpa d'un entrenador molt masclista, sembla que se li tanquin les portes d'aquest món. Llavors, tot d'una, sorgeix un gran repte que la torna a engrescar: creuar nedant el Canal de la Mànega. Una fita que només havien assolit uns quants homes i cap dona.</desc>
+    <length units="minutes">02:02:05</length>
   </programme>
-  <programme start="20270101050444 +0000" channel="tv3" stop="20270101052920 +0000">
-    <title lang="ca">Més Dinamita</title>
-    <sub-title lang="ca">Gent amb fums</sub-title>
-    <desc lang="ca">La nova cultura dels marginats que es veuen obligats a sortir al carrer per fumar.</desc>
-    <length units="minutes">00:24:36</length>
+  <programme start="20270101144630 +0000" channel="tv3" stop="20270101153258 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">- L'esborrador</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:46:28</length>
   </programme>
-  <programme start="20270101052920 +0000" channel="tv3" stop="20270101053513 +0000">
-    <title lang="ca">Gran!</title>
-    <sub-title lang="ca">Quimi Portet: 'Hoquei sobre pedres'</sub-title>
-    <desc lang="ca">Quimi Portet va formar part de la darrera etapa de Los Rápidos i, després, al costat de Manolo García, va constituir una associació artística de gran valor i èxit dins del pop-rock cantat en castellà, amb bandes com Los Burros i, sobretot, El Último de la Fila, el seu projecte musical definitiu. Però la creativitat inesgotable de Quimi Portet també ha brillat en solitari. El seu segon disc, 'Hoquei sobre pedres', va reflectir de manera molt transparent la personalitat d'aquest creador. La gravació és una crònica de la ciutat i de la fauna que l'habita, amb un seguit de cançons que reflecteixen una mirada surrealista, irònica i tendra ('La Rambla', 'Flors i violes'). I amb un embolcall sonor que barreja amb llibertat i un aire entremaliat rock, pop i experimentació.</desc>
-    <length units="minutes">00:05:53</length>
+  <programme start="20270101153258 +0000" channel="tv3" stop="20270101155816 +0000">
+    <title lang="ca">Mr. Bean</title>
+    <sub-title lang="ca">Bon Nadal Mr. Bean</sub-title>
+    <desc lang="ca">Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
+    <length units="minutes">00:25:18</length>
   </programme>
-  <programme start="20270101044549 +0000" channel="tvi" stop="20270101054549 +0000">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">AMIGOS IMAGINARIOS</sub-title>
-    <desc lang="ca">Un quintet format a Madrid per cinc músics habituals dins del circuit pop-rock espanyol i que han tocat amb bandes com Tulsa, Russian Red o amb Cristina Rosenvinge. En tres àlbums, els Amigos Imaginarios han creat un llenguatge propi amb unes lletres plenes d'ironia i reflexió i amb un so hereu de Wilco, Neil Young o Lucinda Williams. A punt d'editar el quart treball, 'Museo de reproducciones', avui ens porten un repertori en què continuen investigant amb el seu so i el seu lirisme.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20270101143000 +0000" channel="tvi" stop="20270101153245 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7437</sub-title>
+    <length units="minutes">01:02:45</length>
   </programme>
-  <programme start="20270101054549 +0000" channel="tvi" stop="20270101054837 +0000">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">The Tyets - De l'1 al què</sub-title>
-    <length units="minutes">00:02:48</length>
+  <programme start="20270101153056 +0000" channel="tvi" stop="20270101160903 +0000">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">La Mireia sabrà com és en realitat l'Oriol</sub-title>
+    <desc lang="ca">Mossèn Bernat està a punt de convertir-se en un dur adversari per a en Joan Flaquer. Per la seva banda, l'Estel, que sent una mena de compassió per la Lídia, podria cometre una imprudència perillosa. Avui és el dia clau per a en Carlos: la Maribel ha de convèncer l'Ernest. I la Mireia, que està embarassada, descobrirà el secret del seu marit.</desc>
+    <length units="minutes">00:38:07</length>
   </programme>
-  <programme start="20270101010000 +0000" channel="324" stop="20270101060000 +0000">
+  <programme start="20270101143000 +0000" channel="324" stop="20270101163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7437</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20270101163000 +0000" channel="324" stop="20270101170000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12112</sub-title>
+    <sub-title lang="ca">12116</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20270101060000 +0000" channel="324" stop="20270101070000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12112</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+  <programme start="20270101144519 +0000" channel="esport3" stop="20270101155052 +0000">
+    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
+    <sub-title lang="ca">L'Àliga vola</sub-title>
+    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
+    <length units="minutes">01:05:33</length>
   </programme>
-  <programme start="20270101050328 +0000" channel="esport3" stop="20270101060037 +0000">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Un Onze de Cine</sub-title>
-    <desc lang="ca">Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
-    <length units="minutes">00:57:09</length>
+  <programme start="20270101155052 +0000" channel="esport3" stop="20270101165200 +0000">
+    <title lang="ca">El mètode Fuentes</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">Acrobàcies inimaginables, prioritat per la salut mental i inclusió del rol masculí. Andrea Fuentes ha revolucionat la natació artística i s'ha convertit en una entrenadora admirada a tot el món.Un equip del departament d'Esports de 3Cat ha acompanyat la selecció durant tota la temporada. El resultat és un exercici de transparència. Un retrat real de passió i compromís de grup.</desc>
+    <length units="minutes">01:01:08</length>
   </programme>
-  <programme start="20270101060037 +0000" channel="esport3" stop="20270101062943 +0000">
-    <title lang="ca">Espòiler</title>
-    <sub-title lang="ca">67</sub-title>
-    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <length units="minutes">00:29:06</length>
+  <programme start="20270101145526 +0000" channel="sx3" stop="20270101151502 +0000">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Els rivals que s'enfronten entre si! Els monstres rabiosos del Nou Món!</sub-title>
+    <desc lang="ca">Dressrosa per fi ha aconseguit la pau. De camí a la presó d'Impel Down, en Doflamingo fa una declaració terrible a l'Armada. Ara comença una era nova i tempestuosa.</desc>
+    <length units="minutes">00:19:36</length>
   </programme>
-  <programme start="20270101051809 +0000" channel="sx3" stop="20270101052449 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Un mal vent</sub-title>
-    <desc lang="ca">Després de veure la factura de l'electricitat d'aquest mes, el granger ha decidit construir un aerogenerador, una mena de molí de vent, per tenir corrent elèctric de franc a la granja. Però quan el granger desapareix, en Shaun i companyia decideixen convertir aquest aparell tan avorrit en una nòria de campionat. El granger no trigarà gaire a descobrir la fira que li han muntat a casa seva!</desc>
-    <length units="minutes">00:06:40</length>
-  </programme>
-  <programme start="20270101052449 +0000" channel="sx3" stop="20270101053049 +0000">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">A la vora del foc</sub-title>
-    <desc lang="ca">En Bitzer ha agafat un refredat de mil dimonis i el granger l'ha deixat instal·lar a la vora de la llar de foc perquè es recuperi. El que hi ha sortit perdent és el gat, que farà el que faci falta per fer-lo fora i recuperar el seu lloc preferit. Sort que en Shaun i companyia estan de part del pobre Bitzer i no l'hi posaran gens fàcil, al murri d'en Pidsley.</desc>
-    <length units="minutes">00:06:00</length>
+  <programme start="20270101151502 +0000" channel="sx3" stop="20270101155836 +0000">
+    <title lang="ca">Doraemon: 100 milles de viatge subterrani</title>
+    <sub-title lang="ca">1</sub-title>
+    <desc lang="ca">En Doraemon està provant una mena de submarí que es desplaça sota terra anomenat 'subterrí'. Tot d'una, una noia misteriosa vinguda del futur i perseguida per uns agents de seguretat es cola dins del subterrí i convenç en Doraemon i en Nobita perquè l'ajudin a buscar un tresor: una papallona irisada. En Nobita hi accedeix entusiasmat perquè troba que aquesta papallona seria el regal d'aniversari perfecte per a en Doraemon.</desc>
+    <length units="minutes">00:43:34</length>
   </programme>
 </tv>
