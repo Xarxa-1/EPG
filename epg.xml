@@ -3,6 +3,9 @@
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
@@ -12,76 +15,76 @@
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <programme start="20270101143000 +0000" channel="tv3" stop="20270101153245 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7437</sub-title>
-    <length units="minutes">01:02:45</length>
-  </programme>
-  <programme start="20270101153245 +0000" channel="tv3" stop="20270101173450 +0000">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">La jove i el mar</sub-title>
-    <desc lang="ca">LA JOVE I EL MAR 'Young woman and the sea'Direcció: Joachim RønningGuió: Jeff NathansonProducció: Jerry Bruckheimer Films, Paramount Pictures, Walt Disney PicturesAny: 2024Durada: 129País: Estats UnitsMúsica: Amelia WarnerFotografia: Óscar FauraIntèrprets: Daisy Ridley, Stephen Graham, Tilda Cobham-Hervey, Kim Bodnia, Jeanette Hain, Ethan Rouse, Doc Butler, Yordan Angelov, Sava Dragunchev, Robert Eades, Tessa Bonham Jones, Saskia Vinkhuyzen, Glenn Fleshler, Sian Clifford, Christopher Eccleston, Olive Elise Abercrombie, Lilly Aspell, Raphael J. Bishop, Alex Hassell, Alex Hassell, Alexander Karim, Alexander Karim, Sebastian Griegel, Hyoie O'Grady, Devina Vassileva'La noia i el mar' explica la història de Gertrude Ederle que, de nena, sobreviu a una greu malaltia i això ja marca el seu caràcter combatiu. En un món amb una forta discriminació envers el sexe femení, aconsegueix que la seva mare l'apunti en un club de natació femení, demostra aptituds excepcionals per aquest esport i acaba aconseguint una pila de rècords mundials. Però després de fer un paper mediocre als Jocs Olímpics de París del 1924, per culpa d'un entrenador molt masclista, sembla que se li tanquin les portes d'aquest món. Llavors, tot d'una, sorgeix un gran repte que la torna a engrescar: creuar nedant el Canal de la Mànega. Una fita que només havien assolit uns quants homes i cap dona.</desc>
-    <length units="minutes">02:02:05</length>
-  </programme>
-  <programme start="20270101144630 +0000" channel="tv3" stop="20270101153258 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">- L'esborrador</sub-title>
+  <programme start="20270101231954 +0000" channel="tv3" stop="20270102010430 +0000">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">- El favor</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:46:28</length>
+    <length units="minutes">01:44:36</length>
   </programme>
-  <programme start="20270101153258 +0000" channel="tv3" stop="20270101155816 +0000">
-    <title lang="ca">Mr. Bean</title>
-    <sub-title lang="ca">Bon Nadal Mr. Bean</sub-title>
-    <desc lang="ca">Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
-    <length units="minutes">00:25:18</length>
+  <programme start="20270102010430 +0000" channel="tv3" stop="20270102015529 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 10</sub-title>
+    <desc lang="ca">Aquesta setmana parlem de la placa solar, del cub de Rubik, del got de plàstic reutilitzable i de la pipa de fumar. Amb aquestes quatre coses hi ha qui en té prou per passar set o deu anys. De fet, fins i tot sense placa anirien tirant. De convidats tenim a en Francesc Mauri, en Marc Casabosch, en Jonathan Nuevo i Al·lèrgiques al pol·len. Amb aquesta colla pla que ens agradaria passar set o deu anys. Que macos tots plegats.</desc>
+    <length units="minutes">00:50:59</length>
   </programme>
-  <programme start="20270101143000 +0000" channel="tvi" stop="20270101153245 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7437</sub-title>
-    <length units="minutes">01:02:45</length>
+  <programme start="20270101233603 +0000" channel="tv3" stop="20270102010036 +0000">
+    <title lang="ca">Justo Molinero: el poder d'una veu</title>
+    <sub-title lang="ca">101</sub-title>
+    <desc lang="ca">Durant més de quaranta anys, Justo Molinero ha construït un imperi mediàtic des dels marges. Fill d'una família humil d'Andalusia, mecànic, taxista i emprenedor incansable, va entendre abans que ningú el potencial d'una comunitat immigrant que no trobava la seva veu als mitjans tradicionals. El resultat va ser Radio TeleTaxi: un fenomen de masses capaç de mobilitzar milions de persones, omplir recintes i convertir el seu fundador en un dels comunicadors més influents del país.Ara, després d'haver cedit el control de l'emissora a la seva filla Andrea, Molinero mira enrere i revisita els moments que han marcat la seva trajectòria: l'ascens meteòric, la seva controvertida relació amb el poder polític, els grans èxits empresarials, les crisis que van posar-ho tot en risc i el preu personal d'una vida dedicada a mantenir-se al capdamunt.Amb accés íntim al protagonista i als qui han format part del seu univers, aquest documental retrata l'home darrere del mite i el llegat d'un personatge que va transformar per sempre la comunicació popular a Catalunya. Amb la participació, entre d'altres, d'Estopa, Los Chunguitos, Diana Navarro, María del Monte, Anna Simon, Lorena Castell, Gabriel Rufián, Jordi Pujol, José Montilla i Artur Mas, el documental recull els testimonis privilegiats de persones que van viure de prop un fenomen que va anar molt més enllà de la ràdio.</desc>
+    <length units="minutes">01:24:33</length>
   </programme>
-  <programme start="20270101153056 +0000" channel="tvi" stop="20270101160903 +0000">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">La Mireia sabrà com és en realitat l'Oriol</sub-title>
-    <desc lang="ca">Mossèn Bernat està a punt de convertir-se en un dur adversari per a en Joan Flaquer. Per la seva banda, l'Estel, que sent una mena de compassió per la Lídia, podria cometre una imprudència perillosa. Avui és el dia clau per a en Carlos: la Maribel ha de convèncer l'Ernest. I la Mireia, que està embarassada, descobrirà el secret del seu marit.</desc>
-    <length units="minutes">00:38:07</length>
+  <programme start="20270102010036 +0000" channel="tv3" stop="20270102012517 +0000">
+    <title lang="ca">Els dies clau</title>
+    <sub-title lang="ca">1 de gener del 2002: l'entrada en vigor de l'euro</sub-title>
+    <desc lang="ca">Miquel Ramon, Albert Closas o Miren Etxezarrreta són alguns dels protagonistes d'aquest capítol. Periodistes i economistes ens ajuden a recordar com es va dur a terme la unitat monetària d'Europa just en un moment històric en què se'n qüestiona la unitat.</desc>
+    <length units="minutes">00:24:41</length>
   </programme>
-  <programme start="20270101143000 +0000" channel="324" stop="20270101163000 +0000">
-    <title lang="ca">Telenotícies migdia</title>
-    <sub-title lang="ca">7437</sub-title>
-    <length units="minutes">02:00:00</length>
+  <programme start="20270101231953 +0000" channel="tvi" stop="20270102010430 +0000">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">- El favor</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">01:44:37</length>
   </programme>
-  <programme start="20270101163000 +0000" channel="324" stop="20270101170000 +0000">
+  <programme start="20270102010430 +0000" channel="tvi" stop="20270102015529 +0000">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">- Millors moments - setmana 10</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="minutes">00:50:59</length>
+  </programme>
+  <programme start="20270101230000 +0000" channel="324" stop="20270102003000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12116</sub-title>
+    <sub-title lang="ca">12120</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:30:00</length>
+  </programme>
+  <programme start="20270102003000 +0000" channel="324" stop="20270102010000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12121</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="minutes">00:30:00</length>
   </programme>
-  <programme start="20270101144519 +0000" channel="esport3" stop="20270101155052 +0000">
-    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
-    <sub-title lang="ca">L'Àliga vola</sub-title>
-    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
-    <length units="minutes">01:05:33</length>
+  <programme start="20270101234203 +0000" channel="esport3" stop="20270102001039 +0000">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Barça / J18</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="minutes">00:28:36</length>
   </programme>
-  <programme start="20270101155052 +0000" channel="esport3" stop="20270101165200 +0000">
-    <title lang="ca">El mètode Fuentes</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">Acrobàcies inimaginables, prioritat per la salut mental i inclusió del rol masculí. Andrea Fuentes ha revolucionat la natació artística i s'ha convertit en una entrenadora admirada a tot el món.Un equip del departament d'Esports de 3Cat ha acompanyat la selecció durant tota la temporada. El resultat és un exercici de transparència. Un retrat real de passió i compromís de grup.</desc>
-    <length units="minutes">01:01:08</length>
+  <programme start="20270102001039 +0000" channel="esport3" stop="20270102031120 +0000">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <length units="minutes">03:00:41</length>
   </programme>
-  <programme start="20270101145526 +0000" channel="sx3" stop="20270101151502 +0000">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Els rivals que s'enfronten entre si! Els monstres rabiosos del Nou Món!</sub-title>
-    <desc lang="ca">Dressrosa per fi ha aconseguit la pau. De camí a la presó d'Impel Down, en Doflamingo fa una declaració terrible a l'Armada. Ara comença una era nova i tempestuosa.</desc>
-    <length units="minutes">00:19:36</length>
+  <programme start="20270101233856 +0000" channel="sx3" stop="20270101235905 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Liturgusa Krattorium</sub-title>
+    <desc lang="ca">L'equip viatja a la selva del Perú per conèixer investigar una nova espècie de pregadéu que els científics han batejat amb el nom dels germans Kratt per homenatjar la tasca que fan per ajudar els animals. Els tres malvats de la sèrie (el Zach, la Donita i el Gormand) s'empipen i es moren d'enveja, i en aquesta ocasió, excepcionalment, s'aliaran per intentar, una vegada més, fer la guitza als nostres amics.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
-  <programme start="20270101151502 +0000" channel="sx3" stop="20270101155836 +0000">
-    <title lang="ca">Doraemon: 100 milles de viatge subterrani</title>
-    <sub-title lang="ca">1</sub-title>
-    <desc lang="ca">En Doraemon està provant una mena de submarí que es desplaça sota terra anomenat 'subterrí'. Tot d'una, una noia misteriosa vinguda del futur i perseguida per uns agents de seguretat es cola dins del subterrí i convenç en Doraemon i en Nobita perquè l'ajudin a buscar un tresor: una papallona irisada. En Nobita hi accedeix entusiasmat perquè troba que aquesta papallona seria el regal d'aniversari perfecte per a en Doraemon.</desc>
-    <length units="minutes">00:43:34</length>
+  <programme start="20270101235905 +0000" channel="sx3" stop="20270102001914 +0000">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Energia de panda</sub-title>
+    <desc lang="ca">Els germans Kratt i tot l'equip se'n van d'expedició a la Xina per estudiar els óssos panda i fer-ne un recompte, ja que estan en perill d'extinció, i l'Aviva es posa molt contenta perquè és un animal que li agrada molt. Com sempre, s'hauran d'enfrontar amb un dels malvats. El Zach vol capturar els pandes i convertir-los en ninots de peluix vius robotitzats, i quan deixa els nostres herois sense energia per fer anar els vehicles, ells s'inspiren en el panda per trobar una energia alternativa.</desc>
+    <length units="minutes">00:20:09</length>
   </programme>
 </tv>
