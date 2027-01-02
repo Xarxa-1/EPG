@@ -3,88 +3,88 @@
   <channel id="324">
     <display-name>3/24</display-name>
   </channel>
-  <channel id="sx3">
-    <display-name>SX3 / 33</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
-  </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20270101231954 +0000" channel="tv3" stop="20270102010430 +0000">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">- El favor</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:44:36</length>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
+  </channel>
+  <channel id="sx3">
+    <display-name>SX3 / 33</display-name>
+  </channel>
+  <programme start="20270102040000 +0000" channel="tv3" stop="20270102045927 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Javier Colina</sub-title>
+    <desc lang="ca">Autor de 'Lágrimas negras' i protagonista de 'Calle 54', del director Fernando Trueba.</desc>
+    <length units="minutes">00:59:27</length>
   </programme>
-  <programme start="20270102010430 +0000" channel="tv3" stop="20270102015529 +0000">
+  <programme start="20270102045927 +0000" channel="tv3" stop="20270102060000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Biel &amp; Randy</sub-title>
+    <desc lang="ca">Biel Ballester i Randy Greer. Dos grans intèrprets, que uneixen forces per acostar-nos al seu univers de música d'arrel i amb cert regust dels anys 50. Aquests dos creadors, defineixen l'estil del seu projecte comú com un blues primitiu i pantanós, barrejat amb el Rockabilly i el country més primari.Acompanyen Biel and Randy, dos dels músics més actius i carismàtics del panorama del Rhythm'n'blues a Catalunya: Anton Jarl, a la bateria, i Ivan Kovacevic, al contrabaix.</desc>
+    <length units="minutes">01:00:33</length>
+  </programme>
+  <programme start="20270102042427 +0000" channel="tv3" stop="20270102051214 +0000">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 10</sub-title>
-    <desc lang="ca">Aquesta setmana parlem de la placa solar, del cub de Rubik, del got de plàstic reutilitzable i de la pipa de fumar. Amb aquestes quatre coses hi ha qui en té prou per passar set o deu anys. De fet, fins i tot sense placa anirien tirant. De convidats tenim a en Francesc Mauri, en Marc Casabosch, en Jonathan Nuevo i Al·lèrgiques al pol·len. Amb aquesta colla pla que ens agradaria passar set o deu anys. Que macos tots plegats.</desc>
-    <length units="minutes">00:50:59</length>
+    <sub-title lang="ca">El pal de golf</sub-title>
+    <desc lang="ca">En Xuri i en Fel podrien ser els nostres Charlie Reixach i Johan Cruyff. Més pel fet de ser dos que no pas pel talent que puguin tenir jugant a futbol o a golf. Avui dediquem el capítol al pal de golf. Ens visita la Mar Pujol, amb qui parlem i sentim amb l'Arnau Tordera i la Laia Glück interpretant 'Per cada u'. A 'Històries per passejar el gos' continuem una història que vam començar fa unes setmanes: les aventures d'Anníbal i el seu exèrcit. Hi anem amb la Roma.</desc>
+    <length units="minutes">00:47:47</length>
   </programme>
-  <programme start="20270101233603 +0000" channel="tv3" stop="20270102010036 +0000">
-    <title lang="ca">Justo Molinero: el poder d'una veu</title>
-    <sub-title lang="ca">101</sub-title>
-    <desc lang="ca">Durant més de quaranta anys, Justo Molinero ha construït un imperi mediàtic des dels marges. Fill d'una família humil d'Andalusia, mecànic, taxista i emprenedor incansable, va entendre abans que ningú el potencial d'una comunitat immigrant que no trobava la seva veu als mitjans tradicionals. El resultat va ser Radio TeleTaxi: un fenomen de masses capaç de mobilitzar milions de persones, omplir recintes i convertir el seu fundador en un dels comunicadors més influents del país.Ara, després d'haver cedit el control de l'emissora a la seva filla Andrea, Molinero mira enrere i revisita els moments que han marcat la seva trajectòria: l'ascens meteòric, la seva controvertida relació amb el poder polític, els grans èxits empresarials, les crisis que van posar-ho tot en risc i el preu personal d'una vida dedicada a mantenir-se al capdamunt.Amb accés íntim al protagonista i als qui han format part del seu univers, aquest documental retrata l'home darrere del mite i el llegat d'un personatge que va transformar per sempre la comunicació popular a Catalunya. Amb la participació, entre d'altres, d'Estopa, Los Chunguitos, Diana Navarro, María del Monte, Anna Simon, Lorena Castell, Gabriel Rufián, Jordi Pujol, José Montilla i Artur Mas, el documental recull els testimonis privilegiats de persones que van viure de prop un fenomen que va anar molt més enllà de la ràdio.</desc>
-    <length units="minutes">01:24:33</length>
+  <programme start="20270102051214 +0000" channel="tv3" stop="20270102053115 +0000">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Paul Fuster</sub-title>
+    <desc lang="ca">Nascut a Minnesota, criat a Nova York, però d'origen català, Paul Fuster és fill del prestigiós cardiòleg Valentí Fuster. El seu folk rock s'ha aixoplugat amb calidesa, nervi i una veu expressiva en discos com '36 weeks', 'Battleship', 'Happy nothing', coproduït al costat de Quimi Portet, o 'Repte'. Com a artista ha estat reconegut amb distincions com la que li va atorgar el 2002 el festival Altaveu de Sant Boi de Llobregat.  Paul Fuster -veu i guitarra  'Estria' 'The fall' 'A Gloria' 'Conviction'  Localització: enregistrat a l'estudi de Casafont i a El Pujol de la Vall d'Ora, a Navès  Data: 20 de gener del 2025</desc>
+    <length units="minutes">00:19:01</length>
   </programme>
-  <programme start="20270102010036 +0000" channel="tv3" stop="20270102012517 +0000">
-    <title lang="ca">Els dies clau</title>
-    <sub-title lang="ca">1 de gener del 2002: l'entrada en vigor de l'euro</sub-title>
-    <desc lang="ca">Miquel Ramon, Albert Closas o Miren Etxezarrreta són alguns dels protagonistes d'aquest capítol. Periodistes i economistes ens ajuden a recordar com es va dur a terme la unitat monetària d'Europa just en un moment històric en què se'n qüestiona la unitat.</desc>
-    <length units="minutes">00:24:41</length>
-  </programme>
-  <programme start="20270101231953 +0000" channel="tvi" stop="20270102010430 +0000">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">- El favor</sub-title>
+  <programme start="20270102040000 +0000" channel="tvi" stop="20270102045927 +0000">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">- Javier Colina</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:44:37</length>
+    <length units="minutes">00:59:27</length>
   </programme>
-  <programme start="20270102010430 +0000" channel="tvi" stop="20270102015529 +0000">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">- Millors moments - setmana 10</sub-title>
+  <programme start="20270102045927 +0000" channel="tvi" stop="20270102060000 +0000">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">- Biel &amp; Randy</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:50:59</length>
+    <length units="minutes">01:00:33</length>
   </programme>
-  <programme start="20270101230000 +0000" channel="324" stop="20270102003000 +0000">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12120</sub-title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:30:00</length>
-  </programme>
-  <programme start="20270102003000 +0000" channel="324" stop="20270102010000 +0000">
+  <programme start="20270102010000 +0000" channel="324" stop="20270102060000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
     <sub-title lang="ca">12121</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">00:30:00</length>
+    <length units="minutes">05:00:00</length>
   </programme>
-  <programme start="20270101234203 +0000" channel="esport3" stop="20270102001039 +0000">
-    <title lang="ca">Sala de Premsa</title>
-    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Barça / J18</sub-title>
-    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
-    <length units="minutes">00:28:36</length>
+  <programme start="20270102060000 +0000" channel="324" stop="20270102070000 +0000">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <sub-title lang="ca">12121</sub-title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="minutes">01:00:00</length>
   </programme>
-  <programme start="20270102001039 +0000" channel="esport3" stop="20270102031120 +0000">
+  <programme start="20270102031123 +0000" channel="esport3" stop="20270102045924 +0000">
     <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <length units="minutes">03:00:41</length>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final femenina</sub-title>
+    <desc lang="ca">Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona.</desc>
+    <length units="minutes">01:48:01</length>
   </programme>
-  <programme start="20270101233856 +0000" channel="sx3" stop="20270101235905 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Liturgusa Krattorium</sub-title>
-    <desc lang="ca">L'equip viatja a la selva del Perú per conèixer investigar una nova espècie de pregadéu que els científics han batejat amb el nom dels germans Kratt per homenatjar la tasca que fan per ajudar els animals. Els tres malvats de la sèrie (el Zach, la Donita i el Gormand) s'empipen i es moren d'enveja, i en aquesta ocasió, excepcionalment, s'aliaran per intentar, una vegada més, fer la guitza als nostres amics.</desc>
-    <length units="minutes">00:20:09</length>
+  <programme start="20270102045924 +0000" channel="esport3" stop="20270102053331 +0000">
+    <title lang="ca">E3</title>
+    <sub-title lang="ca">T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord</sub-title>
+    <desc lang="ca">Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.</desc>
+    <length units="minutes">00:34:07</length>
   </programme>
-  <programme start="20270101235905 +0000" channel="sx3" stop="20270102001914 +0000">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Energia de panda</sub-title>
-    <desc lang="ca">Els germans Kratt i tot l'equip se'n van d'expedició a la Xina per estudiar els óssos panda i fer-ne un recompte, ja que estan en perill d'extinció, i l'Aviva es posa molt contenta perquè és un animal que li agrada molt. Com sempre, s'hauran d'enfrontar amb un dels malvats. El Zach vol capturar els pandes i convertir-los en ninots de peluix vius robotitzats, i quan deixa els nostres herois sense energia per fer anar els vehicles, ells s'inspiren en el panda per trobar una energia alternativa.</desc>
-    <length units="minutes">00:20:09</length>
+  <programme start="20270102044519 +0000" channel="sx3" stop="20270102045625 +0000">
+    <title lang="ca">L'abella Maia</title>
+    <sub-title lang="ca">Polsim d'ales</sub-title>
+    <desc lang="ca">La Maia, sense voler, ha mullat les ales a la Beatrice. Però el pitjor de tot és que, quan ha intentat eixugar-les-hi, li ha fet perdre el polsim, que és el que fa que les ales de les papallones brillin al sol i els donin aquells colors tan bonics. Ara la Maia i en Willi l'hauran d'ajudar a trobar més polsim abans que arribi l'hora de fer el gran ball! Però d'on el trauran?!</desc>
+    <length units="minutes">00:11:06</length>
+  </programme>
+  <programme start="20270102045625 +0000" channel="sx3" stop="20270102050732 +0000">
+    <title lang="ca">L'abella Maia</title>
+    <sub-title lang="ca">Ballant amb abelles</sub-title>
+    <desc lang="ca">Avui la Maia s'ha interessat per la dansa de les abelles, que és molt important a l'hora de sortir a recol·lectar pol·len. A més, ara hi ha tantes abelles menudes, que no hi ha menjar per a tothom! D'entrada, no se'n surt, però aviat en Flip li ensenyarà uns quants truquets que potser fins i tot l'ajudaran a descobrir un camp de flors que podria solucionar tots els problemes del rusc!</desc>
+    <length units="minutes">00:11:07</length>
   </programme>
 </tv>
