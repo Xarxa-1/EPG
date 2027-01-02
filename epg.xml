@@ -1,90 +1,83 @@
 <?xml version="1.0" ?>
 <tv generator_info_name="3Cat Multi-Channel EPG Generator">
-  <channel id="324">
-    <display-name>3/24</display-name>
+  <channel id="tv3">
+    <display-name>TV3</display-name>
   </channel>
   <channel id="tvi">
     <display-name>TV3Cat</display-name>
   </channel>
-  <channel id="esport3">
-    <display-name>Esport3</display-name>
-  </channel>
-  <channel id="tv3">
-    <display-name>TV3</display-name>
+  <channel id="324">
+    <display-name>3/24</display-name>
   </channel>
   <channel id="sx3">
     <display-name>SX3 / 33</display-name>
   </channel>
-  <programme start="20270102040000 +0000" channel="tv3" stop="20270102045927 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Javier Colina</sub-title>
-    <desc lang="ca">Autor de 'Lágrimas negras' i protagonista de 'Calle 54', del director Fernando Trueba.</desc>
-    <length units="minutes">00:59:27</length>
+  <channel id="esport3">
+    <display-name>Esport3</display-name>
+  </channel>
+  <programme start="20270102122702 +0000" channel="tv3" stop="20270102134755 +0000">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor concursant amb caràcter de Tarragona</sub-title>
+    <desc lang="ca">Les segones oportunitats sempre tenen un ingredient especial, sobretot quan hi ha comptes pendents. En aquest programa, en Marc Ribas reuneix quatre restauradors que ja coneixen Joc de cartes i que tornen disposats a demostrar que, més enllà de la seva cuina, són els que tenen més caràcter de la demarcació de Tarragona. Els protagonistes són la Gemma, de Casa Lupe, i l'Aida, de Les Palmeres, totes dues de les Cases d'Alcanar; el Xavi, de Casa Macarrilla, a Cambrils; i el Joan, de L'Hermita, a Altafulla. Quatre concursants que no havien coincidit mai en una mateixa competició i que ara s'enfrontaran cara a cara. Les visites, les valoracions i les puntuacions faran viure moments de molta intensitat. Amb l'experiència d'haver passat pel programa, tots quatre saben què els espera, però només un demostrarà que és el concursant amb més caràcter de Tarragona.</desc>
+    <length units="minutes">01:20:53</length>
   </programme>
-  <programme start="20270102045927 +0000" channel="tv3" stop="20270102060000 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Biel &amp; Randy</sub-title>
-    <desc lang="ca">Biel Ballester i Randy Greer. Dos grans intèrprets, que uneixen forces per acostar-nos al seu univers de música d'arrel i amb cert regust dels anys 50. Aquests dos creadors, defineixen l'estil del seu projecte comú com un blues primitiu i pantanós, barrejat amb el Rockabilly i el country més primari.Acompanyen Biel and Randy, dos dels músics més actius i carismàtics del panorama del Rhythm'n'blues a Catalunya: Anton Jarl, a la bateria, i Ivan Kovacevic, al contrabaix.</desc>
-    <length units="minutes">01:00:33</length>
+  <programme start="20270102134755 +0000" channel="tv3" stop="20270102143000 +0000">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">El 2026 més blaugrana</sub-title>
+    <desc lang="ca">El Zona Zàping es vesteix de blaugrana per repassar els millors moments del Barça del 2026. Un recull de les imatges més destacades, els gols, les celebracions i també les situacions més divertides i curioses que ens ha deixat l'any culer.</desc>
+    <length units="minutes">00:42:05</length>
   </programme>
-  <programme start="20270102042427 +0000" channel="tv3" stop="20270102051214 +0000">
+  <programme start="20270102131739 +0000" channel="tv3" stop="20270102140455 +0000">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El pal de golf</sub-title>
-    <desc lang="ca">En Xuri i en Fel podrien ser els nostres Charlie Reixach i Johan Cruyff. Més pel fet de ser dos que no pas pel talent que puguin tenir jugant a futbol o a golf. Avui dediquem el capítol al pal de golf. Ens visita la Mar Pujol, amb qui parlem i sentim amb l'Arnau Tordera i la Laia Glück interpretant 'Per cada u'. A 'Històries per passejar el gos' continuem una història que vam començar fa unes setmanes: les aventures d'Anníbal i el seu exèrcit. Hi anem amb la Roma.</desc>
-    <length units="minutes">00:47:47</length>
+    <sub-title lang="ca">El submarí</sub-title>
+    <desc lang="ca">Poques persones han entrat en un submarí. I de les poques que hi han anat, moltes han acabat morint. Si no ho heu pogut fer, és un bon moment per decidir quedar-vos a terra ferma. Si ja ho heu fet, val més que no tempteu més la sort. Dediquem aquest capítol al submarí, tot i que al més semblant que hem pujat és el Nautilus de l'Estartit. Gaudim de tenir a dalt de l'escenari de 'La Renaixença' el músic i compositor Joan Garriga. I sortim a passejar per l'atemptat del Liceu del 1893 amb la Cleo.</desc>
+    <length units="minutes">00:47:16</length>
   </programme>
-  <programme start="20270102051214 +0000" channel="tv3" stop="20270102053115 +0000">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Paul Fuster</sub-title>
-    <desc lang="ca">Nascut a Minnesota, criat a Nova York, però d'origen català, Paul Fuster és fill del prestigiós cardiòleg Valentí Fuster. El seu folk rock s'ha aixoplugat amb calidesa, nervi i una veu expressiva en discos com '36 weeks', 'Battleship', 'Happy nothing', coproduït al costat de Quimi Portet, o 'Repte'. Com a artista ha estat reconegut amb distincions com la que li va atorgar el 2002 el festival Altaveu de Sant Boi de Llobregat.  Paul Fuster -veu i guitarra  'Estria' 'The fall' 'A Gloria' 'Conviction'  Localització: enregistrat a l'estudi de Casafont i a El Pujol de la Vall d'Ora, a Navès  Data: 20 de gener del 2025</desc>
-    <length units="minutes">00:19:01</length>
+  <programme start="20270102140455 +0000" channel="tv3" stop="20270102143205 +0000">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">QQC i la masia part 1</sub-title>
+    <desc lang="ca">'Quèquicom' començarà demà uns programes monogràfics que, amb periodicitat mensual, permetran aprofundir més en els temes de què tracta el programa. Al llarg de sis temporades i 170 capítols, el programa científic del 33 ha acumulat una gran quantitat de saviesa proporcionada per les aportacions de centenars d'experts. Com que molts conceptes relacionats apareixen en diferents reportatges, i per fer més fàcil la comprensió de temes complexos, es reuniran per temes en els nous monogràfics, fet que satisfarà també les demandes de molts ensenyants que fan servir els continguts del programa com a material didàctic.Cada primer dimecres de mes els espectadors podran aprofundir en un tema específic, a partir dels fragments de programes que s'hi refereixin i que s'hagin emès en diversos capítols, en un programa que portarà el títol genèric de 'Quèquicom i...'. I per començar, els dos primers capítols d'aquest nou format mensual es dedicaran a conèixer a fons el funcionament de la masia, la casa rural catalana. Aquests dos capítols, titulats 'Quèquicom i la masia 1' i 'Quèquicom i la masia 2', explicaran, per exemple, que amb la domesticació l'home ha creat un ecosistema únic que permet que hi convisquin espècies antagòniques com el gat, el gos i les gallines. Demà, a partir de les 21.45, s'emetrà el primer dels dos capítols, en què Cristian Ruiz i Altaba descriu la ciència que envolta una casa de pagès. Les seqüències a l'exterior es combinen amb diferents platós on s'amplien coneixements. S'hi explica, per exemple, com és que les plantes saben que han de florir a la primavera; com funcionen els tres estómacs dels remugants; la domesticació d'animals fers com el toro; per què els ous són ovalats; com és que els cadells de totes les espècies desperten sentit de protecció, per a què serveixen les diferents plomes dels ocells o en què s'assemblen la fotosíntesi i una placa solar.Seguiran altres 'Quèquicom i...' sobre temes tan diversos com els desco</desc>
+    <length units="minutes">00:27:10</length>
   </programme>
-  <programme start="20270102040000 +0000" channel="tvi" stop="20270102045927 +0000">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">- Javier Colina</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">00:59:27</length>
-  </programme>
-  <programme start="20270102045927 +0000" channel="tvi" stop="20270102060000 +0000">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">- Biel &amp; Randy</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="minutes">01:00:33</length>
-  </programme>
-  <programme start="20270102010000 +0000" channel="324" stop="20270102060000 +0000">
+  <programme start="20270102122717 +0000" channel="tvi" stop="20270102143000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12121</sub-title>
+    <sub-title lang="ca">12124</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">05:00:00</length>
+    <length units="minutes">02:02:43</length>
   </programme>
-  <programme start="20270102060000 +0000" channel="324" stop="20270102070000 +0000">
+  <programme start="20270102120000 +0000" channel="324" stop="20270102143000 +0000">
     <title lang="ca">Notícies 3CatInfo</title>
-    <sub-title lang="ca">12121</sub-title>
+    <sub-title lang="ca">12124</sub-title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="minutes">01:00:00</length>
+    <length units="minutes">02:30:00</length>
   </programme>
-  <programme start="20270102031123 +0000" channel="esport3" stop="20270102045924 +0000">
+  <programme start="20270102143000 +0000" channel="324" stop="20270102163000 +0000">
+    <title lang="ca">Telenotícies migdia</title>
+    <sub-title lang="ca">7438</sub-title>
+    <length units="minutes">02:00:00</length>
+  </programme>
+  <programme start="20270102105853 +0000" channel="esport3" stop="20270102135910 +0000">
     <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final femenina</sub-title>
-    <desc lang="ca">Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona.</desc>
-    <length units="minutes">01:48:01</length>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <length units="minutes">03:00:17</length>
   </programme>
-  <programme start="20270102045924 +0000" channel="esport3" stop="20270102053331 +0000">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord</sub-title>
-    <desc lang="ca">Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.</desc>
-    <length units="minutes">00:34:07</length>
+  <programme start="20270102135910 +0000" channel="esport3" stop="20270102140956 +0000">
+    <title lang="ca">ESPORTS360</title>
+    <sub-title lang="ca">Esports360: Les vogadores de Santa Cristina</sub-title>
+    <desc lang="ca">Les veteranes del Club de Rem Santa Cristina fa tres anys que guanyen totes les competicions. A vegades incompreses, algunes havent superat ja els seixanta, formen un equip irrepetible.</desc>
+    <length units="minutes">00:10:46</length>
   </programme>
-  <programme start="20270102044519 +0000" channel="sx3" stop="20270102045625 +0000">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">Polsim d'ales</sub-title>
-    <desc lang="ca">La Maia, sense voler, ha mullat les ales a la Beatrice. Però el pitjor de tot és que, quan ha intentat eixugar-les-hi, li ha fet perdre el polsim, que és el que fa que les ales de les papallones brillin al sol i els donin aquells colors tan bonics. Ara la Maia i en Willi l'hauran d'ajudar a trobar més polsim abans que arribi l'hora de fer el gran ball! Però d'on el trauran?!</desc>
-    <length units="minutes">00:11:06</length>
+  <programme start="20270102134429 +0000" channel="sx3" stop="20270102141444 +0000">
+    <title lang="ca">Manduka family</title>
+    <sub-title lang="ca">Canelons</sub-title>
+    <desc lang="ca">Avui farem canelons, una de les receptes catalanes més tradicionals, en un capítol molt nadalenc. L'Iu i el Ton jugaran contra la Queralt i la Conxita per demostrar quina de les dues parelles fa la millor versió dels canelons. Seran les mandúkers Mar i Júlia, juntament amb el xef Eduard Xatruch, del restaurant Disfrutar --considerat el segon millor del mon--, qui decidirà quina de les dues receptes és la millor.</desc>
+    <length units="minutes">00:30:15</length>
   </programme>
-  <programme start="20270102045625 +0000" channel="sx3" stop="20270102050732 +0000">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">Ballant amb abelles</sub-title>
-    <desc lang="ca">Avui la Maia s'ha interessat per la dansa de les abelles, que és molt important a l'hora de sortir a recol·lectar pol·len. A més, ara hi ha tantes abelles menudes, que no hi ha menjar per a tothom! D'entrada, no se'n surt, però aviat en Flip li ensenyarà uns quants truquets que potser fins i tot l'ajudaran a descobrir un camp de flors que podria solucionar tots els problemes del rusc!</desc>
-    <length units="minutes">00:11:07</length>
+  <programme start="20270102141444 +0000" channel="sx3" stop="20270102144755 +0000">
+    <title lang="ca">Manduka Duo</title>
+    <sub-title lang="ca">Torrons Eufòrics</sub-title>
+    <desc lang="ca">Ens encanta el Nadal i els àpats en família, per això en aquest capítol prepararem un torró ràpid de xocolata negra amb diferents opcions de toppings per posar-nos ben eufòrics. Ens visiten Alèxia Pascual i Aina Machuca, que jugaran amb la Paula i la Júlia, dues amigues d'11 anys de Bellpuig. Haurem de veure si saben fondre la xocolata al punt i si són capaces de cantar nadales amb pinces de natació sincronitzada al nas!</desc>
+    <length units="minutes">00:33:11</length>
   </programme>
 </tv>
